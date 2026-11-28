@@ -1,0 +1,5302 @@
+{
+"BY|belarus4gomel": {
+"id": "2170",
+"name": "Belarus 24 HD",
+"src": "epgone"
+},
+"BY|firstmusicchannelrussia": {
+"id": "2409",
+"name": "Music Box Russia",
+"src": "epgone"
+},
+"BY|rtg": {
+"id": "648",
+"name": "RTG HD",
+"src": "epgone"
+},
+"BY|беларусь2": {
+"id": "2539",
+"name": "Беларусь 2",
+"src": "epgone"
+},
+"BY|беларусь24": {
+"id": "2539",
+"name": "Беларусь 2",
+"src": "epgone"
+},
+"BY|беларусь3": {
+"id": "2540",
+"name": "Беларусь 3",
+"src": "epgone"
+},
+"BY|беларусь4гомель": {
+"id": "11938",
+"name": "Беларусь 4 HD (Брест) BY",
+"src": "epgone"
+},
+"BY|беларусь5": {
+"id": "2541",
+"name": "Беларусь 5 BY",
+"src": "epgone"
+},
+"BY|белград1": {
+"id": "2538",
+"name": "Беларусь 1",
+"src": "epgone"
+},
+"BY|белград11": {
+"id": "2294",
+"name": "БелРос",
+"src": "epgone"
+},
+"BY|белград12": {
+"id": "2294",
+"name": "БелРос",
+"src": "epgone"
+},
+"BY|белград13": {
+"id": "2294",
+"name": "БелРос",
+"src": "epgone"
+},
+"BY|белград14": {
+"id": "2294",
+"name": "БелРос",
+"src": "epgone"
+},
+"BY|белград15": {
+"id": "2294",
+"name": "БелРос",
+"src": "epgone"
+},
+"BY|белград17": {
+"id": "2294",
+"name": "БелРос",
+"src": "epgone"
+},
+"BY|белград2": {
+"id": "2539",
+"name": "Беларусь 2",
+"src": "epgone"
+},
+"BY|белград3": {
+"id": "2540",
+"name": "Беларусь 3",
+"src": "epgone"
+},
+"BY|белград4": {
+"id": "11938",
+"name": "Беларусь 4 HD (Брест) BY",
+"src": "epgone"
+},
+"BY|белград5": {
+"id": "2541",
+"name": "Беларусь 5 BY",
+"src": "epgone"
+},
+"BY|белград6": {
+"id": "2294",
+"name": "БелРос",
+"src": "epgone"
+},
+"BY|белград7": {
+"id": "2294",
+"name": "БелРос",
+"src": "epgone"
+},
+"BY|белград8": {
+"id": "2294",
+"name": "БелРос",
+"src": "epgone"
+},
+"BY|белград9": {
+"id": "2294",
+"name": "БелРос",
+"src": "epgone"
+},
+"BY|мирбелогорья": {
+"id": "5830",
+"name": "Мир Белогорья",
+"src": "epgone"
+},
+"BY|ств": {
+"id": "2543",
+"name": "СТВ",
+"src": "epgone"
+},
+"ES|+24": {
+"id": "2615",
+"name": "24 HD",
+"src": "epgone"
+},
+"ES|+tdp": {
+"id": "CanalMacau.mo",
+"name": "TDM",
+"src": "m3upt"
+},
+"ES|12tvalicante": {
+"id": "8017",
+"name": "1-2-3.tv HD DE",
+"src": "epgone"
+},
+"ES|24h": {
+"id": "2615",
+"name": "24 HD",
+"src": "epgone"
+},
+"ES|24horas": {
+"id": "11318",
+"name": "24 Horas ES",
+"src": "epgone"
+},
+"ES|24horascatalunya": {
+"id": "11318",
+"name": "24 Horas ES",
+"src": "epgone"
+},
+"ES|324": {
+"id": "2615",
+"name": "24 HD",
+"src": "epgone"
+},
+"ES|3catanime": {
+"id": "TV3CAT.es",
+"name": "TV3CAT",
+"src": "m3upt"
+},
+"ES|3catexclusiu1": {
+"id": "3CatInfo.es",
+"name": "3Cat Info",
+"src": "m3upt"
+},
+"ES|3catexclusiu2": {
+"id": "3CatInfo.es",
+"name": "3Cat Info",
+"src": "m3upt"
+},
+"ES|3catexclusiu3": {
+"id": "3CatInfo.es",
+"name": "3Cat Info",
+"src": "m3upt"
+},
+"ES|3catexclusiu4": {
+"id": "3CatInfo.es",
+"name": "3Cat Info",
+"src": "m3upt"
+},
+"ES|3catinfo": {
+"id": "3CatInfo.es",
+"name": "3Cat Info",
+"src": "m3upt"
+},
+"ES|4u": {
+"id": "3387",
+"name": "B4U Movies IN",
+"src": "epgone"
+},
+"ES|7tv": {
+"id": "9772",
+"name": "7TV MD",
+"src": "epgone"
+},
+"ES|7tvalmera": {
+"id": "9772",
+"name": "7TV MD",
+"src": "epgone"
+},
+"ES|aajtakindia": {
+"id": "3385",
+"name": "Aaj Tak IN",
+"src": "epgone"
+},
+"ES|abcnewsaustralia": {
+"id": "ABCNewsLive.us",
+"name": "ABC News Live",
+"src": "m3upt"
+},
+"ES|activa": {
+"id": "2837",
+"name": "AIVA HD",
+"src": "epgone"
+},
+"ES|adnnoticiasmxico": {
+"id": "TPANoticias.ao",
+"name": "TPA Notícias",
+"src": "m3upt"
+},
+"ES|agrotendencia": {
+"id": "6822",
+"name": "Agro TV GE",
+"src": "epgone"
+},
+"ES|aljazeeracatar": {
+"id": "AlJazeera.qa",
+"name": "Al Jazeera",
+"src": "m3upt"
+},
+"ES|bloombergeurope": {
+"id": "BloombergTV.us",
+"name": "Bloomberg",
+"src": "m3upt"
+},
+"ES|bloombergoriginals": {
+"id": "BloombergTV.us",
+"name": "Bloomberg",
+"src": "m3upt"
+},
+"ES|bloombergusa": {
+"id": "BloombergTV.us",
+"name": "Bloomberg",
+"src": "m3upt"
+},
+"ES|bomcine": {
+"id": "8904",
+"name": "Cine+ HD",
+"src": "epgone"
+},
+"ES|btl": {
+"id": "BenficaTV.pt",
+"name": "BTV",
+"src": "m3upt"
+},
+"ES|canal10empord": {
+"id": "Canal11.pt",
+"name": "Canal 11",
+"src": "m3upt"
+},
+"ES|canal10emporda": {
+"id": "Canal11.pt",
+"name": "Canal 11",
+"src": "m3upt"
+},
+"ES|canal11honduras": {
+"id": "Canal11.pt",
+"name": "Canal 11",
+"src": "m3upt"
+},
+"ES|canal33madrid": {
+"id": "9264",
+"name": "Canal 11 HD PT",
+"src": "epgone"
+},
+"ES|canal45": {
+"id": "CanalQ.pt",
+"name": "Canal Q",
+"src": "m3upt"
+},
+"ES|canal4tenerife": {
+"id": "Canalnostv.pt",
+"name": "Canal NOS",
+"src": "m3upt"
+},
+"ES|canal4tvcatalunya": {
+"id": "3080",
+"name": "Canal+ Film HD PL",
+"src": "epgone"
+},
+"ES|canal4tvmallorca": {
+"id": "3080",
+"name": "Canal+ Film HD PL",
+"src": "epgone"
+},
+"ES|canal56": {
+"id": "CanalQ.pt",
+"name": "Canal Q",
+"src": "m3upt"
+},
+"ES|canal6honduras": {
+"id": "Historia.pt",
+"name": "Canal História",
+"src": "m3upt"
+},
+"ES|canal6multimediosmxico": {
+"id": "Canalnostv.pt",
+"name": "Canal NOS",
+"src": "m3upt"
+},
+"ES|canalcosta": {
+"id": "Canalnostv.pt",
+"name": "Canal NOS",
+"src": "m3upt"
+},
+"ES|canaldiocesano": {
+"id": "Canalnostv.pt",
+"name": "Canal NOS",
+"src": "m3upt"
+},
+"ES|canalextremadura": {
+"id": "CanalExtremaduraSatelite.es",
+"name": "Canal Extremadura Sat",
+"src": "m3upt"
+},
+"ES|canalmlaga": {
+"id": "3080",
+"name": "Canal+ Film HD PL",
+"src": "epgone"
+},
+"ES|canaloncemxico": {
+"id": "Canalnostv.pt",
+"name": "Canal NOS",
+"src": "m3upt"
+},
+"ES|canalparlamento": {
+"id": "3080",
+"name": "Canal+ Film HD PL",
+"src": "epgone"
+},
+"ES|canalreus": {
+"id": "5697",
+"name": "Canal SUR HD ES",
+"src": "epgone"
+},
+"ES|canalsanroque": {
+"id": "3087",
+"name": "Canal+ FR",
+"src": "epgone"
+},
+"ES|canalsierradecadiz": {
+"id": "5697",
+"name": "Canal SUR HD ES",
+"src": "epgone"
+},
+"ES|canalsur2": {
+"id": "5697",
+"name": "Canal SUR HD ES",
+"src": "epgone"
+},
+"ES|canalsur2accesible": {
+"id": "5697",
+"name": "Canal SUR HD ES",
+"src": "epgone"
+},
+"ES|canalsurandalucia": {
+"id": "5697",
+"name": "Canal SUR HD ES",
+"src": "epgone"
+},
+"ES|canalsurandalucia2": {
+"id": "CanalExtremaduraSatelite.es",
+"name": "Canal Extremadura Sat",
+"src": "m3upt"
+},
+"ES|canalsurmsnoticias": {
+"id": "5697",
+"name": "Canal SUR HD ES",
+"src": "epgone"
+},
+"ES|canalsurnoticias": {
+"id": "5697",
+"name": "Canal SUR HD ES",
+"src": "epgone"
+},
+"ES|canaltaronjaosonaimoianes": {
+"id": "Canalnostv.pt",
+"name": "Canal NOS",
+"src": "m3upt"
+},
+"ES|canaltaronjaosonaimoians": {
+"id": "Canalnostv.pt",
+"name": "Canal NOS",
+"src": "m3upt"
+},
+"ES|canalterrassa": {
+"id": "Canalnostv.pt",
+"name": "Canal NOS",
+"src": "m3upt"
+},
+"ES|cbsnewsusa": {
+"id": "CBSNews247.us",
+"name": "CBS News",
+"src": "m3upt"
+},
+"ES|cgtndocumentarychina": {
+"id": "CGTNDocumentary.cn",
+"name": "CGTN Documentary",
+"src": "m3upt"
+},
+"ES|channelnewsasiasingapur": {
+"id": "CNAInternational.sg",
+"name": "Channel NewsAsia",
+"src": "m3upt"
+},
+"ES|cheddarusa": {
+"id": "8364",
+"name": "Cheddar News HD US",
+"src": "epgone"
+},
+"ES|cnninternacional": {
+"id": "SICInternacional.pt",
+"name": "SIC Internacional",
+"src": "m3upt"
+},
+"ES|daznf1": {
+"id": "DAZN1.pt",
+"name": "DAZN 1",
+"src": "m3upt"
+},
+"ES|digi24rumana": {
+"id": "3751",
+"name": "DIGI 24 HD RO",
+"src": "epgone"
+},
+"ES|djatedehistorias": {
+"id": "7863",
+"name": "DE The HISTORY Channel (Sky) HD",
+"src": "epgone"
+},
+"ES|dmax": {
+"id": "2602",
+"name": "DMAX",
+"src": "epgone"
+},
+"ES|eltoro": {
+"id": "3549",
+"name": "El Toro TV ES",
+"src": "epgone"
+},
+"ES|esport3": {
+"id": "SportTV3.pt",
+"name": "Sport TV 3",
+"src": "m3upt"
+},
+"ES|estrellatvusa": {
+"id": "11651",
+"name": "Estrella TV US",
+"src": "epgone"
+},
+"ES|etb1": {
+"id": "ETB1.es",
+"name": "ETB 1",
+"src": "m3upt"
+},
+"ES|etb1on": {
+"id": "ETB1.es",
+"name": "ETB 1",
+"src": "m3upt"
+},
+"ES|etb2": {
+"id": "ETB2.es",
+"name": "ETB 2",
+"src": "m3upt"
+},
+"ES|etb2on": {
+"id": "ETB2.es",
+"name": "ETB 2",
+"src": "m3upt"
+},
+"ES|etbbasque": {
+"id": "ETBBasque.es",
+"name": "EITB Basque",
+"src": "m3upt"
+},
+"ES|etbevents1": {
+"id": "ETB1.es",
+"name": "ETB 1",
+"src": "m3upt"
+},
+"ES|euronews": {
+"id": "EuronewsPortuguese.fr",
+"name": "Euronews",
+"src": "m3upt"
+},
+"ES|eurosport1spain": {
+"id": "11404",
+"name": "Eurosport 1 HD ES",
+"src": "epgone"
+},
+"ES|eurosport2spain": {
+"id": "11406",
+"name": "Eurosport 2 HD ES",
+"src": "epgone"
+},
+"ES|fashion": {
+"id": "8053",
+"name": "Fashion TV HD DE",
+"src": "epgone"
+},
+"ES|fifa+spain": {
+"id": "FIFAPlus.uk",
+"name": "FIFA+",
+"src": "m3upt"
+},
+"ES|france24spanish": {
+"id": "France24English.fr",
+"name": "France 24 English",
+"src": "m3upt"
+},
+"ES|galiciatvamerica": {
+"id": "GaliciaTVEuropa.es",
+"name": "TV Galicia",
+"src": "m3upt"
+},
+"ES|galiciatveuropa": {
+"id": "GaliciaTVEuropa.es",
+"name": "TV Galicia",
+"src": "m3upt"
+},
+"ES|galiciatvxabarin": {
+"id": "GaliciaTVEuropa.es",
+"name": "TV Galicia",
+"src": "m3upt"
+},
+"ES|historia": {
+"id": "1394",
+"name": "History",
+"src": "epgone"
+},
+"ES|horse": {
+"id": "HorseTVHD.it",
+"name": "Horse TV",
+"src": "m3upt"
+},
+"ES|ims": {
+"id": "2341",
+"name": "UniMÁS",
+"src": "epgone"
+},
+"ES|la1": {
+"id": "La1.es",
+"name": "La 1",
+"src": "m3upt"
+},
+"ES|la2": {
+"id": "La2.es",
+"name": "La 2",
+"src": "m3upt"
+},
+"ES|la2cat": {
+"id": "La2.es",
+"name": "La 2",
+"src": "m3upt"
+},
+"ES|la7italia": {
+"id": "RaiItalia.it",
+"name": "Rai Italia",
+"src": "m3upt"
+},
+"ES|latinaper": {
+"id": "3195",
+"name": "LATINA TV",
+"src": "epgone"
+},
+"ES|m2oitalia": {
+"id": "RaiItalia.it",
+"name": "Rai Italia",
+"src": "m3upt"
+},
+"ES|maestrat": {
+"id": "2562",
+"name": "Maestro",
+"src": "epgone"
+},
+"ES|miamitvfashion": {
+"id": "2242",
+"name": "World Fashion Channel",
+"src": "epgone"
+},
+"ES|morethansports": {
+"id": "8078",
+"name": "More Than Sports TV HD DE",
+"src": "epgone"
+},
+"ES|nauticalchannel": {
+"id": "NauticalChannel.it",
+"name": "Nautical Channel",
+"src": "m3upt"
+},
+"ES|net": {
+"id": "3987",
+"name": "TV Net TR",
+"src": "epgone"
+},
+"ES|newsmax2usa": {
+"id": "8488",
+"name": "Newsmax TV HD US",
+"src": "epgone"
+},
+"ES|nhkworldjapn": {
+"id": "921",
+"name": "NHK World HD JP",
+"src": "epgone"
+},
+"ES|ontvportugal": {
+"id": "CNNPortugal.pt",
+"name": "CNN Portugal",
+"src": "m3upt"
+},
+"ES|paramountnetwork": {
+"id": "5941",
+"name": "Armount TV",
+"src": "epgone"
+},
+"ES|plutotvanimales": {
+"id": "365",
+"name": "Animal Planet",
+"src": "epgone"
+},
+"ES|radio3": {
+"id": "6459",
+"name": "RAI 3 HD",
+"src": "epgone"
+},
+"ES|radio5": {
+"id": "6461",
+"name": "Rai 5 HD",
+"src": "epgone"
+},
+"ES|radiobocairent": {
+"id": "8100",
+"name": "Radio Bremen TV HD DE",
+"src": "epgone"
+},
+"ES|radioitalia": {
+"id": "RaiItalia.it",
+"name": "Rai Italia",
+"src": "m3upt"
+},
+"ES|realmadrid": {
+"id": "RealMadridTV.es",
+"name": "Real Madrid TV",
+"src": "m3upt"
+},
+"ES|realmadridtvenglish": {
+"id": "5700",
+"name": "Real Madrid TV ES",
+"src": "epgone"
+},
+"ES|redbull": {
+"id": "RedBullTV.at",
+"name": "Red Bull TV",
+"src": "m3upt"
+},
+"ES|redbulltves": {
+"id": "RedBullTV.at",
+"name": "Red Bull TV",
+"src": "m3upt"
+},
+"ES|redevidabrasil": {
+"id": "RedeBrasil.br",
+"name": "Rede Brasil",
+"src": "m3upt"
+},
+"ES|retromusictvchequia": {
+"id": "88046",
+"name": "Retro Music TV CZ",
+"src": "epgone"
+},
+"ES|rtlzetaitalia": {
+"id": "RaiItalia.it",
+"name": "Rai Italia",
+"src": "m3upt"
+},
+"ES|solmsicaespaa": {
+"id": "SolMusica.es",
+"name": "Sol Música",
+"src": "m3upt"
+},
+"ES|solmusica": {
+"id": "SolMusica.es",
+"name": "Sol Música",
+"src": "m3upt"
+},
+"ES|southpark": {
+"id": "6056",
+"name": "LIBERTY SouthPark",
+"src": "epgone"
+},
+"ES|spirittvusa": {
+"id": "4657",
+"name": "Spirit TV",
+"src": "epgone"
+},
+"ES|sportitalia": {
+"id": "SportTVPlus.pt",
+"name": "Sport TV+",
+"src": "m3upt"
+},
+"ES|tagesschau24alemania": {
+"id": "8159",
+"name": "Tagesschau24 HD DE",
+"src": "epgone"
+},
+"ES|tele7": {
+"id": "3982",
+"name": "TELE1",
+"src": "epgone"
+},
+"ES|teledeporte": {
+"id": "11414",
+"name": "Teledeporte HD ES",
+"src": "epgone"
+},
+"ES|telegranada": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"ES|telemio": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"ES|telemotril": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"ES|teleonuba": {
+"id": "3598",
+"name": "Teletoon HD CA",
+"src": "epgone"
+},
+"ES|telepacficocolombia": {
+"id": "5695",
+"name": "Telecinco HD ES",
+"src": "epgone"
+},
+"ES|telesurvenezuela": {
+"id": "Telesur.ve",
+"name": "Telesur",
+"src": "m3upt"
+},
+"ES|televigo": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"ES|tevecan9": {
+"id": "2607",
+"name": "TEVE2 HD",
+"src": "epgone"
+},
+"ES|trece": {
+"id": "11462",
+"name": "Trece HD ES",
+"src": "epgone"
+},
+"ES|trthaberturqua": {
+"id": "3974",
+"name": "TRT HABER HD",
+"src": "epgone"
+},
+"ES|trtworldturqua": {
+"id": "TRTWorld.tr",
+"name": "TRT World",
+"src": "m3upt"
+},
+"ES|tv3cat": {
+"id": "TV3CAT.es",
+"name": "TV3CAT",
+"src": "m3upt"
+},
+"ES|tv4lavall": {
+"id": "6304",
+"name": "TV4 HD LV",
+"src": "epgone"
+},
+"ES|tva": {
+"id": "2199",
+"name": "TVA",
+"src": "epgone"
+},
+"ES|tvalmassora": {
+"id": "AlmaLusa.pt",
+"name": "Alma Lusa",
+"src": "m3upt"
+},
+"ES|tveinternacionalasiaypacfico": {
+"id": "11457",
+"name": "TVE Internacional ES",
+"src": "epgone"
+},
+"ES|tveinternacionaleuropa": {
+"id": "11457",
+"name": "TVE Internacional ES",
+"src": "epgone"
+},
+"ES|tveinternacionaleurope": {
+"id": "11457",
+"name": "TVE Internacional ES",
+"src": "epgone"
+},
+"ES|tveinternacionaleuropeasia": {
+"id": "TVEInternacionalEuropeAsia.es",
+"name": "TVEi",
+"src": "m3upt"
+},
+"ES|tvestar": {
+"id": "StarChannel.pt",
+"name": "Star Channel",
+"src": "m3upt"
+},
+"ES|tvg": {
+"id": "TVMInternacional.mz",
+"name": "TVM",
+"src": "m3upt"
+},
+"ES|univers": {
+"id": "5600",
+"name": "Univer TV HD",
+"src": "epgone"
+},
+"ES|v2beat": {
+"id": "5483",
+"name": "V2BEAT HD",
+"src": "epgone"
+},
+"ES|vinx": {
+"id": "VinTV.pt",
+"name": "VinTV",
+"src": "m3upt"
+},
+"ES|vision6": {
+"id": "3610",
+"name": "Vision TV CA",
+"src": "epgone"
+},
+"ES|vtv": {
+"id": "VPlusTVI.pt",
+"name": "V+TVI",
+"src": "m3upt"
+},
+"ES|xptv1": {
+"id": "3280",
+"name": "TV1 HD LT",
+"src": "epgone"
+},
+"ES|xptv2": {
+"id": "105",
+"name": "MYTV 2",
+"src": "epgone"
+},
+"ES|тв3": {
+"id": "3273",
+"name": "TV3 HD LT",
+"src": "epgone"
+},
+"PT|1tvsport": {
+"id": "4910",
+"name": "TV3 SPORT SE",
+"src": "epgone"
+},
+"PT|3cat": {
+"id": "TV3CAT.es",
+"name": "TV3CAT",
+"src": "m3upt"
+},
+"PT|3catinfo": {
+"id": "3CatInfo.es",
+"name": "3Cat Info",
+"src": "m3upt"
+},
+"PT|aljazeeraenglish": {
+"id": "AlJazeera.qa",
+"name": "Al Jazeera",
+"src": "m3upt"
+},
+"PT|arirang": {
+"id": "ArirangTV.kr",
+"name": "Arirang",
+"src": "m3upt"
+},
+"PT|artv": {
+"id": "ARTV.pt",
+"name": "ARTV",
+"src": "m3upt"
+},
+"PT|axnmovies": {
+"id": "AXNMovies.pt",
+"name": "AXN Movies",
+"src": "m3upt"
+},
+"PT|aztecainternacional": {
+"id": "AztecaInternacional.mx",
+"name": "Azteca Internacional",
+"src": "m3upt"
+},
+"PT|bbcnews": {
+"id": "BBCNews.uk",
+"name": "BBC World News",
+"src": "m3upt"
+},
+"PT|bfm": {
+"id": "BFMTV.fr",
+"name": "BFM TV",
+"src": "m3upt"
+},
+"PT|bloomberg": {
+"id": "BloombergTV.us",
+"name": "Bloomberg",
+"src": "m3upt"
+},
+"PT|bloombergtveurope": {
+"id": "BloombergTV.us",
+"name": "Bloomberg",
+"src": "m3upt"
+},
+"PT|canal11internacional": {
+"id": "Canal11.pt",
+"name": "Canal 11",
+"src": "m3upt"
+},
+"PT|canal22": {
+"id": "CanalQ.pt",
+"name": "Canal Q",
+"src": "m3upt"
+},
+"PT|canalextremadura": {
+"id": "CanalExtremaduraSatelite.es",
+"name": "Canal Extremadura Sat",
+"src": "m3upt"
+},
+"PT|canalmlaga": {
+"id": "3080",
+"name": "Canal+ Film HD PL",
+"src": "epgone"
+},
+"PT|canalsavoir": {
+"id": "3087",
+"name": "Canal+ FR",
+"src": "epgone"
+},
+"PT|canonova": {
+"id": "TVCancaoNova.pt",
+"name": "Canção Nova",
+"src": "m3upt"
+},
+"PT|cbsnews": {
+"id": "CBSNews247.us",
+"name": "CBS News",
+"src": "m3upt"
+},
+"PT|cgtn": {
+"id": "CGTN.cn",
+"name": "CGTN",
+"src": "m3upt"
+},
+"PT|cgtndocumentary": {
+"id": "CGTNDocumentary.cn",
+"name": "CGTN Documentary",
+"src": "m3upt"
+},
+"PT|cgtnfranais": {
+"id": "France24French.fr",
+"name": "France 24 Français",
+"src": "m3upt"
+},
+"PT|cna": {
+"id": "CNAInternational.sg",
+"name": "Channel NewsAsia",
+"src": "m3upt"
+},
+"PT|cnn": {
+"id": "CNNInternational.us",
+"name": "CNN",
+"src": "m3upt"
+},
+"PT|cnnbrasil": {
+"id": "CNNBrasil.br",
+"name": "CNN Brasil",
+"src": "m3upt"
+},
+"PT|cnnportugal": {
+"id": "CNNPortugal.pt",
+"name": "CNN Portugal",
+"src": "m3upt"
+},
+"PT|conectvalgarve": {
+"id": "ConecTVAlgarve.pt",
+"name": "ConecTV Algarve",
+"src": "m3upt"
+},
+"PT|deejay": {
+"id": "DeejayTV.it",
+"name": "Deejay TV",
+"src": "m3upt"
+},
+"PT|deutschewelle": {
+"id": "DWEnglish.de",
+"name": "Deutsche Welle",
+"src": "m3upt"
+},
+"PT|deutschewellearabic": {
+"id": "DW.de@Arabic",
+"name": "Deutsche Welle Arabic",
+"src": "m3upt"
+},
+"PT|deutschewelleespaol": {
+"id": "DW.de@Espanol",
+"name": "Deutsche Welle",
+"src": "m3upt"
+},
+"PT|ebs1": {
+"id": "EBS1TV.kr",
+"name": "EBS 1",
+"src": "m3upt"
+},
+"PT|ebs2": {
+"id": "EBS2TV.kr",
+"name": "EBS 2",
+"src": "m3upt"
+},
+"PT|ebsenglish": {
+"id": "EBS1TV.kr",
+"name": "EBS 1",
+"src": "m3upt"
+},
+"PT|ebskids": {
+"id": "EBSKids.kr",
+"name": "EBS Kids",
+"src": "m3upt"
+},
+"PT|ebsplus1": {
+"id": "EBS1TV.kr",
+"name": "EBS 1",
+"src": "m3upt"
+},
+"PT|ebsplus2": {
+"id": "EBS2TV.kr",
+"name": "EBS 2",
+"src": "m3upt"
+},
+"PT|euronewsde": {
+"id": "EuronewsGerman.fr",
+"name": "Euronews Deutsch",
+"src": "m3upt"
+},
+"PT|euronewsemportugus": {
+"id": "EuronewsPortuguese.fr",
+"name": "Euronews",
+"src": "m3upt"
+},
+"PT|euronewsen": {
+"id": "EuronewsEnglish.fr",
+"name": "Euronews",
+"src": "m3upt"
+},
+"PT|euronewses": {
+"id": "EuronewsSpanish.fr",
+"name": "Euronews Español",
+"src": "m3upt"
+},
+"PT|euronewsfr": {
+"id": "EuronewsFrench.fr",
+"name": "Euronews Français",
+"src": "m3upt"
+},
+"PT|euronewsit": {
+"id": "EuronewsItalian.fr",
+"name": "Euronews Italiano",
+"src": "m3upt"
+},
+"PT|euronewsportuguese": {
+"id": "EuronewsPortuguese.fr",
+"name": "Euronews",
+"src": "m3upt"
+},
+"PT|euronewspt": {
+"id": "EuronewsPortuguese.fr",
+"name": "Euronews",
+"src": "m3upt"
+},
+"PT|extremesports": {
+"id": "2053",
+"name": "Extreme Sports",
+"src": "epgone"
+},
+"PT|fashion": {
+"id": "FashionTVEurope.fr",
+"name": "FTV",
+"src": "m3upt"
+},
+"PT|fifa+": {
+"id": "FIFAPlus.uk",
+"name": "FIFA+",
+"src": "m3upt"
+},
+"PT|france24arabic": {
+"id": "France24French.fr",
+"name": "France 24 Français",
+"src": "m3upt"
+},
+"PT|france24english": {
+"id": "France24English.fr",
+"name": "France 24 English",
+"src": "m3upt"
+},
+"PT|france24espaol": {
+"id": "France24Espanol.fr",
+"name": "France 24",
+"src": "m3upt"
+},
+"PT|france24franais": {
+"id": "France24French.fr",
+"name": "France 24 Français",
+"src": "m3upt"
+},
+"PT|freespeech": {
+"id": "FreeSpeechTV.us",
+"name": "Free Speech TV",
+"src": "m3upt"
+},
+"PT|fuel": {
+"id": "FUELTV.pt",
+"name": "Fuel TV",
+"src": "m3upt"
+},
+"PT|icitelevision": {
+"id": "ICITele.ca",
+"name": "ICI Television",
+"src": "m3upt"
+},
+"PT|italianfishing": {
+"id": "ItalianFishingTV.it",
+"name": "Italian Fishing Tv",
+"src": "m3upt"
+},
+"PT|kuriakos": {
+"id": "KuriakosTV.pt",
+"name": "Kuriakos TV",
+"src": "m3upt"
+},
+"PT|kuriakoscine": {
+"id": "KuriakosTV.pt",
+"name": "Kuriakos TV",
+"src": "m3upt"
+},
+"PT|kuriakoskids": {
+"id": "KuriakosTV.pt",
+"name": "Kuriakos TV",
+"src": "m3upt"
+},
+"PT|kuriakosmusic": {
+"id": "KuriakosTV.pt",
+"name": "Kuriakos TV",
+"src": "m3upt"
+},
+"PT|la1": {
+"id": "La1.es",
+"name": "La 1",
+"src": "m3upt"
+},
+"PT|la2": {
+"id": "La2.es",
+"name": "La 2",
+"src": "m3upt"
+},
+"PT|lovenature": {
+"id": "LoveNature.ca",
+"name": "Love Nature",
+"src": "m3upt"
+},
+"PT|motorvision": {
+"id": "Motorvision.de",
+"name": "Motorvision",
+"src": "m3upt"
+},
+"PT|moviesphere": {
+"id": "MovieSphere.us",
+"name": "MovieSphere",
+"src": "m3upt"
+},
+"PT|mytimemovienetwork": {
+"id": "MyTimeMovieNetwork.br",
+"name": "MyTime Movie Network",
+"src": "m3upt"
+},
+"PT|nauticalchannel": {
+"id": "NauticalChannel.it",
+"name": "Nautical Channel",
+"src": "m3upt"
+},
+"PT|nbcnewsnow": {
+"id": "NBCNewsNOW.us",
+"name": "NBC News NOW",
+"src": "m3upt"
+},
+"PT|nesn": {
+"id": "4803",
+"name": "NESN HD",
+"src": "epgone"
+},
+"PT|nhkworldjapan": {
+"id": "NHKWorldJapan.jp",
+"name": "NHK World TV",
+"src": "m3upt"
+},
+"PT|nickelodeon": {
+"id": "Nickelodeon.pt",
+"name": "Nickelodeon",
+"src": "m3upt"
+},
+"PT|nmt": {
+"id": "7591",
+"name": "NM Television HD",
+"src": "epgone"
+},
+"PT|nrg91": {
+"id": "4650",
+"name": "91 Nrg HD",
+"src": "epgone"
+},
+"PT|ntdnews": {
+"id": "NTDTVEnglish.us",
+"name": "NTD News",
+"src": "m3upt"
+},
+"PT|portocanal": {
+"id": "PortoCanal.pt",
+"name": "Porto Canal",
+"src": "m3upt"
+},
+"PT|realmadrid": {
+"id": "RealMadridTV.es",
+"name": "Real Madrid TV",
+"src": "m3upt"
+},
+"PT|redbull": {
+"id": "RedBullTV.at",
+"name": "Red Bull TV",
+"src": "m3upt"
+},
+"PT|redebrasil": {
+"id": "RedeBrasil.br",
+"name": "Rede Brasil",
+"src": "m3upt"
+},
+"PT|rtenespaol": {
+"id": "EuronewsSpanish.fr",
+"name": "Euronews Español",
+"src": "m3upt"
+},
+"PT|rtenfranais": {
+"id": "EuronewsFrench.fr",
+"name": "Euronews Français",
+"src": "m3upt"
+},
+"PT|rtnews": {
+"id": "RT.ru",
+"name": "Russia Today",
+"src": "m3upt"
+},
+"PT|skynews": {
+"id": "SkyNewsInternational.uk",
+"name": "Sky News",
+"src": "m3upt"
+},
+"PT|sportuz": {
+"id": "2647",
+"name": "Sport HD UZ",
+"src": "epgone"
+},
+"PT|tdmteledifusodemacau": {
+"id": "CanalMacau.mo",
+"name": "TDM",
+"src": "m3upt"
+},
+"PT|tds": {
+"id": "CanalMacau.mo",
+"name": "TDM",
+"src": "m3upt"
+},
+"PT|telesur": {
+"id": "Telesur.ve",
+"name": "Telesur",
+"src": "m3upt"
+},
+"PT|telesurenglish": {
+"id": "Telesur.ve",
+"name": "Telesur",
+"src": "m3upt"
+},
+"PT|thejamieoliverchannel": {
+"id": "TheJamieOliverChannel.us",
+"name": "The Jamie Oliver Channel",
+"src": "m3upt"
+},
+"PT|tracebrasil": {
+"id": "TraceBrazuca.fr",
+"name": "Trace Brasil",
+"src": "m3upt"
+},
+"PT|tracelatina": {
+"id": "TraceLatina.fr",
+"name": "Trace Latina",
+"src": "m3upt"
+},
+"PT|traceurban": {
+"id": "TraceUrban.fr",
+"name": "Trace Urban",
+"src": "m3upt"
+},
+"PT|travelxp": {
+"id": "Travelxp.in",
+"name": "Travelxp",
+"src": "m3upt"
+},
+"PT|trtworld": {
+"id": "TRTWorld.tr",
+"name": "TRT World",
+"src": "m3upt"
+},
+"PT|tv5mondeinfo": {
+"id": "TV5Monde.fr",
+"name": "TV5 Monde",
+"src": "m3upt"
+},
+"PT|tva": {
+"id": "2199",
+"name": "TVA",
+"src": "epgone"
+},
+"PT|tvbrasilinternacional": {
+"id": "TVBrasilInternacional.br",
+"name": "TV Brasil Internacional",
+"src": "m3upt"
+},
+"PT|tvcmara": {
+"id": "TVCamara.br",
+"name": "TV Câmara",
+"src": "m3upt"
+},
+"PT|tvcultura": {
+"id": "TVCultura.br",
+"name": "TV Cultura",
+"src": "m3upt"
+},
+"PT|tve24h": {
+"id": "TVE24h.pt",
+"name": "TVE 24h",
+"src": "m3upt"
+},
+"PT|tvgalicia": {
+"id": "GaliciaTVEuropa.es",
+"name": "TV Galicia",
+"src": "m3upt"
+},
+"PT|tvm": {
+"id": "TVMInternacional.mz",
+"name": "TVM",
+"src": "m3upt"
+},
+"PT|tvminternacional": {
+"id": "TVMInternacional.mz",
+"name": "TVM",
+"src": "m3upt"
+},
+"PT|tvzimbo": {
+"id": "TVZimbo.ao",
+"name": "TV Zimbo",
+"src": "m3upt"
+},
+"PT|ufcnetwork": {
+"id": "11833",
+"name": "UFC Fight HD",
+"src": "epgone"
+},
+"PT|uzreporttvuz": {
+"id": "11958",
+"name": "UzReport HD UZ",
+"src": "epgone"
+},
+"PT|viju+sport": {
+"id": "8909",
+"name": "Divi Sport HD",
+"src": "epgone"
+},
+"PT|worldfashionchannel": {
+"id": "2242",
+"name": "World Fashion Channel",
+"src": "epgone"
+},
+"PT|xite": {
+"id": "XITE.nl",
+"name": "XITE",
+"src": "m3upt"
+},
+"PT|матч": {
+"id": "5765",
+"name": "Матур ТВ",
+"src": "epgone"
+},
+"RU|100детское": {
+"id": "7154",
+"name": "Yosso TV Наше Детское",
+"src": "epgone"
+},
+"RU|100классика": {
+"id": "4646",
+"name": "VF Классика",
+"src": "epgone"
+},
+"RU|100любовь": {
+"id": "2829",
+"name": "Про Любовь HD",
+"src": "epgone"
+},
+"RU|100мужское": {
+"id": "2444",
+"name": "Мужской",
+"src": "epgone"
+},
+"RU|100праздник": {
+"id": "2753",
+"name": "Про Бизнес",
+"src": "epgone"
+},
+"RU|100факты": {
+"id": "5175",
+"name": "MM Фантастика HD",
+"src": "epgone"
+},
+"RU|10канал": {
+"id": "5841",
+"name": "12 Канал (Омск)",
+"src": "epgone"
+},
+"RU|10каналновокузнецк": {
+"id": "88053",
+"name": "11 канал. Экспресс (Пенза)",
+"src": "epgone"
+},
+"RU|11канал": {
+"id": "5841",
+"name": "12 Канал (Омск)",
+"src": "epgone"
+},
+"RU|11каналпенза": {
+"id": "8898",
+"name": "11 Канал (Дніпро) HD UA",
+"src": "epgone"
+},
+"RU|12канал": {
+"id": "5841",
+"name": "12 Канал (Омск)",
+"src": "epgone"
+},
+"RU|12каналомск": {
+"id": "5841",
+"name": "12 Канал (Омск)",
+"src": "epgone"
+},
+"RU|1hdmusictelevision": {
+"id": "4037",
+"name": "1HD Music Television",
+"src": "epgone"
+},
+"RU|24h": {
+"id": "2615",
+"name": "24 HD",
+"src": "epgone"
+},
+"RU|24луганск": {
+"id": "2084",
+"name": "24 Канал",
+"src": "epgone"
+},
+"RU|24тува": {
+"id": "2084",
+"name": "24 Канал",
+"src": "epgone"
+},
+"RU|2mmondeмарокко": {
+"id": "6411",
+"name": "MM Макромир HD",
+"src": "epgone"
+},
+"RU|2x2": {
+"id": "323",
+"name": "2X2",
+"src": "epgone"
+},
+"RU|324": {
+"id": "2615",
+"name": "24 HD",
+"src": "epgone"
+},
+"RU|360": {
+"id": "2265",
+"name": "360",
+"src": "epgone"
+},
+"RU|360новости": {
+"id": "4458",
+"name": "360 НОВОСТИ HD",
+"src": "epgone"
+},
+"RU|365дней": {
+"id": "2423",
+"name": "365 дней orig",
+"src": "epgone"
+},
+"RU|4каналсвердловскаяобласть": {
+"id": "11600",
+"name": "Venera.TV Советская классика 4K",
+"src": "epgone"
+},
+"RU|6соток": {
+"id": "8902",
+"name": "6 Соток",
+"src": "epgone"
+},
+"RU|a1": {
+"id": "2492",
+"name": "A2 HD",
+"src": "epgone"
+},
+"RU|abpnews": {
+"id": "3988",
+"name": "A NEWS HD",
+"src": "epgone"
+},
+"RU|aljazeera": {
+"id": "AlJazeera.qa",
+"name": "Al Jazeera",
+"src": "m3upt"
+},
+"RU|aljazeera2": {
+"id": "AlJazeera.qa",
+"name": "Al Jazeera",
+"src": "m3upt"
+},
+"RU|angeltvrussian": {
+"id": "8754",
+"name": "Magic Russian HD",
+"src": "epgone"
+},
+"RU|ani": {
+"id": "2011",
+"name": "Ani",
+"src": "epgone"
+},
+"RU|animalplanet": {
+"id": "365",
+"name": "Animal Planet",
+"src": "epgone"
+},
+"RU|art": {
+"id": "ARTV.pt",
+"name": "ARTV",
+"src": "m3upt"
+},
+"RU|artenetworkorler": {
+"id": "5656",
+"name": "Arte DE",
+"src": "epgone"
+},
+"RU|astrakhanruастрахань": {
+"id": "2168",
+"name": "Астрахань 24",
+"src": "epgone"
+},
+"RU|babytime": {
+"id": "9029",
+"name": "Baby Time",
+"src": "epgone"
+},
+"RU|bigasia": {
+"id": "SonyEntertainmentTelevisionAsia.in",
+"name": "SET Asia",
+"src": "m3upt"
+},
+"RU|bloomberg": {
+"id": "BloombergTV.us",
+"name": "Bloomberg",
+"src": "m3upt"
+},
+"RU|bollywood": {
+"id": "1395",
+"name": "BollywooD HD",
+"src": "epgone"
+},
+"RU|bridge": {
+"id": "151",
+"name": "Bridge TV",
+"src": "epgone"
+},
+"RU|bridgehits": {
+"id": "2024",
+"name": "BRIDGE TV HITS",
+"src": "epgone"
+},
+"RU|bridgerock": {
+"id": "6188",
+"name": "Bridge Rock",
+"src": "epgone"
+},
+"RU|cafetv24": {
+"id": "3695",
+"name": "Film Cafe RO",
+"src": "epgone"
+},
+"RU|canale10": {
+"id": "Canal180.pt",
+"name": "Canal 180",
+"src": "m3upt"
+},
+"RU|canale2": {
+"id": "CanalQ.pt",
+"name": "Canal Q",
+"src": "m3upt"
+},
+"RU|cartoonclassics": {
+"id": "9183",
+"name": "Cartoon Classics",
+"src": "epgone"
+},
+"RU|cartoonnetwork": {
+"id": "CartoonNetwork.pt",
+"name": "Cartoon Network",
+"src": "m3upt"
+},
+"RU|cbsnews": {
+"id": "CBSNews247.us",
+"name": "CBS News",
+"src": "m3upt"
+},
+"RU|cgtnрусский": {
+"id": "2268",
+"name": "CGTN Русский HD orig",
+"src": "epgone"
+},
+"RU|channel10": {
+"id": "2622",
+"name": "TV 100 HD",
+"src": "epgone"
+},
+"RU|channel12": {
+"id": "1Plus1International.ua",
+"name": "1+1",
+"src": "m3upt"
+},
+"RU|channel4": {
+"id": "3819",
+"name": "TV 4",
+"src": "epgone"
+},
+"RU|channeloneeuropa": {
+"id": "681",
+"name": "Europa Plus TV",
+"src": "epgone"
+},
+"RU|cheddar": {
+"id": "8364",
+"name": "Cheddar News HD US",
+"src": "epgone"
+},
+"RU|cinema": {
+"id": "2754",
+"name": "Cinema",
+"src": "epgone"
+},
+"RU|cinematime": {
+"id": "2394",
+"name": "Cineman HD AM",
+"src": "epgone"
+},
+"RU|city": {
+"id": "11802",
+"name": "City TV BG",
+"src": "epgone"
+},
+"RU|cnn": {
+"id": "CNNInternational.us",
+"name": "CNN",
+"src": "m3upt"
+},
+"RU|cusanoitalia": {
+"id": "RaiItalia.it",
+"name": "Rai Italia",
+"src": "m3upt"
+},
+"RU|dance": {
+"id": "6275",
+"name": "FRESH Dance HD",
+"src": "epgone"
+},
+"RU|davinci": {
+"id": "410",
+"name": "Da Vinci",
+"src": "epgone"
+},
+"RU|deluxemusicdancebykontor": {
+"id": "88047",
+"name": "Deluxe Dance HD DE",
+"src": "epgone"
+},
+"RU|deluxemusicrap": {
+"id": "8044",
+"name": "Deluxe Music FHD DE",
+"src": "epgone"
+},
+"RU|discoverychannel": {
+"id": "DiscoveryChannel.pt",
+"name": "Discovery channel",
+"src": "m3upt"
+},
+"RU|ducktv": {
+"id": "2156",
+"name": "Duck TV",
+"src": "epgone"
+},
+"RU|dw": {
+"id": "DWEnglish.de",
+"name": "Deutsche Welle",
+"src": "m3upt"
+},
+"RU|dwrussian": {
+"id": "8790",
+"name": "Z! Russian HD",
+"src": "epgone"
+},
+"RU|dрайв": {
+"id": "2443",
+"name": "Драйв",
+"src": "epgone"
+},
+"RU|englishclub": {
+"id": "2155",
+"name": "ENGLISH CLUB TV",
+"src": "epgone"
+},
+"RU|estrella": {
+"id": "11651",
+"name": "Estrella TV US",
+"src": "epgone"
+},
+"RU|eurasia": {
+"id": "7517",
+"name": "Setanta Eurasia",
+"src": "epgone"
+},
+"RU|euronews": {
+"id": "EuronewsPortuguese.fr",
+"name": "Euronews",
+"src": "m3upt"
+},
+"RU|euronewsrussian": {
+"id": "2266",
+"name": "Euronews Russian TR",
+"src": "epgone"
+},
+"RU|euronewsпорусски": {
+"id": "2266",
+"name": "Euronews Russian TR",
+"src": "epgone"
+},
+"RU|europaplus": {
+"id": "681",
+"name": "Europa Plus TV",
+"src": "epgone"
+},
+"RU|eurosport1": {
+"id": "Eurosport1.pt",
+"name": "Eurosport 1",
+"src": "m3upt"
+},
+"RU|eurosport1russia": {
+"id": "11404",
+"name": "Eurosport 1 HD ES",
+"src": "epgone"
+},
+"RU|eurosport2russia": {
+"id": "11406",
+"name": "Eurosport 2 HD ES",
+"src": "epgone"
+},
+"RU|fano": {
+"id": "2359",
+"name": "FAN",
+"src": "epgone"
+},
+"RU|fashion": {
+"id": "8053",
+"name": "Fashion TV HD DE",
+"src": "epgone"
+},
+"RU|firstmusicchannelrussia": {
+"id": "2409",
+"name": "Music Box Russia",
+"src": "epgone"
+},
+"RU|fon": {
+"id": "680",
+"name": "FON Music",
+"src": "epgone"
+},
+"RU|fonmusic": {
+"id": "680",
+"name": "FON Music",
+"src": "epgone"
+},
+"RU|foodnetwork": {
+"id": "FoodNetworkEMEA.us",
+"name": "Food Network",
+"src": "m3upt"
+},
+"RU|france24espaol": {
+"id": "France24Espanol.fr",
+"name": "France 24",
+"src": "m3upt"
+},
+"RU|globo": {
+"id": "Globo.pt",
+"name": "Globo",
+"src": "m3upt"
+},
+"RU|h2": {
+"id": "2356",
+"name": "H2",
+"src": "epgone"
+},
+"RU|hgtn": {
+"id": "CGTN.cn",
+"name": "CGTN",
+"src": "m3upt"
+},
+"RU|home": {
+"id": "2745",
+"name": "Home 4K",
+"src": "epgone"
+},
+"RU|horosheekino": {
+"id": "2397",
+"name": "Hay Kino AM",
+"src": "epgone"
+},
+"RU|icimontreal": {
+"id": "3569",
+"name": "ICI RDI HD CA",
+"src": "epgone"
+},
+"RU|icitl": {
+"id": "ICITele.ca",
+"name": "ICI Television",
+"src": "m3upt"
+},
+"RU|inter": {
+"id": "2102",
+"name": "Enter",
+"src": "epgone"
+},
+"RU|investigationdiscovery": {
+"id": "InvestigationDiscoveryEurope.us",
+"name": "ID Investigation Discovery",
+"src": "m3upt"
+},
+"RU|istoriya": {
+"id": "1394",
+"name": "History",
+"src": "epgone"
+},
+"RU|kanizsa": {
+"id": "KanucaTV.ao",
+"name": "Kanuca TV",
+"src": "m3upt"
+},
+"RU|khl": {
+"id": "2048",
+"name": "KHL",
+"src": "epgone"
+},
+"RU|kika": {
+"id": "5659",
+"name": "KIKA HD DE",
+"src": "epgone"
+},
+"RU|kineko": {
+"id": "9092",
+"name": "KinoKazka",
+"src": "epgone"
+},
+"RU|kino1": {
+"id": "4466",
+"name": "KinoJam 1 HD",
+"src": "epgone"
+},
+"RU|kinofon": {
+"id": "8920",
+"name": "Kinosweet HD",
+"src": "epgone"
+},
+"RU|kinohit": {
+"id": "8921",
+"name": "Kinowood HD",
+"src": "epgone"
+},
+"RU|kinojam": {
+"id": "4466",
+"name": "KinoJam 1 HD",
+"src": "epgone"
+},
+"RU|kinokomedija": {
+"id": "9092",
+"name": "KinoKazka",
+"src": "epgone"
+},
+"RU|kinolampa": {
+"id": "9092",
+"name": "KinoKazka",
+"src": "epgone"
+},
+"RU|kinomix": {
+"id": "4787",
+"name": "KinoXXX",
+"src": "epgone"
+},
+"RU|kinomix2": {
+"id": "4467",
+"name": "KinoJam 2 HD",
+"src": "epgone"
+},
+"RU|kinopremyera": {
+"id": "8919",
+"name": "Kino Premiere HD",
+"src": "epgone"
+},
+"RU|kinosemja": {
+"id": "4466",
+"name": "KinoJam 1 HD",
+"src": "epgone"
+},
+"RU|kinoseriya": {
+"id": "9092",
+"name": "KinoKazka",
+"src": "epgone"
+},
+"RU|kinosvidanie": {
+"id": "8920",
+"name": "Kinosweet HD",
+"src": "epgone"
+},
+"RU|kinouzhas": {
+"id": "9092",
+"name": "KinoKazka",
+"src": "epgone"
+},
+"RU|kinowalk": {
+"id": "9092",
+"name": "KinoKazka",
+"src": "epgone"
+},
+"RU|knmusic": {
+"id": "680",
+"name": "FON Music",
+"src": "epgone"
+},
+"RU|komedia": {
+"id": "2422",
+"name": "HD Media",
+"src": "epgone"
+},
+"RU|kostar": {
+"id": "StarMovies.pt",
+"name": "Star Movies",
+"src": "m3upt"
+},
+"RU|la7": {
+"id": "La1.es",
+"name": "La 1",
+"src": "m3upt"
+},
+"RU|lacnews24": {
+"id": "6470",
+"name": "Rai News 24 HD",
+"src": "epgone"
+},
+"RU|life": {
+"id": "415",
+"name": "HD Life",
+"src": "epgone"
+},
+"RU|luxury": {
+"id": "2759",
+"name": "Luxury",
+"src": "epgone"
+},
+"RU|lяmинор": {
+"id": "2408",
+"name": "Ля-минор ТВ",
+"src": "epgone"
+},
+"RU|maidan": {
+"id": "11782",
+"name": "Maidan (Татарстан)",
+"src": "epgone"
+},
+"RU|maidantvтатарстан": {
+"id": "2042",
+"name": "МАТЧ! СТРАНА",
+"src": "epgone"
+},
+"RU|max": {
+"id": "SonyMax.uk",
+"name": "MAX",
+"src": "m3upt"
+},
+"RU|mcmtop": {
+"id": "MCMTop.fr",
+"name": "MCM Top",
+"src": "m3upt"
+},
+"RU|mitvжакивкусто": {
+"id": "5881",
+"name": "Живи Активно HD",
+"src": "epgone"
+},
+"RU|mitvнашсад": {
+"id": "11353",
+"name": "Наше Наследие HD",
+"src": "epgone"
+},
+"RU|mma": {
+"id": "8841",
+"name": "MMA TIME HD",
+"src": "epgone"
+},
+"RU|mtvlebanon": {
+"id": "MTVLive.uk",
+"name": "MTV Live",
+"src": "m3upt"
+},
+"RU|mtvvolgograd": {
+"id": "8081",
+"name": "MTV HD DE",
+"src": "epgone"
+},
+"RU|mузыкапервого": {
+"id": "617",
+"name": "Точка Отрыва",
+"src": "epgone"
+},
+"RU|nano": {
+"id": "2428",
+"name": "Nano",
+"src": "epgone"
+},
+"RU|nanoнано": {
+"id": "2521",
+"name": "Нано ТВ HD",
+"src": "epgone"
+},
+"RU|natgeopeople": {
+"id": "223",
+"name": "Nat Geo Wild",
+"src": "epgone"
+},
+"RU|natgeowild": {
+"id": "223",
+"name": "Nat Geo Wild",
+"src": "epgone"
+},
+"RU|nationalgeographic": {
+"id": "NationalGeographic.pt",
+"name": "National Geographic",
+"src": "m3upt"
+},
+"RU|nbcnews": {
+"id": "NBCNewsNOW.us",
+"name": "NBC News NOW",
+"src": "m3upt"
+},
+"RU|ndrhamburg": {
+"id": "5664",
+"name": "NDR HD (Niedersachsen) DE",
+"src": "epgone"
+},
+"RU|ndtvprofit": {
+"id": "3396",
+"name": "NDTV 24x7 IN",
+"src": "epgone"
+},
+"RU|newsmax": {
+"id": "8488",
+"name": "Newsmax TV HD US",
+"src": "epgone"
+},
+"RU|nickelodeon": {
+"id": "Nickelodeon.pt",
+"name": "Nickelodeon",
+"src": "m3upt"
+},
+"RU|nickjr": {
+"id": "NickJr.pt",
+"name": "Nick Jr.",
+"src": "m3upt"
+},
+"RU|nika": {
+"id": "3333",
+"name": "NIKI Kids HD UA",
+"src": "epgone"
+},
+"RU|nrsr": {
+"id": "3929",
+"name": "NR1 HD TR",
+"src": "epgone"
+},
+"RU|ntm": {
+"id": "7591",
+"name": "NM Television HD",
+"src": "epgone"
+},
+"RU|nts": {
+"id": "9786",
+"name": "NTS MD",
+"src": "epgone"
+},
+"RU|ntv+1": {
+"id": "2601",
+"name": "NTV",
+"src": "epgone"
+},
+"RU|ntvlaw": {
+"id": "2601",
+"name": "NTV",
+"src": "epgone"
+},
+"RU|ntvmir": {
+"id": "2601",
+"name": "NTV",
+"src": "epgone"
+},
+"RU|ntvseries": {
+"id": "5198",
+"name": "VF Series",
+"src": "epgone"
+},
+"RU|o2tv": {
+"id": "3287",
+"name": "2TV LT",
+"src": "epgone"
+},
+"RU|okhotairybalka": {
+"id": "2419",
+"name": "OKHOTA I RYBALKA LV",
+"src": "epgone"
+},
+"RU|prima": {
+"id": "3737",
+"name": "Prima TV RO",
+"src": "epgone"
+},
+"RU|primatvnapoli": {
+"id": "3737",
+"name": "Prima TV RO",
+"src": "epgone"
+},
+"RU|pro": {
+"id": "3739",
+"name": "Pro TV RO",
+"src": "epgone"
+},
+"RU|qazaqstanказахстан": {
+"id": "5147",
+"name": "MM Катастрофа HD",
+"src": "epgone"
+},
+"RU|qazsportказахстан": {
+"id": "7509",
+"name": "QazSport HD",
+"src": "epgone"
+},
+"RU|radiokisskissitalia": {
+"id": "6117",
+"name": "Kiss Kiss Italia HD",
+"src": "epgone"
+},
+"RU|radiokisskissnapoli": {
+"id": "6117",
+"name": "Kiss Kiss Italia HD",
+"src": "epgone"
+},
+"RU|raiitaliaasiaeaustralia": {
+"id": "RaiItalia.it",
+"name": "Rai Italia",
+"src": "m3upt"
+},
+"RU|raiitaliaeuropaeafrica": {
+"id": "RaiItalia.it",
+"name": "Rai Italia",
+"src": "m3upt"
+},
+"RU|raiitalianordamerica": {
+"id": "RaiItalia.it",
+"name": "Rai Italia",
+"src": "m3upt"
+},
+"RU|raiitaliasudamerica": {
+"id": "RaiItalia.it",
+"name": "Rai Italia",
+"src": "m3upt"
+},
+"RU|raiworldpremium": {
+"id": "6463",
+"name": "Rai Premium",
+"src": "epgone"
+},
+"RU|raz3": {
+"id": "6459",
+"name": "RAI 3 HD",
+"src": "epgone"
+},
+"RU|red": {
+"id": "311",
+"name": ".red",
+"src": "epgone"
+},
+"RU|red+": {
+"id": "311",
+"name": ".red",
+"src": "epgone"
+},
+"RU|retetvitalia": {
+"id": "RaiItalia.it",
+"name": "Rai Italia",
+"src": "m3upt"
+},
+"RU|retro": {
+"id": "6280",
+"name": "FRESH Retro HD",
+"src": "epgone"
+},
+"RU|rt": {
+"id": "2269",
+"name": "RT",
+"src": "epgone"
+},
+"RU|rtenespanol": {
+"id": "EuronewsSpanish.fr",
+"name": "Euronews Español",
+"src": "m3upt"
+},
+"RU|rtespaol": {
+"id": "EuronewsSpanish.fr",
+"name": "Euronews Español",
+"src": "m3upt"
+},
+"RU|rtg": {
+"id": "648",
+"name": "RTG HD",
+"src": "epgone"
+},
+"RU|rtl1025": {
+"id": "RTL.hr",
+"name": "RTL",
+"src": "m3upt"
+},
+"RU|rtp": {
+"id": "2269",
+"name": "RT",
+"src": "epgone"
+},
+"RU|rttr": {
+"id": "5972",
+"name": "KRT TR",
+"src": "epgone"
+},
+"RU|rtд": {
+"id": "2269",
+"name": "RT",
+"src": "epgone"
+},
+"RU|rtдрусский": {
+"id": "1570",
+"name": "Русский детектив",
+"src": "epgone"
+},
+"RU|ru": {
+"id": "2378",
+"name": "[Spectrum] truTV HD",
+"src": "epgone"
+},
+"RU|rus": {
+"id": "2277",
+"name": "RU TV",
+"src": "epgone"
+},
+"RU|rutube": {
+"id": "2277",
+"name": "RU TV",
+"src": "epgone"
+},
+"RU|rv": {
+"id": "2277",
+"name": "RU TV",
+"src": "epgone"
+},
+"RU|rvisionкинопанорама": {
+"id": "566",
+"name": "КИНОПРЕМЬЕРА HD",
+"src": "epgone"
+},
+"RU|rybalkaiokhota": {
+"id": "2419",
+"name": "OKHOTA I RYBALKA LV",
+"src": "epgone"
+},
+"RU|sabcnews": {
+"id": "3988",
+"name": "A NEWS HD",
+"src": "epgone"
+},
+"RU|scifi": {
+"id": "516",
+"name": ".sci-fi",
+"src": "epgone"
+},
+"RU|shoppinglive": {
+"id": "2301",
+"name": "Shopping Live",
+"src": "epgone"
+},
+"RU|shot": {
+"id": "431",
+"name": "SHOT TV",
+"src": "epgone"
+},
+"RU|smile": {
+"id": "5900",
+"name": "Z! Smile HD",
+"src": "epgone"
+},
+"RU|sochi24": {
+"id": "6035",
+"name": "Sochi Live HD",
+"src": "epgone"
+},
+"RU|sochilive": {
+"id": "6035",
+"name": "Sochi Live HD",
+"src": "epgone"
+},
+"RU|sportivnyy": {
+"id": "SportingTV.pt",
+"name": "Sporting TV",
+"src": "m3upt"
+},
+"RU|starcinema": {
+"id": "3201",
+"name": "Lust Cinema",
+"src": "epgone"
+},
+"RU|startair": {
+"id": "6241",
+"name": "START Air HD",
+"src": "epgone"
+},
+"RU|supergeroi": {
+"id": "SuperTennis.it",
+"name": "SuperTennis",
+"src": "m3upt"
+},
+"RU|superj": {
+"id": "11920",
+"name": "Super+ HD UA",
+"src": "epgone"
+},
+"RU|t24": {
+"id": "2615",
+"name": "24 HD",
+"src": "epgone"
+},
+"RU|tcf": {
+"id": "3651",
+"name": "TCM CA",
+"src": "epgone"
+},
+"RU|telebelluno": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"RU|telecafe": {
+"id": "Telesur.ve",
+"name": "Telesur",
+"src": "m3upt"
+},
+"RU|teledom": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"RU|telefoggia": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"RU|telefriuli": {
+"id": "Telesur.ve",
+"name": "Telesur",
+"src": "m3upt"
+},
+"RU|teleischia": {
+"id": "Telesur.ve",
+"name": "Telesur",
+"src": "m3upt"
+},
+"RU|telelaccoameno": {
+"id": "5695",
+"name": "Telecinco HD ES",
+"src": "epgone"
+},
+"RU|telemajg": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"RU|telemistretta": {
+"id": "Telesur.ve",
+"name": "Telesur",
+"src": "m3upt"
+},
+"RU|teleone": {
+"id": "11868",
+"name": "Tele 5 HD DE",
+"src": "epgone"
+},
+"RU|telerama": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"RU|teleritmo": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"RU|teleromadue": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"RU|teleromagna": {
+"id": "2257",
+"name": "Telemundo",
+"src": "epgone"
+},
+"RU|teletricolore": {
+"id": "11868",
+"name": "Tele 5 HD DE",
+"src": "epgone"
+},
+"RU|telplus": {
+"id": "Telesur.ve",
+"name": "Telesur",
+"src": "m3upt"
+},
+"RU|terra": {
+"id": "7632",
+"name": "TERRA",
+"src": "epgone"
+},
+"RU|tgcom24": {
+"id": "SkyTG24.it",
+"name": "Sky TG24",
+"src": "m3upt"
+},
+"RU|theexplorers": {
+"id": "9082",
+"name": "The Explorers",
+"src": "epgone"
+},
+"RU|tiji": {
+"id": "555",
+"name": "Tiji TV",
+"src": "epgone"
+},
+"RU|tkr": {
+"id": "3893",
+"name": "TJK TV",
+"src": "epgone"
+},
+"RU|tlc": {
+"id": "TLC.pt",
+"name": "TLC",
+"src": "m3upt"
+},
+"RU|tlcfinland": {
+"id": "3666",
+"name": "TLC CA",
+"src": "epgone"
+},
+"RU|tnt4": {
+"id": "2343",
+"name": "TNT",
+"src": "epgone"
+},
+"RU|topmoment": {
+"id": "5118",
+"name": "TOP HD",
+"src": "epgone"
+},
+"RU|topsecret": {
+"id": "275",
+"name": "Top Secret",
+"src": "epgone"
+},
+"RU|travel": {
+"id": "TravelChannel.us",
+"name": "Travel Channel",
+"src": "m3upt"
+},
+"RU|trtebaortaokul": {
+"id": "3973",
+"name": "TRT EBATV ORTAOKUL",
+"src": "epgone"
+},
+"RU|trtkurd": {
+"id": "5972",
+"name": "KRT TR",
+"src": "epgone"
+},
+"RU|trtmzik": {
+"id": "3924",
+"name": "TRT Muzik HD TR",
+"src": "epgone"
+},
+"RU|tsdtvarezzo": {
+"id": "Mezzo.fr",
+"name": "Mezzo",
+"src": "m3upt"
+},
+"RU|tv21": {
+"id": "2195",
+"name": "2+2",
+"src": "epgone"
+},
+"RU|tvbricsrussian": {
+"id": "4762",
+"name": "BCU Russian HD",
+"src": "epgone"
+},
+"RU|tvmchannel": {
+"id": "TVMInternacional.mz",
+"name": "TVM",
+"src": "m3upt"
+},
+"RU|tvoe": {
+"id": "TVEInternacionalEuropeAsia.es",
+"name": "TVEi",
+"src": "m3upt"
+},
+"RU|tvrain": {
+"id": "6462",
+"name": "Rai Movie HD",
+"src": "epgone"
+},
+"RU|tvгубернияворонеж": {
+"id": "6751",
+"name": "Губерния (Хабаровск)",
+"src": "epgone"
+},
+"RU|univer": {
+"id": "5600",
+"name": "Univer TV HD",
+"src": "epgone"
+},
+"RU|velesкинопленка": {
+"id": "8761",
+"name": "VeleS Киноплёнка",
+"src": "epgone"
+},
+"RU|velesкиносерия": {
+"id": "8762",
+"name": "VeleS Киносерия",
+"src": "epgone"
+},
+"RU|velesкриминальный": {
+"id": "8762",
+"name": "VeleS Киносерия",
+"src": "epgone"
+},
+"RU|velesссср": {
+"id": "8765",
+"name": "VeleS СССР",
+"src": "epgone"
+},
+"RU|velesстрашное": {
+"id": "8764",
+"name": "VeleS Страшное",
+"src": "epgone"
+},
+"RU|veseljaktvсловения": {
+"id": "8762",
+"name": "VeleS Киносерия",
+"src": "epgone"
+},
+"RU|vhsка": {
+"id": "9065",
+"name": "VHS-ка HD",
+"src": "epgone"
+},
+"RU|vhsкино": {
+"id": "2804",
+"name": "Кино UHD",
+"src": "epgone"
+},
+"RU|viasatexplore": {
+"id": "521",
+"name": "Viasat Explore",
+"src": "epgone"
+},
+"RU|viasatkinocomedy": {
+"id": "8880",
+"name": "Viasat Kino Comedy HD",
+"src": "epgone"
+},
+"RU|viasatkinomegahit": {
+"id": "7944",
+"name": "Viasat Kino Action",
+"src": "epgone"
+},
+"RU|viasatkinoworld": {
+"id": "8880",
+"name": "Viasat Kino Comedy HD",
+"src": "epgone"
+},
+"RU|viju+sport": {
+"id": "8909",
+"name": "Divi Sport HD",
+"src": "epgone"
+},
+"RU|vijuhistory": {
+"id": "277",
+"name": "Viju History",
+"src": "epgone"
+},
+"RU|vijutv1000новелла": {
+"id": "9057",
+"name": "Viju TV1000 Новелла HD",
+"src": "epgone"
+},
+"RU|vijutv1000русское": {
+"id": "9057",
+"name": "Viju TV1000 Новелла HD",
+"src": "epgone"
+},
+"RU|wdr": {
+"id": "5658",
+"name": "WDR HD (Aachen) DE",
+"src": "epgone"
+},
+"RU|worldfashion": {
+"id": "2242",
+"name": "World Fashion Channel",
+"src": "epgone"
+},
+"RU|wwe": {
+"id": "WWENetwork.us",
+"name": "WWE Network",
+"src": "m3upt"
+},
+"RU|za": {
+"id": "ZapViva.ao",
+"name": "ZAP Viva",
+"src": "m3upt"
+},
+"RU|абакан24хакасия": {
+"id": "5777",
+"name": "Абакан 24",
+"src": "epgone"
+},
+"RU|авто24": {
+"id": "2008",
+"name": "Авто 24",
+"src": "epgone"
+},
+"RU|автоплюс": {
+"id": "153",
+"name": "Авто Плюс",
+"src": "epgone"
+},
+"RU|аист": {
+"id": "5816",
+"name": "Аист (Иркутск, DreamNet)",
+"src": "epgone"
+},
+"RU|аистиркутскаяобласть": {
+"id": "9002",
+"name": "Советская киноклассика HD",
+"src": "epgone"
+},
+"RU|аистореховозуево": {
+"id": "7879",
+"name": "Афонтово (Красноярск)",
+"src": "epgone"
+},
+"RU|аква": {
+"id": "8885",
+"name": "Аверс",
+"src": "epgone"
+},
+"RU|алмазныйкрай": {
+"id": "2410",
+"name": "Курай HD",
+"src": "epgone"
+},
+"RU|андийцы": {
+"id": "798",
+"name": "ИНДИЙСКОЕ КИНО",
+"src": "epgone"
+},
+"RU|анжелика": {
+"id": "7597",
+"name": "Чижик HD",
+"src": "epgone"
+},
+"RU|арис24": {
+"id": "7708",
+"name": "Арис 24 HD",
+"src": "epgone"
+},
+"RU|арис24башкортостан": {
+"id": "2291",
+"name": "Баршкортостан 24 FHD",
+"src": "epgone"
+},
+"RU|арт": {
+"id": "9080",
+"name": "Арт",
+"src": "epgone"
+},
+"RU|архыз24": {
+"id": "2157",
+"name": "Архыз 24",
+"src": "epgone"
+},
+"RU|аств": {
+"id": "2543",
+"name": "СТВ",
+"src": "epgone"
+},
+"RU|астрахан24": {
+"id": "2168",
+"name": "Астрахань 24",
+"src": "epgone"
+},
+"RU|астрахань2": {
+"id": "2168",
+"name": "Астрахань 24",
+"src": "epgone"
+},
+"RU|астрахань24": {
+"id": "2168",
+"name": "Астрахань 24",
+"src": "epgone"
+},
+"RU|астрахань24астрахань": {
+"id": "2168",
+"name": "Астрахань 24",
+"src": "epgone"
+},
+"RU|астрахань8": {
+"id": "2168",
+"name": "Астрахань 24",
+"src": "epgone"
+},
+"RU|астрахань9": {
+"id": "2168",
+"name": "Астрахань 24",
+"src": "epgone"
+},
+"RU|астраханьru": {
+"id": "2168",
+"name": "Астрахань 24",
+"src": "epgone"
+},
+"RU|атвставрополь": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|аутсорс": {
+"id": "8885",
+"name": "Аверс",
+"src": "epgone"
+},
+"RU|бiгудi": {
+"id": "2197",
+"name": "Бiгудi",
+"src": "epgone"
+},
+"RU|барашекшон": {
+"id": "6012",
+"name": "Радио Шансон HD",
+"src": "epgone"
+},
+"RU|барнаул3": {
+"id": "2540",
+"name": "Беларусь 3",
+"src": "epgone"
+},
+"RU|барнаул4": {
+"id": "11938",
+"name": "Беларусь 4 HD (Брест) BY",
+"src": "epgone"
+},
+"RU|барнаул5": {
+"id": "2541",
+"name": "Беларусь 5 BY",
+"src": "epgone"
+},
+"RU|барсиваново": {
+"id": "2538",
+"name": "Беларусь 1",
+"src": "epgone"
+},
+"RU|башкортостан24башкортостан": {
+"id": "2291",
+"name": "Баршкортостан 24 FHD",
+"src": "epgone"
+},
+"RU|беларусь2": {
+"id": "2539",
+"name": "Беларусь 2",
+"src": "epgone"
+},
+"RU|беларусь24": {
+"id": "2539",
+"name": "Беларусь 2",
+"src": "epgone"
+},
+"RU|беларусь24беларусь": {
+"id": "2539",
+"name": "Беларусь 2",
+"src": "epgone"
+},
+"RU|беларусь3": {
+"id": "2540",
+"name": "Беларусь 3",
+"src": "epgone"
+},
+"RU|беларусь4беларусь": {
+"id": "11938",
+"name": "Беларусь 4 HD (Брест) BY",
+"src": "epgone"
+},
+"RU|беларусь4гомель": {
+"id": "11938",
+"name": "Беларусь 4 HD (Брест) BY",
+"src": "epgone"
+},
+"RU|беларусь5беларусь": {
+"id": "2541",
+"name": "Беларусь 5 BY",
+"src": "epgone"
+},
+"RU|белгород24": {
+"id": "6756",
+"name": "Волга 24 HD",
+"src": "epgone"
+},
+"RU|белгород24белгородскаяобласть": {
+"id": "2832",
+"name": "Блокбастер HD",
+"src": "epgone"
+},
+"RU|благаявесть": {
+"id": "4627",
+"name": "Белсат HD",
+"src": "epgone"
+},
+"RU|большаяазия": {
+"id": "2417",
+"name": "Большая Азия HD",
+"src": "epgone"
+},
+"RU|братаны": {
+"id": "4627",
+"name": "Белсат HD",
+"src": "epgone"
+},
+"RU|брянскаягуберниябрянск": {
+"id": "2300",
+"name": "Брянская Губерния",
+"src": "epgone"
+},
+"RU|бст24": {
+"id": "9621",
+"name": "БСТ 24 (Братск)",
+"src": "epgone"
+},
+"RU|бст24братск": {
+"id": "9621",
+"name": "БСТ 24 (Братск)",
+"src": "epgone"
+},
+"RU|бстбашкортостан": {
+"id": "4629",
+"name": "Мир Баскетбола",
+"src": "epgone"
+},
+"RU|вгостяхусказки": {
+"id": "2027",
+"name": "В гостях у сказки",
+"src": "epgone"
+},
+"RU|великиелукистройка1": {
+"id": "9002",
+"name": "Советская киноклассика HD",
+"src": "epgone"
+},
+"RU|вера24": {
+"id": "7694",
+"name": "Самара 24",
+"src": "epgone"
+},
+"RU|верхняясалда6": {
+"id": "20",
+"name": "Первый канал +6",
+"src": "epgone"
+},
+"RU|вестифм": {
+"id": "11780",
+"name": "Радио Вести ФМ (Ставрополь)",
+"src": "epgone"
+},
+"RU|ветта24": {
+"id": "6756",
+"name": "Волга 24 HD",
+"src": "epgone"
+},
+"RU|вистел": {
+"id": "1754",
+"name": "НТВ Сериал",
+"src": "epgone"
+},
+"RU|витрина": {
+"id": "11797",
+"name": "ВОТ ТВ HD (Липецк)",
+"src": "epgone"
+},
+"RU|витринатвfd": {
+"id": "6742",
+"name": "Панорама ТВ FHD Тверь",
+"src": "epgone"
+},
+"RU|вместерф": {
+"id": "2398",
+"name": "Вместе-РФ",
+"src": "epgone"
+},
+"RU|волга": {
+"id": "2468",
+"name": "Волга",
+"src": "epgone"
+},
+"RU|волга24нижнийновгород": {
+"id": "6756",
+"name": "Волга 24 HD",
+"src": "epgone"
+},
+"RU|волейбол": {
+"id": "11428",
+"name": "Волейбол HD",
+"src": "epgone"
+},
+"RU|волжский+": {
+"id": "2444",
+"name": "Мужской",
+"src": "epgone"
+},
+"RU|вопросыиответы": {
+"id": "2451",
+"name": "Вопросы и ответы",
+"src": "epgone"
+},
+"RU|врангель13": {
+"id": "2538",
+"name": "Беларусь 1",
+"src": "epgone"
+},
+"RU|врангель15": {
+"id": "2541",
+"name": "Беларусь 5 BY",
+"src": "epgone"
+},
+"RU|врангель2": {
+"id": "2539",
+"name": "Беларусь 2",
+"src": "epgone"
+},
+"RU|врангель25": {
+"id": "6756",
+"name": "Волга 24 HD",
+"src": "epgone"
+},
+"RU|врангель27": {
+"id": "6756",
+"name": "Волга 24 HD",
+"src": "epgone"
+},
+"RU|врангель28": {
+"id": "6756",
+"name": "Волга 24 HD",
+"src": "epgone"
+},
+"RU|врангель29": {
+"id": "6756",
+"name": "Волга 24 HD",
+"src": "epgone"
+},
+"RU|врангель3": {
+"id": "2540",
+"name": "Беларусь 3",
+"src": "epgone"
+},
+"RU|врангель40": {
+"id": "6756",
+"name": "Волга 24 HD",
+"src": "epgone"
+},
+"RU|врангель41": {
+"id": "6756",
+"name": "Волга 24 HD",
+"src": "epgone"
+},
+"RU|врангель45": {
+"id": "6756",
+"name": "Волга 24 HD",
+"src": "epgone"
+},
+"RU|врангель6": {
+"id": "20",
+"name": "Первый канал +6",
+"src": "epgone"
+},
+"RU|всяуфабашкортостан": {
+"id": "5722",
+"name": "Вся Уфа",
+"src": "epgone"
+},
+"RU|глазов2": {
+"id": "2508",
+"name": "Глазами Туриста HD",
+"src": "epgone"
+},
+"RU|греция2": {
+"id": "6751",
+"name": "Губерния (Хабаровск)",
+"src": "epgone"
+},
+"RU|грозныйчеченскаяреспублика": {
+"id": "9002",
+"name": "Советская киноклассика HD",
+"src": "epgone"
+},
+"RU|губерния": {
+"id": "6751",
+"name": "Губерния (Хабаровск)",
+"src": "epgone"
+},
+"RU|данцертвлангепас": {
+"id": "933",
+"name": "ТНВ Планета (Татарстан)",
+"src": "epgone"
+},
+"RU|данцертвстрежевой": {
+"id": "1754",
+"name": "НТВ Сериал",
+"src": "epgone"
+},
+"RU|дача": {
+"id": "8890",
+"name": "Дача",
+"src": "epgone"
+},
+"RU|девятка": {
+"id": "2457",
+"name": "Точка ТВ",
+"src": "epgone"
+},
+"RU|девяткакиров": {
+"id": "9002",
+"name": "Советская киноклассика HD",
+"src": "epgone"
+},
+"RU|детскиймир": {
+"id": "923",
+"name": "Детский Мир HD",
+"src": "epgone"
+},
+"RU|детскоекино": {
+"id": "798",
+"name": "ИНДИЙСКОЕ КИНО",
+"src": "epgone"
+},
+"RU|диалогиорыбалке": {
+"id": "2627",
+"name": "Диалоги о рыбалке",
+"src": "epgone"
+},
+"RU|дикаяохота": {
+"id": "2483",
+"name": "Дикая охота HD",
+"src": "epgone"
+},
+"RU|дикаярыбалка": {
+"id": "2484",
+"name": "Дикая рыбалка HD",
+"src": "epgone"
+},
+"RU|дикий": {
+"id": "2283",
+"name": "Дикий",
+"src": "epgone"
+},
+"RU|димград24": {
+"id": "7694",
+"name": "Самара 24",
+"src": "epgone"
+},
+"RU|доктор": {
+"id": "16",
+"name": "Доктор",
+"src": "epgone"
+},
+"RU|домашний": {
+"id": "304",
+"name": "Домашний",
+"src": "epgone"
+},
+"RU|домкино": {
+"id": "834",
+"name": "Дом Кино",
+"src": "epgone"
+},
+"RU|домкиноfd": {
+"id": "834",
+"name": "Дом Кино",
+"src": "epgone"
+},
+"RU|домкинопремиум": {
+"id": "2020",
+"name": "Дом Кино Премиум HD",
+"src": "epgone"
+},
+"RU|дорама": {
+"id": "2174",
+"name": "Дорама",
+"src": "epgone"
+},
+"RU|душевное": {
+"id": "2019",
+"name": "Душевное HD",
+"src": "epgone"
+},
+"RU|дім": {
+"id": "8891",
+"name": "Дім HD",
+"src": "epgone"
+},
+"RU|евразия": {
+"id": "6670",
+"name": "Евразия (Орск)",
+"src": "epgone"
+},
+"RU|евразияорск": {
+"id": "6670",
+"name": "Евразия (Орск)",
+"src": "epgone"
+},
+"RU|еврокино": {
+"id": "352",
+"name": "Еврокино",
+"src": "epgone"
+},
+"RU|екатеринбург1": {
+"id": "690",
+"name": "Санкт-Петербург",
+"src": "epgone"
+},
+"RU|екатеринбург2": {
+"id": "690",
+"name": "Санкт-Петербург",
+"src": "epgone"
+},
+"RU|екатеринбург3": {
+"id": "690",
+"name": "Санкт-Петербург",
+"src": "epgone"
+},
+"RU|екатеринбург4": {
+"id": "690",
+"name": "Санкт-Петербург",
+"src": "epgone"
+},
+"RU|енисей": {
+"id": "5819",
+"name": "Енисей (Красноярск)",
+"src": "epgone"
+},
+"RU|енисейкрасноярск": {
+"id": "5819",
+"name": "Енисей (Красноярск)",
+"src": "epgone"
+},
+"RU|загороднаяжизнь": {
+"id": "2298",
+"name": "Загородная Жизнь",
+"src": "epgone"
+},
+"RU|зазапорожскаяобласть": {
+"id": "8863",
+"name": "Радіо Закарпаття FM",
+"src": "epgone"
+},
+"RU|затвfd": {
+"id": "2431",
+"name": "Зоо ТВ",
+"src": "epgone"
+},
+"RU|звезда": {
+"id": "405",
+"name": "Звезда",
+"src": "epgone"
+},
+"RU|звездаfd": {
+"id": "3035",
+"name": "Звезда +3 (Омск)",
+"src": "epgone"
+},
+"RU|звездаплюс": {
+"id": "4661",
+"name": "Звезда Плюс",
+"src": "epgone"
+},
+"RU|здоровье": {
+"id": "2449",
+"name": "Здоровое ТВ",
+"src": "epgone"
+},
+"RU|зоопарк": {
+"id": "7889",
+"name": "Окко Спорт HD",
+"src": "epgone"
+},
+"RU|известия": {
+"id": "2271",
+"name": "Известия",
+"src": "epgone"
+},
+"RU|измаiл": {
+"id": "2952",
+"name": "Кинозал 1 (Триколор)",
+"src": "epgone"
+},
+"RU|иллюзион+": {
+"id": "2403",
+"name": "Иллюзион +",
+"src": "epgone"
+},
+"RU|инсайт": {
+"id": "2442",
+"name": "Смайл ТВ",
+"src": "epgone"
+},
+"RU|иркутск2": {
+"id": "4642",
+"name": "Россия К +2 (Пермь)",
+"src": "epgone"
+},
+"RU|иркутск7": {
+"id": "11343",
+"name": "КиноКульт HD",
+"src": "epgone"
+},
+"RU|истокиорловскаяобласть": {
+"id": "9002",
+"name": "Советская киноклассика HD",
+"src": "epgone"
+},
+"RU|к16": {
+"id": "2100",
+"name": "K1",
+"src": "epgone"
+},
+"RU|калейдоскоп": {
+"id": "2761",
+"name": "Калейдоскоп ТВ",
+"src": "epgone"
+},
+"RU|камеди": {
+"id": "2836",
+"name": "Камеди HD",
+"src": "epgone"
+},
+"RU|камин": {
+"id": "2836",
+"name": "Камеди HD",
+"src": "epgone"
+},
+"RU|карпов": {
+"id": "2032",
+"name": "Крик ТВ HD",
+"src": "epgone"
+},
+"RU|карусельfd": {
+"id": "740",
+"name": "Карусель",
+"src": "epgone"
+},
+"RU|катунь24": {
+"id": "5705",
+"name": "Катунь 24",
+"src": "epgone"
+},
+"RU|кварц": {
+"id": "1700",
+"name": "КВН ТВ",
+"src": "epgone"
+},
+"RU|кварцподольск": {
+"id": "2761",
+"name": "Калейдоскоп ТВ",
+"src": "epgone"
+},
+"RU|кино": {
+"id": "1037",
+"name": "КИНО ТВ",
+"src": "epgone"
+},
+"RU|кино1": {
+"id": "6258",
+"name": "Tviksel Кино 1 International",
+"src": "epgone"
+},
+"RU|кинобезграниц": {
+"id": "2407",
+"name": "Киноман",
+"src": "epgone"
+},
+"RU|кинокомедия": {
+"id": "821",
+"name": "КИНОКОМЕДИЯ",
+"src": "epgone"
+},
+"RU|киноман": {
+"id": "2407",
+"name": "Киноман",
+"src": "epgone"
+},
+"RU|киноменю": {
+"id": "2407",
+"name": "Киноман",
+"src": "epgone"
+},
+"RU|киномикс": {
+"id": "644",
+"name": "КИНОМИКС",
+"src": "epgone"
+},
+"RU|кинопоказ": {
+"id": "2834",
+"name": "Кинопоказ HD",
+"src": "epgone"
+},
+"RU|кинопремьера": {
+"id": "566",
+"name": "КИНОПРЕМЬЕРА HD",
+"src": "epgone"
+},
+"RU|киносезон": {
+"id": "11341",
+"name": "КиноСезон HD",
+"src": "epgone"
+},
+"RU|киносемья": {
+"id": "987",
+"name": "КИНОСЕМЬЯ",
+"src": "epgone"
+},
+"RU|киносерия": {
+"id": "799",
+"name": "КИНОСЕРИЯ",
+"src": "epgone"
+},
+"RU|кинотв": {
+"id": "1037",
+"name": "КИНО ТВ",
+"src": "epgone"
+},
+"RU|киноужас": {
+"id": "2493",
+"name": "Киноужас HD",
+"src": "epgone"
+},
+"RU|киржач1": {
+"id": "2952",
+"name": "Кинозал 1 (Триколор)",
+"src": "epgone"
+},
+"RU|киржач2": {
+"id": "2953",
+"name": "Кинозал 2 (Триколор)",
+"src": "epgone"
+},
+"RU|киржач3": {
+"id": "2954",
+"name": "Кинозал 3 (Триколор)",
+"src": "epgone"
+},
+"RU|киржач4": {
+"id": "2955",
+"name": "Кинозал 4 (Триколор)",
+"src": "epgone"
+},
+"RU|киржач7": {
+"id": "2493",
+"name": "Киноужас HD",
+"src": "epgone"
+},
+"RU|классикакино": {
+"id": "9002",
+"name": "Советская киноклассика HD",
+"src": "epgone"
+},
+"RU|колыма+": {
+"id": "9024",
+"name": "КиноМульт",
+"src": "epgone"
+},
+"RU|колымаплюс": {
+"id": "2202",
+"name": "ПлюсПлюс",
+"src": "epgone"
+},
+"RU|комедии": {
+"id": "1620",
+"name": "Комедия",
+"src": "epgone"
+},
+"RU|комедийное": {
+"id": "138",
+"name": "Комедийное HD",
+"src": "epgone"
+},
+"RU|комедия": {
+"id": "1620",
+"name": "Комедия",
+"src": "epgone"
+},
+"RU|конгресс": {
+"id": "9078",
+"name": "Конгресс ТВ HD",
+"src": "epgone"
+},
+"RU|котельники1": {
+"id": "2952",
+"name": "Кинозал 1 (Триколор)",
+"src": "epgone"
+},
+"RU|котельники10": {
+"id": "2952",
+"name": "Кинозал 1 (Триколор)",
+"src": "epgone"
+},
+"RU|котельники12": {
+"id": "2953",
+"name": "Кинозал 2 (Триколор)",
+"src": "epgone"
+},
+"RU|котельники13": {
+"id": "2952",
+"name": "Кинозал 1 (Триколор)",
+"src": "epgone"
+},
+"RU|котельники15": {
+"id": "2956",
+"name": "Кинозал 5 (Триколор)",
+"src": "epgone"
+},
+"RU|котельники18": {
+"id": "644",
+"name": "КИНОМИКС",
+"src": "epgone"
+},
+"RU|котельники2": {
+"id": "2953",
+"name": "Кинозал 2 (Триколор)",
+"src": "epgone"
+},
+"RU|котельники20": {
+"id": "5705",
+"name": "Катунь 24",
+"src": "epgone"
+},
+"RU|котельники3": {
+"id": "2954",
+"name": "Кинозал 3 (Триколор)",
+"src": "epgone"
+},
+"RU|котельники4": {
+"id": "2955",
+"name": "Кинозал 4 (Триколор)",
+"src": "epgone"
+},
+"RU|котельники6": {
+"id": "2957",
+"name": "Кинозал 6 (Триколор)",
+"src": "epgone"
+},
+"RU|котельники7": {
+"id": "644",
+"name": "КИНОМИКС",
+"src": "epgone"
+},
+"RU|краснаялиния": {
+"id": "2476",
+"name": "Красная линия",
+"src": "epgone"
+},
+"RU|красноярскбобровыйлог1": {
+"id": "2476",
+"name": "Красная линия",
+"src": "epgone"
+},
+"RU|криксвердловскаяобласть": {
+"id": "9002",
+"name": "Советская киноклассика HD",
+"src": "epgone"
+},
+"RU|крот": {
+"id": "2032",
+"name": "Крик ТВ HD",
+"src": "epgone"
+},
+"RU|кртв": {
+"id": "2032",
+"name": "Крик ТВ HD",
+"src": "epgone"
+},
+"RU|крым24": {
+"id": "2474",
+"name": "КРЫМ 24",
+"src": "epgone"
+},
+"RU|крым24крым": {
+"id": "2474",
+"name": "КРЫМ 24",
+"src": "epgone"
+},
+"RU|кткказахстан": {
+"id": "2438",
+"name": "Капитан Фантастика",
+"src": "epgone"
+},
+"RU|кубань24": {
+"id": "5705",
+"name": "Катунь 24",
+"src": "epgone"
+},
+"RU|культмедиа": {
+"id": "9024",
+"name": "КиноМульт",
+"src": "epgone"
+},
+"RU|культмедиаастрахань": {
+"id": "2757",
+"name": "Мультиландия",
+"src": "epgone"
+},
+"RU|кускус": {
+"id": "11925",
+"name": "Кус-Кус HD UA",
+"src": "epgone"
+},
+"RU|кухня": {
+"id": "614",
+"name": "Кухня",
+"src": "epgone"
+},
+"RU|кфу": {
+"id": "2032",
+"name": "Крик ТВ HD",
+"src": "epgone"
+},
+"RU|кхлkhl": {
+"id": "2048",
+"name": "KHL",
+"src": "epgone"
+},
+"RU|кхлkhlprime": {
+"id": "1038",
+"name": "KHL Prime 50",
+"src": "epgone"
+},
+"RU|лдпр": {
+"id": "2465",
+"name": "ЛДПР ТВ",
+"src": "epgone"
+},
+"RU|легендарный24": {
+"id": "11720",
+"name": "Легенда",
+"src": "epgone"
+},
+"RU|липецкоевремя24липецкаяобласть": {
+"id": "5810",
+"name": "Липецкое время",
+"src": "epgone"
+},
+"RU|любимоекино": {
+"id": "477",
+"name": "Любимое Кино",
+"src": "epgone"
+},
+"RU|магадан": {
+"id": "2098",
+"name": "Мега",
+"src": "epgone"
+},
+"RU|магадан2": {
+"id": "2098",
+"name": "Мега",
+"src": "epgone"
+},
+"RU|магнат": {
+"id": "2098",
+"name": "Мега",
+"src": "epgone"
+},
+"RU|мама": {
+"id": "618",
+"name": "Мама",
+"src": "epgone"
+},
+"RU|мамонт": {
+"id": "7705",
+"name": "Восток 24 FHD",
+"src": "epgone"
+},
+"RU|масон": {
+"id": "2278",
+"name": "Шансон ТВ",
+"src": "epgone"
+},
+"RU|матч": {
+"id": "2051",
+"name": "МАТЧ! +0 (Белгород)",
+"src": "epgone"
+},
+"RU|матчфутбол2": {
+"id": "1042",
+"name": "Матч футбол 2 HD 50",
+"src": "epgone"
+},
+"RU|матчфутбол3": {
+"id": "2005",
+"name": "Матч Футбол 3 HD 50",
+"src": "epgone"
+},
+"RU|машаимедведь": {
+"id": "11580",
+"name": "Venera.TV Маша и Медведь",
+"src": "epgone"
+},
+"RU|мега": {
+"id": "2098",
+"name": "Мега",
+"src": "epgone"
+},
+"RU|мегаполис": {
+"id": "9120",
+"name": "Мегаполис HD",
+"src": "epgone"
+},
+"RU|мегаполисхмаоюгра": {
+"id": "9120",
+"name": "Мегаполис HD",
+"src": "epgone"
+},
+"RU|миллет": {
+"id": "6680",
+"name": "Миллет HD",
+"src": "epgone"
+},
+"RU|миллеткрым": {
+"id": "6680",
+"name": "Миллет HD",
+"src": "epgone"
+},
+"RU|мир": {
+"id": "726",
+"name": "МИР HD",
+"src": "epgone"
+},
+"RU|мир+2": {
+"id": "3019",
+"name": "Мир +2",
+"src": "epgone"
+},
+"RU|мир24": {
+"id": "2078",
+"name": "Мир 24",
+"src": "epgone"
+},
+"RU|мирkz": {
+"id": "3019",
+"name": "Мир +2",
+"src": "epgone"
+},
+"RU|мирбелагорья": {
+"id": "5830",
+"name": "Мир Белогорья",
+"src": "epgone"
+},
+"RU|мирбелогорья": {
+"id": "5830",
+"name": "Мир Белогорья",
+"src": "epgone"
+},
+"RU|мирбелогорьябелгородскаяобласть": {
+"id": "5830",
+"name": "Мир Белогорья",
+"src": "epgone"
+},
+"RU|мирехо": {
+"id": "11050",
+"name": "Мой Мир",
+"src": "epgone"
+},
+"RU|мода": {
+"id": "618",
+"name": "Мама",
+"src": "epgone"
+},
+"RU|моймир": {
+"id": "11050",
+"name": "Мой Мир",
+"src": "epgone"
+},
+"RU|молдова1": {
+"id": "2308",
+"name": "Москва Доверие",
+"src": "epgone"
+},
+"RU|мордовия24мордовия": {
+"id": "6328",
+"name": "VF Свердловская киностудия",
+"src": "epgone"
+},
+"RU|москва24": {
+"id": "334",
+"name": "Москва 24",
+"src": "epgone"
+},
+"RU|москвадоверие": {
+"id": "2308",
+"name": "Москва Доверие",
+"src": "epgone"
+},
+"RU|мосфильмзолотаяколлекция": {
+"id": "3357",
+"name": "Мосфильм. Золотая коллекция",
+"src": "epgone"
+},
+"RU|мотодрайв": {
+"id": "2443",
+"name": "Драйв",
+"src": "epgone"
+},
+"RU|моторспорт": {
+"id": "5765",
+"name": "Матур ТВ",
+"src": "epgone"
+},
+"RU|моястихия": {
+"id": "5146",
+"name": "MM История HD",
+"src": "epgone"
+},
+"RU|мтв": {
+"id": "698",
+"name": "ТВ",
+"src": "epgone"
+},
+"RU|мтрк": {
+"id": "2028",
+"name": "Морской",
+"src": "epgone"
+},
+"RU|мтркказахстан": {
+"id": "2042",
+"name": "МАТЧ! СТРАНА",
+"src": "epgone"
+},
+"RU|мужскоекино": {
+"id": "1584",
+"name": "МУЖСКОЕ КИНО",
+"src": "epgone"
+},
+"RU|музсоюз": {
+"id": "2413",
+"name": "МузСоюз",
+"src": "epgone"
+},
+"RU|музтв": {
+"id": "897",
+"name": "МУЗ-ТВ",
+"src": "epgone"
+},
+"RU|музыка1": {
+"id": "6266",
+"name": "Tviksel Музыка 1 International",
+"src": "epgone"
+},
+"RU|музыка2": {
+"id": "6268",
+"name": "Tviksel Музыка 2 International",
+"src": "epgone"
+},
+"RU|музыкакино": {
+"id": "6270",
+"name": "Tviksel Музыка Кино International",
+"src": "epgone"
+},
+"RU|мультимания": {
+"id": "2757",
+"name": "Мультиландия",
+"src": "epgone"
+},
+"RU|мультфильмы": {
+"id": "1",
+"name": "NO EPG мультфильмы",
+"src": "epgone"
+},
+"RU|мультфильмыvhs": {
+"id": "4668",
+"name": "VF Мультфильмы СССР",
+"src": "epgone"
+},
+"RU|мурино74": {
+"id": "834",
+"name": "Дом Кино",
+"src": "epgone"
+},
+"RU|муром": {
+"id": "5765",
+"name": "Матур ТВ",
+"src": "epgone"
+},
+"RU|мыиз90х": {
+"id": "6154",
+"name": "VF Привет из 90х",
+"src": "epgone"
+},
+"RU|мытищи2": {
+"id": "3019",
+"name": "Мир +2",
+"src": "epgone"
+},
+"RU|мытищи28": {
+"id": "2078",
+"name": "Мир 24",
+"src": "epgone"
+},
+"RU|мытищи36": {
+"id": "2078",
+"name": "Мир 24",
+"src": "epgone"
+},
+"RU|надежда": {
+"id": "1732",
+"name": "Надежда",
+"src": "epgone"
+},
+"RU|назадвссср": {
+"id": "8765",
+"name": "VeleS СССР",
+"src": "epgone"
+},
+"RU|назарово1": {
+"id": "2952",
+"name": "Кинозал 1 (Триколор)",
+"src": "epgone"
+},
+"RU|нано": {
+"id": "2521",
+"name": "Нано ТВ HD",
+"src": "epgone"
+},
+"RU|наука": {
+"id": "723",
+"name": "Наука",
+"src": "epgone"
+},
+"RU|наша": {
+"id": "2433",
+"name": "Наша Тема",
+"src": "epgone"
+},
+"RU|нашдом": {
+"id": "2433",
+"name": "Наша Тема",
+"src": "epgone"
+},
+"RU|нашдомпенза": {
+"id": "485",
+"name": "Наше Новое Кино",
+"src": "epgone"
+},
+"RU|наше": {
+"id": "2018",
+"name": "Наше HD",
+"src": "epgone"
+},
+"RU|нашеаниме": {
+"id": "11353",
+"name": "Наше Наследие HD",
+"src": "epgone"
+},
+"RU|нашемужское": {
+"id": "2835",
+"name": "Наше Мужское HD",
+"src": "epgone"
+},
+"RU|нвксаха": {
+"id": "7699",
+"name": "НВК Саха FHD",
+"src": "epgone"
+},
+"RU|нвксахаякутия": {
+"id": "9185",
+"name": "Якутия 24",
+"src": "epgone"
+},
+"RU|неизвестнаяпланета": {
+"id": "2432",
+"name": "Живая Планета",
+"src": "epgone"
+},
+"RU|неизвестнаяроссия": {
+"id": "9015",
+"name": "Неизвестная Россия HD",
+"src": "epgone"
+},
+"RU|ника": {
+"id": "2032",
+"name": "Крик ТВ HD",
+"src": "epgone"
+},
+"RU|никаtv": {
+"id": "723",
+"name": "Наука",
+"src": "epgone"
+},
+"RU|новоеказахстан": {
+"id": "6037",
+"name": "Московское образование HD",
+"src": "epgone"
+},
+"RU|новоерадио": {
+"id": "12",
+"name": "РОДНОЕ КИНО",
+"src": "epgone"
+},
+"RU|новоерадиоby": {
+"id": "12",
+"name": "РОДНОЕ КИНО",
+"src": "epgone"
+},
+"RU|новоетелевидение": {
+"id": "2400",
+"name": "Центральное телевидение",
+"src": "epgone"
+},
+"RU|ностальгия": {
+"id": "783",
+"name": "Ностальгия",
+"src": "epgone"
+},
+"RU|нст": {
+"id": "518",
+"name": "НСТ",
+"src": "epgone"
+},
+"RU|нтв": {
+"id": "162",
+"name": "НТВ",
+"src": "epgone"
+},
+"RU|нтв+1": {
+"id": "2964",
+"name": "НТВ +3 (Омск)",
+"src": "epgone"
+},
+"RU|нтвмир": {
+"id": "7258",
+"name": "НТВ Мир",
+"src": "epgone"
+},
+"RU|нтвмирfd": {
+"id": "7258",
+"name": "НТВ Мир",
+"src": "epgone"
+},
+"RU|нтвсериал": {
+"id": "1754",
+"name": "НТВ Сериал",
+"src": "epgone"
+},
+"RU|нтм": {
+"id": "2105",
+"name": "НТН",
+"src": "epgone"
+},
+"RU|нтммордовия": {
+"id": "5151",
+"name": "MM Комедия HD",
+"src": "epgone"
+},
+"RU|нтн": {
+"id": "2105",
+"name": "НТН",
+"src": "epgone"
+},
+"RU|нтркингушетия": {
+"id": "2424",
+"name": "Телепутешествия",
+"src": "epgone"
+},
+"RU|нтс": {
+"id": "1117",
+"name": "НТС",
+"src": "epgone"
+},
+"RU|нтссевастополь": {
+"id": "1119",
+"name": "Севастополь 24",
+"src": "epgone"
+},
+"RU|о": {
+"id": "1757",
+"name": "О!",
+"src": "epgone"
+},
+"RU|о2": {
+"id": "1757",
+"name": "О!",
+"src": "epgone"
+},
+"RU|обком": {
+"id": "6743",
+"name": "Обком ТВ",
+"src": "epgone"
+},
+"RU|обкомомск": {
+"id": "6743",
+"name": "Обком ТВ",
+"src": "epgone"
+},
+"RU|озерск4": {
+"id": "3005",
+"name": "ОТР +4",
+"src": "epgone"
+},
+"RU|озерск5": {
+"id": "2956",
+"name": "Кинозал 5 (Триколор)",
+"src": "epgone"
+},
+"RU|озерск6": {
+"id": "2957",
+"name": "Кинозал 6 (Триколор)",
+"src": "epgone"
+},
+"RU|океан": {
+"id": "2407",
+"name": "Киноман",
+"src": "epgone"
+},
+"RU|омсктвомск": {
+"id": "6743",
+"name": "Обком ТВ",
+"src": "epgone"
+},
+"RU|осетияирыстон": {
+"id": "5808",
+"name": "Осетия Иристон",
+"src": "epgone"
+},
+"RU|осетияирыстонвладикавказ": {
+"id": "5808",
+"name": "Осетия Иристон",
+"src": "epgone"
+},
+"RU|осн": {
+"id": "2545",
+"name": "ОНТ",
+"src": "epgone"
+},
+"RU|осторожномодерн": {
+"id": "1588",
+"name": "Остросюжетное HD",
+"src": "epgone"
+},
+"RU|остросюжетное": {
+"id": "1588",
+"name": "Остросюжетное HD",
+"src": "epgone"
+},
+"RU|отвсвердловскаяобласть": {
+"id": "6773",
+"name": "НТВ Беларусь",
+"src": "epgone"
+},
+"RU|открытыймир": {
+"id": "2462",
+"name": "Открытый мир",
+"src": "epgone"
+},
+"RU|открытыймирfd": {
+"id": "2462",
+"name": "Открытый мир",
+"src": "epgone"
+},
+"RU|открытыймирздоровье": {
+"id": "2462",
+"name": "Открытый мир",
+"src": "epgone"
+},
+"RU|отр": {
+"id": "1000",
+"name": "ОТР",
+"src": "epgone"
+},
+"RU|отс": {
+"id": "2545",
+"name": "ОНТ",
+"src": "epgone"
+},
+"RU|отсновосибирск": {
+"id": "9002",
+"name": "Советская киноклассика HD",
+"src": "epgone"
+},
+"RU|охотаирыбалка": {
+"id": "1681",
+"name": "Охотник и Рыболов HD",
+"src": "epgone"
+},
+"RU|охотникирыболов": {
+"id": "1681",
+"name": "Охотник и Рыболов HD",
+"src": "epgone"
+},
+"RU|оце": {
+"id": "3351",
+"name": "ОЦЕ HD",
+"src": "epgone"
+},
+"RU|первыйволгоградскийволгоградскаяобласть": {
+"id": "1120",
+"name": "Первый Севастопольский",
+"src": "epgone"
+},
+"RU|первыйинформационный": {
+"id": "11320",
+"name": "Первый информационный HD BY",
+"src": "epgone"
+},
+"RU|первыйинформационныйбеларусь": {
+"id": "11320",
+"name": "Первый информационный HD BY",
+"src": "epgone"
+},
+"RU|первыйканал": {
+"id": "146",
+"name": "Первый канал",
+"src": "epgone"
+},
+"RU|первыйканалевропаfd": {
+"id": "2571",
+"name": "Первый канал Евразия",
+"src": "epgone"
+},
+"RU|первыйкрымский": {
+"id": "2472",
+"name": "Первый Крымский",
+"src": "epgone"
+},
+"RU|первыйкрымскийкрым": {
+"id": "2472",
+"name": "Первый Крымский",
+"src": "epgone"
+},
+"RU|первыймедицинскийканал": {
+"id": "6029",
+"name": "Первый Российский Национальный Канал HD",
+"src": "epgone"
+},
+"RU|первыйпсковскийпсковскаяобласть": {
+"id": "6675",
+"name": "Первый Тульский",
+"src": "epgone"
+},
+"RU|первыйреспубликанскийднр": {
+"id": "1120",
+"name": "Первый Севастопольский",
+"src": "epgone"
+},
+"RU|первыйростовскийростовнадону": {
+"id": "2310",
+"name": "Первый космический HD",
+"src": "epgone"
+},
+"RU|первыйтульскийтульскаяобласть": {
+"id": "6675",
+"name": "Первый Тульский",
+"src": "epgone"
+},
+"RU|первыйярославский": {
+"id": "2472",
+"name": "Первый Крымский",
+"src": "epgone"
+},
+"RU|пинск": {
+"id": "2032",
+"name": "Крик ТВ HD",
+"src": "epgone"
+},
+"RU|победа": {
+"id": "2447",
+"name": "Победа",
+"src": "epgone"
+},
+"RU|победаfd": {
+"id": "2447",
+"name": "Победа",
+"src": "epgone"
+},
+"RU|полет": {
+"id": "11469",
+"name": "Патриот",
+"src": "epgone"
+},
+"RU|премиальное": {
+"id": "7844",
+"name": "Криминальное HD",
+"src": "epgone"
+},
+"RU|прима": {
+"id": "5818",
+"name": "Прима (Красноярск)",
+"src": "epgone"
+},
+"RU|прнк": {
+"id": "2311",
+"name": "Приключения HD",
+"src": "epgone"
+},
+"RU|пробизнес": {
+"id": "2753",
+"name": "Про Бизнес",
+"src": "epgone"
+},
+"RU|продвижение": {
+"id": "2297",
+"name": "Продвижение",
+"src": "epgone"
+},
+"RU|продвижениеастрахань": {
+"id": "6012",
+"name": "Радио Шансон HD",
+"src": "epgone"
+},
+"RU|прожизнь": {
+"id": "2753",
+"name": "Про Бизнес",
+"src": "epgone"
+},
+"RU|просвещение": {
+"id": "2297",
+"name": "Продвижение",
+"src": "epgone"
+},
+"RU|птвсвердловскаяобласть": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|пятница": {
+"id": "1003",
+"name": "Пятница!",
+"src": "epgone"
+},
+"RU|пятыйканал": {
+"id": "427",
+"name": "5 Канал +0 (Белгород)",
+"src": "epgone"
+},
+"RU|радиоговоритмосква": {
+"id": "5855",
+"name": "Первый городской (Омск)",
+"src": "epgone"
+},
+"RU|радиомир": {
+"id": "6191",
+"name": "Радио ХИТ ОРС HD",
+"src": "epgone"
+},
+"RU|радиомсм": {
+"id": "2287",
+"name": "Радость моя",
+"src": "epgone"
+},
+"RU|радиоспутник": {
+"id": "2470",
+"name": "Ратник",
+"src": "epgone"
+},
+"RU|радиоцентрfm": {
+"id": "5369",
+"name": "Страна FM HD",
+"src": "epgone"
+},
+"RU|радостьмоя": {
+"id": "2287",
+"name": "Радость моя",
+"src": "epgone"
+},
+"RU|радостьмояfd": {
+"id": "2287",
+"name": "Радость моя",
+"src": "epgone"
+},
+"RU|рбк": {
+"id": "2470",
+"name": "Ратник",
+"src": "epgone"
+},
+"RU|рбкfd": {
+"id": "2950",
+"name": "Рибалка FHD UA",
+"src": "epgone"
+},
+"RU|ргвкдагестан": {
+"id": "7710",
+"name": "РГВК Дагестан FHD",
+"src": "epgone"
+},
+"RU|рен": {
+"id": "18",
+"name": "РЕН UHD",
+"src": "epgone"
+},
+"RU|ретро": {
+"id": "2402",
+"name": "Ретро",
+"src": "epgone"
+},
+"RU|ретроаниме": {
+"id": "2772",
+"name": "Романтичное HD",
+"src": "epgone"
+},
+"RU|рика": {
+"id": "2032",
+"name": "Крик ТВ HD",
+"src": "epgone"
+},
+"RU|рикаказахстан": {
+"id": "2438",
+"name": "Капитан Фантастика",
+"src": "epgone"
+},
+"RU|рифейпермь": {
+"id": "4103",
+"name": "Трофей",
+"src": "epgone"
+},
+"RU|родноекино": {
+"id": "12",
+"name": "РОДНОЕ КИНО",
+"src": "epgone"
+},
+"RU|роман": {
+"id": "2772",
+"name": "Романтичное HD",
+"src": "epgone"
+},
+"RU|россия1": {
+"id": "711",
+"name": "Россия 1",
+"src": "epgone"
+},
+"RU|россия24": {
+"id": "1683",
+"name": "Россия 24",
+"src": "epgone"
+},
+"RU|россия24урал": {
+"id": "2975",
+"name": "Россия 24 +2",
+"src": "epgone"
+},
+"RU|россиякультура": {
+"id": "187",
+"name": "Россия К",
+"src": "epgone"
+},
+"RU|россияртр": {
+"id": "711",
+"name": "Россия 1",
+"src": "epgone"
+},
+"RU|ртвраменск": {
+"id": "2470",
+"name": "Ратник",
+"src": "epgone"
+},
+"RU|русскийбестселлер": {
+"id": "994",
+"name": "Русский бестселлер",
+"src": "epgone"
+},
+"RU|русскийдетектив": {
+"id": "1570",
+"name": "Русский детектив",
+"src": "epgone"
+},
+"RU|русскийроман": {
+"id": "401",
+"name": "Русский роман",
+"src": "epgone"
+},
+"RU|рыбалкаиохота": {
+"id": "2484",
+"name": "Дикая рыбалка HD",
+"src": "epgone"
+},
+"RU|с1": {
+"id": "2123",
+"name": "СК1",
+"src": "epgone"
+},
+"RU|с1сургут": {
+"id": "6792",
+"name": "Сургут 1 FHD",
+"src": "epgone"
+},
+"RU|с24": {
+"id": "2615",
+"name": "24 HD",
+"src": "epgone"
+},
+"RU|с86сургут": {
+"id": "6792",
+"name": "Сургут 1 FHD",
+"src": "epgone"
+},
+"RU|салямбашкортостан": {
+"id": "4629",
+"name": "Мир Баскетбола",
+"src": "epgone"
+},
+"RU|самарагис": {
+"id": "6760",
+"name": "Самара ГИС FHD",
+"src": "epgone"
+},
+"RU|самарагиссамарскаяобласть": {
+"id": "6760",
+"name": "Самара ГИС FHD",
+"src": "epgone"
+},
+"RU|саратов24саратовскаяобласть": {
+"id": "7693",
+"name": "Саратов 24 HD",
+"src": "epgone"
+},
+"RU|саров24": {
+"id": "7693",
+"name": "Саратов 24 HD",
+"src": "epgone"
+},
+"RU|саров24нижегородскаяобласть": {
+"id": "7693",
+"name": "Саратов 24 HD",
+"src": "epgone"
+},
+"RU|своеставрополь": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|север": {
+"id": "7690",
+"name": "Север HD (Нарьян-Мар)",
+"src": "epgone"
+},
+"RU|северненецкийао": {
+"id": "2146",
+"name": "Чернiвецький Промiнь",
+"src": "epgone"
+},
+"RU|сетанта+ua": {
+"id": "2042",
+"name": "МАТЧ! СТРАНА",
+"src": "epgone"
+},
+"RU|си": {
+"id": "2543",
+"name": "СТВ",
+"src": "epgone"
+},
+"RU|сигмактв": {
+"id": "2442",
+"name": "Смайл ТВ",
+"src": "epgone"
+},
+"RU|симферополь24": {
+"id": "11705",
+"name": "Симферополь 24 HD",
+"src": "epgone"
+},
+"RU|симферополь24крым": {
+"id": "11705",
+"name": "Симферополь 24 HD",
+"src": "epgone"
+},
+"RU|смайл": {
+"id": "2442",
+"name": "Смайл ТВ",
+"src": "epgone"
+},
+"RU|смотрим": {
+"id": "9112",
+"name": "Старт Триумф HD",
+"src": "epgone"
+},
+"RU|смотримкиноисериалы": {
+"id": "2572",
+"name": "Седьмой канал",
+"src": "epgone"
+},
+"RU|смотримкиноисериалыfd": {
+"id": "2572",
+"name": "Седьмой канал",
+"src": "epgone"
+},
+"RU|смотримчестныйдетектив": {
+"id": "1570",
+"name": "Русский детектив",
+"src": "epgone"
+},
+"RU|советскоекино": {
+"id": "485",
+"name": "Наше Новое Кино",
+"src": "epgone"
+},
+"RU|сок": {
+"id": "11704",
+"name": "Своё ТВ (Ставрополь)",
+"src": "epgone"
+},
+"RU|солнце": {
+"id": "7669",
+"name": "Солнце",
+"src": "epgone"
+},
+"RU|солнцеfd": {
+"id": "7669",
+"name": "Солнце",
+"src": "epgone"
+},
+"RU|соловьевlive": {
+"id": "13",
+"name": "Соловьев Life",
+"src": "epgone"
+},
+"RU|соль": {
+"id": "11704",
+"name": "Своё ТВ (Ставрополь)",
+"src": "epgone"
+},
+"RU|сочи24": {
+"id": "2830",
+"name": "Сочи 24 FHD",
+"src": "epgone"
+},
+"RU|союз": {
+"id": "2448",
+"name": "Союз",
+"src": "epgone"
+},
+"RU|союзмультфильмы": {
+"id": "7594",
+"name": "VF Союзмультфильм",
+"src": "epgone"
+},
+"RU|союзный": {
+"id": "2448",
+"name": "Союз",
+"src": "epgone"
+},
+"RU|спас": {
+"id": "2141",
+"name": "СПАС",
+"src": "epgone"
+},
+"RU|спорт": {
+"id": "5167",
+"name": "MM Спорт HD",
+"src": "epgone"
+},
+"RU|спортивный": {
+"id": "4678",
+"name": "Спортивный HD",
+"src": "epgone"
+},
+"RU|средадагестан": {
+"id": "9083",
+"name": "Среда HD",
+"src": "epgone"
+},
+"RU|ставрополь1": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь10": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь11": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь12": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь13": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь14": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь15": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь16": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь17": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь18": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь19": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь2": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь20": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь21": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь22": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь23": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь3": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь5": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь6": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь7": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь8": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|ставрополь9": {
+"id": "5767",
+"name": "АТВ Ставрополь",
+"src": "epgone"
+},
+"RU|старт": {
+"id": "2530",
+"name": "СТАРТ",
+"src": "epgone"
+},
+"RU|ств": {
+"id": "2543",
+"name": "СТВ",
+"src": "epgone"
+},
+"RU|ствfd": {
+"id": "1118",
+"name": "СТВ (ИКС)",
+"src": "epgone"
+},
+"RU|ствбеларусь": {
+"id": "6773",
+"name": "НТВ Беларусь",
+"src": "epgone"
+},
+"RU|странаfm": {
+"id": "5369",
+"name": "Страна FM HD",
+"src": "epgone"
+},
+"RU|стс": {
+"id": "79",
+"name": "СТС",
+"src": "epgone"
+},
+"RU|стсlove": {
+"id": "1322",
+"name": "СТС Love",
+"src": "epgone"
+},
+"RU|суббота": {
+"id": "2288",
+"name": "Суббота",
+"src": "epgone"
+},
+"RU|тайна": {
+"id": "2426",
+"name": "ТАЙНА",
+"src": "epgone"
+},
+"RU|тамыр": {
+"id": "2440",
+"name": "Тамыр",
+"src": "epgone"
+},
+"RU|тамырбашкортостан": {
+"id": "2440",
+"name": "Тамыр",
+"src": "epgone"
+},
+"RU|танец": {
+"id": "6783",
+"name": "ТЕО ТВ HD",
+"src": "epgone"
+},
+"RU|тасс": {
+"id": "79",
+"name": "СТС",
+"src": "epgone"
+},
+"RU|тбн": {
+"id": "11790",
+"name": "ТБВ",
+"src": "epgone"
+},
+"RU|тв21м": {
+"id": "698",
+"name": "ТВ",
+"src": "epgone"
+},
+"RU|твк": {
+"id": "5821",
+"name": "ТВК (Красноярск)",
+"src": "epgone"
+},
+"RU|твк24": {
+"id": "2762",
+"name": "Т 24",
+"src": "epgone"
+},
+"RU|твккрасноярск": {
+"id": "9002",
+"name": "Советская киноклассика HD",
+"src": "epgone"
+},
+"RU|твманаваш": {
+"id": "933",
+"name": "ТНВ Планета (Татарстан)",
+"src": "epgone"
+},
+"RU|твое": {
+"id": "5441",
+"name": "Твое ТВ HD",
+"src": "epgone"
+},
+"RU|твоетвюмор": {
+"id": "5441",
+"name": "Твое ТВ HD",
+"src": "epgone"
+},
+"RU|твспорт": {
+"id": "5167",
+"name": "MM Спорт HD",
+"src": "epgone"
+},
+"RU|твцентр": {
+"id": "649",
+"name": "ТВ Центр",
+"src": "epgone"
+},
+"RU|теледом": {
+"id": "2139",
+"name": "Теледом",
+"src": "epgone"
+},
+"RU|телеканал86": {
+"id": "2782",
+"name": "Телеканал Футбол",
+"src": "epgone"
+},
+"RU|телерадиокомпания555": {
+"id": "821",
+"name": "КИНОКОМЕДИЯ",
+"src": "epgone"
+},
+"RU|телплюс": {
+"id": "2424",
+"name": "Телепутешествия",
+"src": "epgone"
+},
+"RU|тео": {
+"id": "6783",
+"name": "ТЕО ТВ HD",
+"src": "epgone"
+},
+"RU|терра": {
+"id": "5950",
+"name": "Тера",
+"src": "epgone"
+},
+"RU|тивиком": {
+"id": "6782",
+"name": "Тивиком HD (Улан-Удэ)",
+"src": "epgone"
+},
+"RU|тивикомбурятия": {
+"id": "1036",
+"name": "История",
+"src": "epgone"
+},
+"RU|ткр": {
+"id": "5950",
+"name": "Тера",
+"src": "epgone"
+},
+"RU|ткррязань": {
+"id": "11939",
+"name": "РТР Беларусь HD BY",
+"src": "epgone"
+},
+"RU|тнвпланетататарстан": {
+"id": "933",
+"name": "ТНВ Планета (Татарстан)",
+"src": "epgone"
+},
+"RU|тнвтатарстан": {
+"id": "933",
+"name": "ТНВ Планета (Татарстан)",
+"src": "epgone"
+},
+"RU|тнт": {
+"id": "353",
+"name": "ТНТ",
+"src": "epgone"
+},
+"RU|тнт4": {
+"id": "1649",
+"name": "ТНТ4",
+"src": "epgone"
+},
+"RU|тнтfd": {
+"id": "3023",
+"name": "ТНТ +3 (Омск)",
+"src": "epgone"
+},
+"RU|толк": {
+"id": "2473",
+"name": "ТОЛК",
+"src": "epgone"
+},
+"RU|тонус": {
+"id": "9327",
+"name": "Тооку",
+"src": "epgone"
+},
+"RU|тооку": {
+"id": "9327",
+"name": "Тооку",
+"src": "epgone"
+},
+"RU|тохакиноман": {
+"id": "2407",
+"name": "Киноман",
+"src": "epgone"
+},
+"RU|тохастрим": {
+"id": "9112",
+"name": "Старт Триумф HD",
+"src": "epgone"
+},
+"RU|триангела": {
+"id": "933",
+"name": "ТНВ Планета (Татарстан)",
+"src": "epgone"
+},
+"RU|тркевразия": {
+"id": "6670",
+"name": "Евразия (Орск)",
+"src": "epgone"
+},
+"RU|тсвприднестровье": {
+"id": "649",
+"name": "ТВ Центр",
+"src": "epgone"
+},
+"RU|тстиркутскаяобласть": {
+"id": "5166",
+"name": "MM Скорость HD",
+"src": "epgone"
+},
+"RU|тысупер": {
+"id": "5169",
+"name": "MM Супергерои HD",
+"src": "epgone"
+},
+"RU|тюменскоевремятюмень": {
+"id": "7681",
+"name": "Томское Время",
+"src": "epgone"
+},
+"RU|фауна": {
+"id": "8853",
+"name": "Фауна",
+"src": "epgone"
+},
+"RU|фильмоскоп": {
+"id": "9052",
+"name": "Экоспаскоми",
+"src": "epgone"
+},
+"RU|хузур": {
+"id": "2478",
+"name": "Хузур ТВ",
+"src": "epgone"
+},
+"RU|цтв": {
+"id": "698",
+"name": "ТВ",
+"src": "epgone"
+},
+"RU|че": {
+"id": "1598",
+"name": "Че",
+"src": "epgone"
+},
+"RU|чипидейл": {
+"id": "11590",
+"name": "Venera.TV Чип и Деил",
+"src": "epgone"
+},
+"RU|шансон": {
+"id": "2278",
+"name": "Шансон ТВ",
+"src": "epgone"
+},
+"RU|шахнавоз": {
+"id": "11793",
+"name": "Шаян ТВ (Татарстан)",
+"src": "epgone"
+},
+"RU|шокирующее": {
+"id": "2309",
+"name": "Шокирующее HD",
+"src": "epgone"
+},
+"RU|щелковское": {
+"id": "6763",
+"name": "Раменское ТВ HD",
+"src": "epgone"
+},
+"RU|экспресс": {
+"id": "9052",
+"name": "Экоспаскоми",
+"src": "epgone"
+},
+"RU|экспресспенза": {
+"id": "9052",
+"name": "Экоспаскоми",
+"src": "epgone"
+},
+"RU|эраvhs": {
+"id": "4601",
+"name": "VF Ужасы VHS",
+"src": "epgone"
+},
+"RU|эхо": {
+"id": "2479",
+"name": "Эхо ТВ",
+"src": "epgone"
+},
+"RU|эхо24свердловскаяобласть": {
+"id": "9002",
+"name": "Советская киноклассика HD",
+"src": "epgone"
+},
+"RU|эхотвfd": {
+"id": "2479",
+"name": "Эхо ТВ",
+"src": "epgone"
+},
+"RU|ю": {
+"id": "898",
+"name": "Ю ТВ",
+"src": "epgone"
+},
+"RU|ювелирочка": {
+"id": "898",
+"name": "Ю ТВ",
+"src": "epgone"
+},
+"RU|югра": {
+"id": "4640",
+"name": "Югра",
+"src": "epgone"
+},
+"RU|юграхмаоюгра": {
+"id": "4640",
+"name": "Югра",
+"src": "epgone"
+},
+"RU|якутия24": {
+"id": "9185",
+"name": "Якутия 24",
+"src": "epgone"
+},
+"RU|якутия24якутия": {
+"id": "9185",
+"name": "Якутия 24",
+"src": "epgone"
+},
+"RU|япервыйярославскаяобласть": {
+"id": "1120",
+"name": "Первый Севастопольский",
+"src": "epgone"
+},
+"UA|1+1україна": {
+"id": "8855",
+"name": "Ми Україна HD",
+"src": "epgone"
+},
+"UA|100news": {
+"id": "103",
+"name": "100 % NEWS",
+"src": "epgone"
+},
+"UA|24kanal": {
+"id": "3957",
+"name": "KANAL 7 HD",
+"src": "epgone"
+},
+"UA|366": {
+"id": "2351",
+"name": "36.6",
+"src": "epgone"
+},
+"UA|channel24": {
+"id": "2615",
+"name": "24 HD",
+"src": "epgone"
+},
+"UA|ck1": {
+"id": "2100",
+"name": "K1",
+"src": "epgone"
+},
+"UA|ctvdlaciebie": {
+"id": "3567",
+"name": "CTV 2 CA",
+"src": "epgone"
+},
+"UA|happyradio": {
+"id": "3777",
+"name": "Happy Channel HD RO",
+"src": "epgone"
+},
+"UA|ictv2": {
+"id": "7843",
+"name": "ICTV 2 HD",
+"src": "epgone"
+},
+"UA|inter+": {
+"id": "2102",
+"name": "Enter",
+"src": "epgone"
+},
+"UA|irt": {
+"id": "2269",
+"name": "RT",
+"src": "epgone"
+},
+"UA|itv": {
+"id": "3307",
+"name": "ICTV HD",
+"src": "epgone"
+},
+"UA|kuskus": {
+"id": "KuriakosTV.pt",
+"name": "Kuriakos TV",
+"src": "m3upt"
+},
+"UA|mega": {
+"id": "1012",
+"name": "VIP Megahit",
+"src": "epgone"
+},
+"UA|nickelodeon": {
+"id": "Nickelodeon.pt",
+"name": "Nickelodeon",
+"src": "m3upt"
+},
+"UA|ntn": {
+"id": "TSN1.ca",
+"name": "TSN 1",
+"src": "m3upt"
+},
+"UA|nts": {
+"id": "9786",
+"name": "NTS MD",
+"src": "epgone"
+},
+"UA|rybalka": {
+"id": "2419",
+"name": "OKHOTA I RYBALKA LV",
+"src": "epgone"
+},
+"UA|sk1": {
+"id": "6795",
+"name": "Silk 1 HD",
+"src": "epgone"
+},
+"UA|tva": {
+"id": "2199",
+"name": "TVA",
+"src": "epgone"
+},
+"UA|xsport": {
+"id": "SportTVPlus.pt",
+"name": "Sport TV+",
+"src": "m3upt"
+},
+"UA|za": {
+"id": "ZapViva.ao",
+"name": "ZAP Viva",
+"src": "m3upt"
+},
+"UA|арміятб": {
+"id": "8886",
+"name": "Армія TV HD UA",
+"src": "epgone"
+},
+"UA|дніпро": {
+"id": "8864",
+"name": "Радіо Промінь",
+"src": "epgone"
+},
+"UA|дім": {
+"id": "8891",
+"name": "Дім HD",
+"src": "epgone"
+},
+"UA|піксель": {
+"id": "2107",
+"name": "Пiксель TV HD UA",
+"src": "epgone"
+},
+"UA|суспільнеkropyvnytskyi": {
+"id": "8867",
+"name": "Суспільне Київ HD",
+"src": "epgone"
+},
+"UA|суспільнедніпро": {
+"id": "8872",
+"name": "Суспільне Спорт",
+"src": "epgone"
+},
+"UA|суспільнежитомир": {
+"id": "8872",
+"name": "Суспільне Спорт",
+"src": "epgone"
+},
+"UA|суспільнеодеса": {
+"id": "8872",
+"name": "Суспільне Спорт",
+"src": "epgone"
+},
+"UA|суспільнесуми": {
+"id": "8867",
+"name": "Суспільне Київ HD",
+"src": "epgone"
+},
+"UA|суспільнетернопіль": {
+"id": "8872",
+"name": "Суспільне Спорт",
+"src": "epgone"
+},
+"UA|суспільнехмельницький": {
+"id": "8867",
+"name": "Суспільне Київ HD",
+"src": "epgone"
+},
+"UA|суспільнечернівці": {
+"id": "8867",
+"name": "Суспільне Київ HD",
+"src": "epgone"
+},
+"UA|суспільнечернігів": {
+"id": "8867",
+"name": "Суспільне Київ HD",
+"src": "epgone"
+}
+}

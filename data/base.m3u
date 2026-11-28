@@ -1,0 +1,2059 @@
+#EXTM3U
+#EXTINF:-1 group-title="RU",.red HD (1080p)
+http://178.134.1.158:8081/red/index.m3u8
+#EXTINF:-1 group-title="RU",1HD Music Television (1080p)
+http://176.118.197.101/1HD/index.m3u8
+#EXTINF:-1 group-title="RU",2x2 (576i)
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
+#EXTINF:-1 group-title="RU",360° (1080p)
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
+#EXTINF:-1 group-title="RU",360° News (1080p)
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+#EXTINF:-1 group-title="RU",3ABN Russia (720p)
+https://hls.tv.3angels.ru/stream.m3u8
+#EXTINF:-1 group-title="RU",5 minut tishiny (1080p)
+https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
+#EXTINF:-1 group-title="RU",Архыз 24
+https://live.mediacdn.ru/sr1/arhis24/playlist_hdhigh.m3u8
+#EXTINF:-1 group-title="RU",Астрахань 2
+http://dvr.astrakhan.ru/kuli-46-hd-1/index.m3u8
+#EXTINF:-1 group-title="RU",Астрахань 8
+http://dvr.astrakhan.ru/kir-19-hd-2/index.m3u8
+#EXTINF:-1 group-title="RU",Астрахань 9
+https://dvr.astrakhan.ru/yabl-1v-hd-1/index.m3u8
+#EXTINF:-1 group-title="RU",Аэропорт Дюссельдорфа 2
+http://stream-5gw.1000eyes.de:1935/cupertino/dus5abb.stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",Аэропорт Дюссельдорфа 3
+http://stream-5gw.1000eyes.de/cupertino/dusfcae.stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",Аэропорт Дюссельдорфа 4
+http://stream-5gw.1000eyes.de/cupertino/dus1ba9.stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",Аэропорт Дюссельдорфа 5
+http://stream-5gw.1000eyes.de:1935/cupertino/dused0c.stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",Барнаул 3
+https://live.katun24.ru:8082/stroteley_soch/index.m3u8
+#EXTINF:-1 group-title="RU",Барнаул 4
+https://live.katun24.ru:8082/port_ptz/index.m3u8
+#EXTINF:-1 group-title="RU",Барнаул 5
+https://live.katun24.ru:8082/belokyr_cerkovka/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Батайск ТВ (Батайск)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_BATAYSK/variant.m3u8
+#EXTINF:-1 group-title="RU",БелРос
+https://live.mediacdn.ru/sr1/tro/playlist_1.5M.m3u8
+#EXTINF:-1 group-title="RU",БЕЛРОС FD
+https://live3.mediacdn.ru/sr1/tro/playlist_1.5M.m3u8
+#EXTINF:-1 group-title="RU",Бузулук 1
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel1/playlist.m3u8
+#EXTINF:-1 group-title="RU",Бузулук 2
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel2/playlist.m3u8
+#EXTINF:-1 group-title="RU",Бузулук 3
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel4/playlist.m3u8
+#EXTINF:-1 group-title="RU",Бузулук 4
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel5/playlist.m3u8
+#EXTINF:-1 group-title="RU",Бузулук 5
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel3/playlist.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - Вечный огонь
+https://video.iluki.ru/VLK-MAT-1-PUB-4/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - Вечный огонь 2
+https://video.iluki.ru/VLK-MAT-1-PUB-1/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - Невель 1
+http://video.iluki.ru:8080/NVL-KOM-13-OUT-1/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - Невель 2
+http://video.iluki.ru:8080/NVL-KOM-17-OUT-1/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - Перекресток 2
+https://video.iluki.ru/VLK-LEN-34-PUB-1/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - Площадь Ленина
+https://video.iluki.ru/VLK-LNP-2-PUB-1/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - Площадь Ленина 2
+https://video.iluki.ru/VLK-LNP-1-PUB-1/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - Путепровод
+https://video.iluki.ru/VLK-DYK-2-PUB-1/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - Стройка 1
+https://video.iluki.ru/VLK-DYK-9-OUT-1/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - Сценическая площадка
+https://video.iluki.ru/VLK-LNP-2-PUB-2/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - ул.Вокзальная
+https://video.iluki.ru/VLK-VOK-26_26-PUB-1/index.m3u8
+#EXTINF:-1 group-title="RU",Великие Луки - ул.Рабочая
+https://video.iluki.ru/VLK-RAB-1K1-PUB-1/index.m3u8
+#EXTINF:-1 group-title="RU",Верхняя Салда 2
+https://www.forpost96.ru:8443/hls/174502/60f2084f19ee1aa968dd/playlist.m3u8
+#EXTINF:-1 group-title="RU",Верхняя Салда 4
+https://www.forpost96.ru:8443/hls/174581/dd2ba6343435c6c39864/playlist.m3u8
+#EXTINF:-1 group-title="RU",Верхняя Салда 6
+https://www.forpost96.ru:8443/hls/171905/3810da36bde423ae1edd/playlist.m3u8
+#EXTINF:-1 group-title="RU",Верхняя Салда 7
+https://www.forpost96.ru:8443/hls/173131/449fe1122868f305bd56/playlist.m3u8
+#EXTINF:-1 group-title="RU",ВМЕСТЕ:РФ HD
+https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
+#EXTINF:-1 group-title="RU",ВМЕСТЕ:РФᴴᴰ
+http://cdn-01.bonus-tv.ru/vmesterf/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="RU",Волгодонский Вестник (Волгодонск)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R06_VOLGVEST/variant.m3u8
+#EXTINF:-1 group-title="RU",Вопросы и Ответы
+http://188.113.190.15/58/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="RU",Врангель 13
+http://city.vtvn.ru:88/hls_65_16/stream_65_16.m3u8
+#EXTINF:-1 group-title="RU",Врангель 15
+http://city.vtvn.ru:88/hls_65_19/stream_65_19.m3u8
+#EXTINF:-1 group-title="RU",Врангель 2
+http://city.vtvn.ru:88/hls_65_5/stream_65_5.m3u8
+#EXTINF:-1 group-title="RU",Врангель 25
+http://city.vtvn.ru:88/hls_65_31/stream_65_31.m3u8
+#EXTINF:-1 group-title="RU",Врангель 27
+http://city.vtvn.ru:88/hls_65_32/stream_65_32.m3u8
+#EXTINF:-1 group-title="RU",Врангель 28
+http://city.vtvn.ru:88/hls_65_34/stream_65_34.m3u8
+#EXTINF:-1 group-title="RU",Врангель 29
+http://city.vtvn.ru:88/hls_65_35/stream_65_35.m3u8
+#EXTINF:-1 group-title="RU",Врангель 3
+http://city.vtvn.ru:88/hls_65_6/stream_65_6.m3u8
+#EXTINF:-1 group-title="RU",Врангель 30
+http://city.vtvn.ru:88/hls_65_36/stream_65_36.m3u8
+#EXTINF:-1 group-title="RU",Врангель 33
+http://city.vtvn.ru:88/hls_65_130/stream_65_130.m3u8
+#EXTINF:-1 group-title="RU",Врангель 40
+http://city.vtvn.ru:88/hls_65_191/stream_65_191.m3u8
+#EXTINF:-1 group-title="RU",Врангель 41
+http://city.vtvn.ru:88/hls_65_192/stream_65_192.m3u8
+#EXTINF:-1 group-title="RU",Врангель 45
+http://city.vtvn.ru:88/hls_65_197/stream_65_197.m3u8
+#EXTINF:-1 group-title="RU",Врангель 6
+http://city.vtvn.ru:88/hls_65_9/stream_65_9.m3u8
+#EXTINF:-1 group-title="RU",Врангель 9
+http://city.vtvn.ru:88/hls_65_12/stream_65_12.m3u8
+#EXTINF:-1 group-title="RU",Глазов 2
+http://91.210.192.74:8081/hls/192502/96005cb302ad71f01749/playlist.m3u8
+#EXTINF:-1 group-title="RU",Городской телеканал (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_GTREG/variant.m3u8
+#EXTINF:-1 group-title="RU",Городской телеканал Ярославль
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_YARL_GTREG/variant.m3u8
+#EXTINF:-1 group-title="RU",ДимГрад 24 SD
+http://live-3.otcnet.ru/dimgrad/index.m3u8
+#EXTINF:-1 group-title="RU",Домашний (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R04_DOMASHNY_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",Екатеринбург 1
+http://31.131.80.2:8080/d16c8e89-0ca1-4c5c-ad84-f657f93fb5ef/mono.m3u8
+#EXTINF:-1 group-title="RU",Екатеринбург 2
+http://31.131.80.2:8080/a502c4d9-d320-4007-a03a-95158cd0ff34/mono.m3u8
+#EXTINF:-1 group-title="RU",Екатеринбург 3
+http://31.131.80.2:8080/Polevskoj.Karla.Marksa.6a-b863fadf8b/mono.m3u8
+#EXTINF:-1 group-title="RU",Екатеринбург 4
+http://31.131.80.2:8080/Polevskoj.2mkr-36bb48610c/mono.m3u8
+#EXTINF:-1 group-title="RU",Екатеринбург 5
+http://31.131.80.2:8080/7e7cb479-4f36-4ebf-9177-f1fea1050d8d/mono.m3u8
+#EXTINF:-1 group-title="RU",Звезда (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA_RSTN/variant.m3u8
+#EXTINF:-1 group-title="RU",Звезда (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",Иркутск 2
+http://tv.streams.baikal-telecom.net/CoWorking_IRGUPS/index.m3u8
+#EXTINF:-1 group-title="RU",Иркутск 7
+http://cctv.baikal-telecom.net/Zapadniy_cam1/index.m3u8
+#EXTINF:-1 group-title="RU",Карусель (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",Киржач 1
+https://flussonic.kirzhachtelecom.ru/Bolnica/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Киржач 2
+https://flussonic.kirzhachtelecom.ru/Selevanovo/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Киржач 3
+https://flussonic.kirzhachtelecom.ru/alenino01/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Киржач 4
+https://flussonic.kirzhachtelecom.ru/avtomir/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Киржач 7
+https://flussonic.kirzhachtelecom.ru/alenino02/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Котельники 1
+http://93.157.173.6:8080/m443/index.m3u8
+#EXTINF:-1 group-title="RU",Котельники 10
+http://93.157.173.6:8080/m18/index.m3u8
+#EXTINF:-1 group-title="RU",Котельники 12
+http://93.157.173.6:8080/m21/index.m3u8
+#EXTINF:-1 group-title="RU",Котельники 13
+http://93.157.173.6:8080/m25/index.m3u8
+#EXTINF:-1 group-title="RU",Котельники 15
+http://93.157.173.6:8080/m27/index.m3u8
+#EXTINF:-1 group-title="RU",Котельники 18
+http://93.157.173.6:8080/m31/index.m3u8
+#EXTINF:-1 group-title="RU",Котельники 2
+http://93.157.173.6:8080/m441/index.m3u8
+#EXTINF:-1 group-title="RU",Котельники 20
+http://93.157.173.6:8080/m37/index.m3u8
+#EXTINF:-1 group-title="RU",Котельники 3
+http://93.157.173.6:8080/m2/index.m3u8
+#EXTINF:-1 group-title="RU",Котельники 4
+http://93.157.173.6:8080/m3/index.m3u8
+#EXTINF:-1 group-title="RU",Котельники 6
+http://93.157.173.6:8080/m6/index.m3u8
+#EXTINF:-1 group-title="RU",Котельники 7
+http://93.157.173.6:8080/m9/index.m3u8
+#EXTINF:-1 group-title="RU",КРАСНАЯ ЛИНИЯ
+http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTAvNC8yMDI1IDI6NDk6MzYgUE0maGFzaF92YWx1ZT12Q1hScElvWmtORUJNNU91R1k1alNnPT0mdmFsaWRtaW51dGVzPTQ4MA==
+#EXTINF:-1 group-title="RU",Красноярск - Бобровый Лог 1
+http://62.213.36.148:1935/live/kkd2-bot.stream/chunklist.m3u8
+#EXTINF:-1 group-title="RU",Красноярск - Бобровый Лог 2
+http://62.213.36.148:1935/live/cam72.stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",Красноярск - Бобровый Лог 6
+http://62.213.36.148:1935/live/cam86.stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",Красноярск - Бобровый Лог 8
+http://62.213.36.148:1935/live/cam82.stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",Магадан
+http://rec.maglan.ru:8080/hls/101863/985606ad36895351906f/playlist.m3u8
+#EXTINF:-1 group-title="RU",Магадан 2
+http://rec.maglan.ru:8080/hls/269088/a853cb2da667cc3bd89c/playlist.m3u8
+#EXTINF:-1 group-title="RU",Матч ТВ (Новороссийск)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA2_NVR/variant.m3u8
+#EXTINF:-1 group-title="RU",Матч ТВ (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA2/variant.m3u8
+#EXTINF:-1 group-title="RU",МИР (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_MIR_RSTN/variant.m3u8
+#EXTINF:-1 group-title="RU",МИР International
+http://tvcdn01.esilnet.kz/tv/mir/index.m3u8
+#EXTINF:-1 group-title="RU",Мурино 74
+http://91.202.44.216:8080/cam109/index.m3u8
+#EXTINF:-1 group-title="RU",Мытищи 12
+http://cam.indikom.ru/14/hls/stream.m3u8
+#EXTINF:-1 group-title="RU",Мытищи 14
+http://cam.indikom.ru/16/hls/stream.m3u8
+#EXTINF:-1 group-title="RU",Мытищи 2
+http://cam.indikom.ru/2/hls/stream.m3u8
+#EXTINF:-1 group-title="RU",Мытищи 28
+http://cam.indikom.ru/40/hls/stream.m3u8
+#EXTINF:-1 group-title="RU",Мытищи 36
+http://cam.indikom.ru/53/hls/stream.m3u8
+#EXTINF:-1 group-title="RU",Назарово 1
+http://cam.sibmf.ru:8081/hls/123684/1157313fa8717cdda7cb/playlist.m3u8
+#EXTINF:-1 group-title="RU",Назарово 2
+http://cam.sibmf.ru:8081/hls/122754/1d882e4eef0d5b7dad13/playlist.m3u8
+#EXTINF:-1 group-title="RU",Новороссийск (Новороссийск)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_NOVOROSSIYSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Новочеркасск ТВ (Новочеркасск)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_NOVOCHERKASSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Новошахтинск ТВ (Новошахтинск)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_NOVOSHAHTINSK/variant.m3u8
+#EXTINF:-1 group-title="RU",НТВ (Новороссийск)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R03_NTV_NVR/variant.m3u8
+#EXTINF:-1 group-title="RU",НТВ (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R03_NTV_RSTN/variant.m3u8
+#EXTINF:-1 group-title="RU",НТВ (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R03_NTV_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",НТВ (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R03_NTV/variant.m3u8
+#EXTINF:-1 group-title="RU",Озерск 1
+http://ozersk.fpst.ru:8081/hls/304/8abdd0be5d6d7c9e25ba/playlist.m3u8
+#EXTINF:-1 group-title="RU",Озерск 3
+http://ozersk.fpst.ru:8081/hls/220/8f304b76fa6fc81a31c2/playlist.m3u8
+#EXTINF:-1 group-title="RU",Озерск 4
+https://ozersk.fpst.ru:18080/hls/210/e8d065fb217ef9ba6128/playlist.m3u8
+#EXTINF:-1 group-title="RU",Озерск 5
+https://ozersk.fpst.ru:18080/hls/6/27f67562a6b86da0c9a9/playlist.m3u8
+#EXTINF:-1 group-title="RU",Озерск 6
+https://ozersk.fpst.ru:18080/hls/208/e0f4564a272570b23bd9/playlist.m3u8
+#EXTINF:-1 group-title="RU",Остросюжетное HD
+http://ott.watch/stream/6HAPZWKKG3/214.m3u8
+#EXTINF:-1 group-title="RU",ОТР (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R01_OTR/variant.m3u8
+#EXTINF:-1 group-title="RU",ОТР (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTR_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",ОТР (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTR/variant.m3u8
+#EXTINF:-1 group-title="RU",Первый (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R03_1TV/variant.m3u8
+#EXTINF:-1 group-title="RU",Первый (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R03_1TV_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",Первый (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R03_1TV/variant.m3u8
+#EXTINF:-1 group-title="RU",Первый Ростовский (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R06_FIRST_ROSTOV/variant.m3u8
+#EXTINF:-1 group-title="RU",Первый Ярославский
+https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
+#EXTINF:-1 group-title="RU",Первый Ярославский (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_NTM/variant.m3u8
+#EXTINF:-1 group-title="RU",Первый Ярославский HD
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
+#EXTINF:-1 group-title="RU",ПРНК SD
+http://serv25.vintera.tv:8081/1pnk/prnk/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9NC8xMy8yMDI1IDEyOjQ5OjM0IEFNJmhhc2hfdmFsdWU9SC9uVEJEcTFLeDhaRG83MFVwSVBDQT09JnZhbGlkbWludXRlcz00ODA=
+#EXTINF:-1 group-title="RU",Просвещение
+http://cdn-01.bonus-tv.ru:80/prosveschenie_edge/index.m3u8
+#EXTINF:-1 group-title="RU",Пятница! (Новороссийск)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY_NVS/variant.m3u8
+#EXTINF:-1 group-title="RU",Пятница! (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY_RSTN/variant.m3u8
+#EXTINF:-1 group-title="RU",Пятница! (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",Пятница! (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY/variant.m3u8
+#EXTINF:-1 group-title="RU",Пятый (Новороссийск)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R02_5TV_NVR/variant.m3u8
+#EXTINF:-1 group-title="RU",Пятый (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_5TV/variant.m3u8
+#EXTINF:-1 group-title="RU",Пятый (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_5TV/variant.m3u8
+#EXTINF:-1 group-title="RU",РЕН ТВ (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_RENTV/variant.m3u8
+#EXTINF:-1 group-title="RU",РЕН ТВ (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_RENTV/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_IRK_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (+2)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_2/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (+4)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_4/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (+6)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_7/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Алтайский КР)
+https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIA1_ALTAY/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Архангельск)
+https://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_ARKH/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_BELG/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Березники)
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RUSS1_URAL_BER/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Бийск)
+https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA1_BIYSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Биробиджан)
+https://s97982.cdn.ngenix.net/hls/CH_R79_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Благовещенск)
+https://s84942.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Братск)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_BRATSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Брянск)
+https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_BRN/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Вайнах)
+http://live.chechensoft.ru:1935/vainahtv/vaynahtv/playlist.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Великий Новгород)
+https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_NOVG/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Владикавказ)
+https://rt-sth-vkaz-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Владимир)
+https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Волгоград)
+https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Волгоградская ОБЛ)
+https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_VLGOB/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Вологда)
+https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_VLGD/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Воронеж)
+https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Горно-Алтайск)
+https://rt-sib-galt-htlive.cdn.ngenix.net/hls/CH_R04_RUSSIA1_GRNA/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Екатеринбург)
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_EKT/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Забайкальский КР)
+https://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA1_ZK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Златоуст)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_ZLAT/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Иваново)
+https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Ижевск)
+https://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Иркутск)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA1_IRKUTSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Иркутская ОБЛ)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_RUSSIA1_IRKOBL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Калининград)
+https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Калуга)
+https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Камчатка)
+https://s14131.cdn.ngenix.net/hls/CH_R41_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Кемерово)
+https://rt-sib-kem-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_KEM/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Кемеровская ОБЛ)
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_KEMOBL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Киров)
+https://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Кострома)
+https://rt-ct-kostroma-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Краснодар)
+https://rt-sth-mayk-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_KRD/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Краснодарский КР)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_KKR/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Красноярск)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_KRASN/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Красноярский КР)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_KRASN_KRAI/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Курган)
+https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_RTRS_KUR/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Курск)
+https://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Липецк)
+https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Магадан)
+https://s20441.cdn.ngenix.net/hls/CH_R49_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Магнитогорск)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_RUSS1_MAG/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Москва)
+https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Мурманск)
+https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Нальчик)
+https://rt-sth-nalch-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Ненецкий АО)
+https://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_NAO/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Новокузнецк)
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_RUSSIA1_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Новосибирская ОБЛ)
+https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_NSO/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Ноябрьск)
+https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RUSS1_NOY/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Обнинск)
+https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_OBN/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Омск)
+https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_OMSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Орёл)
+https://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Оренбург)
+https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Пенза)
+https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Пермь)
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_URAL_PERM/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Петрозаводск)
+https://rt-nw-pzav-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Псков)
+https://s87712.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Республика Адыгея)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_2/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Республика Бурятия)
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA1_BURAT/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Республика Саха)
+https://s34351.cdn.ngenix.net/hls/CH_R04_ROSSIA1_SAHA/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Республика Тыва)
+https://s93498.cdn.ngenix.net/hls/CH_R04_ROSSIA1_TUVA/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Рязань)
+https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Самара)
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Санкт-Петербург)
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Саратов)
+https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Сочи)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_SCH/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Ставрополь)
+https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_3/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_OSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Сургут)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_URAL_SUR/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Сыктывкар)
+https://rt-nw-komi-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_SKTV/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Тамбов)
+https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Тверь)
+https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_TVR/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Тобольск)
+https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_RUSSIA1_URAL_TOB/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Томск)
+https://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_TOMSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Томская ОБЛ)
+https://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_TOMSK_OBL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Тула)
+https://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Тюмень)
+https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_RTRS_TUM/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Улан-Удэ)
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1_ULAN/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Уфа)
+https://s45177.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Хабаровск)
+https://s97982.cdn.ngenix.net/hls/CH_R27_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Чебоксары)
+https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Челябинск)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ROSSIA1_URAL_CHEL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Черкесск)
+https://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Чукотка)
+https://s97982.cdn.ngenix.net/hls/CH_R87_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Элиста)
+https://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Якутск)
+https://s34351.cdn.ngenix.net/hls/CH_R14_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 1 +9
+http://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Алтайский КР)
+https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_ALTAY/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Архангельск)
+https://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_ARKH/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_BELG/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Березники)
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA24_BER/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Бийск)
+https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_BIYSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Биробиджан)
+https://s97982.cdn.ngenix.net/hls/CH_R79_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Благовещенск)
+https://s84942.cdn.ngenix.net/hls/CH_R28_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Братск)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_RUSSIA24_BRATSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Брянск)
+https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_BRN/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Великий Новгород)
+https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Владикавказ)
+https://rt-sth-vkaz-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Владимир)
+https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Волгоград)
+https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Волгоградская ОБЛ)
+https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_VLGOB/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Вологда)
+https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Воронеж)
+https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_VOR/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Горно-Алтайск)
+https://rt-sib-galt-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_GRNA/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Екатеринбург)
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA24_EKT/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Забайкальский КР)
+https://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_ZK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Златоуст)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA24_ZLAT/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Иваново)
+https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Ижевск)
+https://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Иркутск)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_IRKUTSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Иркутская ОБЛ)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_RUSSIA24_IRKOBL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Калининград)
+https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Калуга)
+https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Камчатка)
+https://s14131.cdn.ngenix.net/hls/CH_R41_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Кемерово)
+https://rt-sib-kem-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_KEM/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Кемеровская ОБЛ)
+https://rt-sib-kem-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_KEMOBL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Киров)
+https://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Кострома)
+https://rt-ct-kostroma-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Краснодар)
+https://rt-sth-mayk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_KRD/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Красноярский КР)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_KRASN_KRAI/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Курган)
+https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_RTRS_KUR/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Курск)
+https://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Липецк)
+https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Магадан)
+https://s20441.cdn.ngenix.net/hls/CH_R49_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Магнитогорск)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA24_URAL_MAG/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Мурманск)
+https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Нальчик)
+https://rt-sth-nalch-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Ненецкий АО)
+https://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_NAO/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Нижний Новгород)
+https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Нижний Тагил)
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_NTAG/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Новокузнецк)
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_RUSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Новосибирск)
+https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_NSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Ноябрьск)
+https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R03_ROSSIA24_NOY/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Обнинск)
+https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_OBN/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Омск)
+https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_OMSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Орёл)
+https://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Оренбург)
+https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Пенза)
+https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Пермь)
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA24_PERM/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Петрозаводск)
+https://rt-nw-pzav-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Псков)
+https://s87712.cdn.ngenix.net/hls/CH_R01_ROSSIA24_PSKV/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Республика Бурятия)
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_BURAT/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Республика Саха)
+https://s34351.cdn.ngenix.net/hls/CH_R01_ROSSIA24_SAHA/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Республика Тыва)
+https://s93498.cdn.ngenix.net/hls/CH_R01_ROSSIA24_TUVA/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Рязань)
+https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Самара)
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Санкт-Петербург)
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Саратов)
+https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Смоленск)
+https://rt-ct-smol-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_OSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Сургут)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_SUR/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Тамбов)
+https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Тверь)
+https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_TVR/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Тобольск)
+https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_TOB/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Томск)
+https://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_TOMSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Томская ОБЛ)
+https://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_TOMSK_OBL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Тула)
+https://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Тюмень)
+https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_RTRS_TUM/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Улан-Удэ)
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_ULAN/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Уфа)
+https://s45177.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Хабаровск)
+https://s97982.cdn.ngenix.net/hls/CH_R27_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Чебоксары)
+https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Челябинск)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA24_URAL_CHEL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Челябинская ОБЛ)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_URAL_CHELOBL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Черкесск)
+https://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Чита)
+https://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24_CHITA/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Чукотка)
+https://s97982.cdn.ngenix.net/hls/CH_R87_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Якутск)
+https://s34351.cdn.ngenix.net/hls/CH_R01_ROSSIA24_YKT/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия 24 Урал
+http://176.118.197.101/Rossiya24/index.m3u8
+#EXTINF:-1 group-title="RU",Россия К
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (+2)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_2/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (+4)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_4/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (+7)
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_7/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Алтайский КР)
+https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_ALTAY/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Архангельск)
+https://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Астрахань)
+https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_AST/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Березники)
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ROSSIAK_BER/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Бийск)
+https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIAK_BIYSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Братск)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_BRATSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Брянск)
+https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Великий Новгород)
+https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Владикавказ)
+https://rt-sth-vkaz-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Владимир)
+https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Волгоград)
+https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Волгоградская ОБЛ)
+https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_VLGOB/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Вологда)
+https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Воронеж)
+https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Горно-Алтайск)
+https://rt-sib-galt-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_GRNA/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Екатеринбург)
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ROSSIAK_URAL_EKT/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Забайкальский КР)
+https://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIAK_ZK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Златоуст)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ROSSIAK_ZLAT/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Иваново)
+https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Ижевск)
+https://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Иркутск)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_IRKUTSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Йошкар-Ола)
+https://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Калининград)
+https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Калуга)
+https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Кемерово)
+https://rt-sib-kem-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_KEM/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Кемеровская ОБЛ)
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_KEMOBL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Киров)
+https://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Кострома)
+https://rt-ct-kostroma-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Краснодарский КР)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_KRR/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Красноярский КР)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_KRASN_KRAI/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Курган)
+https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ROSSIAK_RTRS_KUR/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Курск)
+https://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Липецк)
+https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Магнитогорск)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ROSSIAK_URAL_MAG/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Москва)
+https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Мурманск)
+https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Нальчик)
+https://rt-sth-nalch-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Ненецкий АО)
+https://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_NAO/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Нижний Тагил)
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_NTAG/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Новокузнецк)
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Ноябрьск)
+https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ROSSIAK_NOY/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Обнинск)
+https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_OBN/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Орёл)
+https://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Оренбург)
+https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Пенза)
+https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Пермь)
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ROSSIAK_URAL_PERM/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Петрозаводск)
+https://rt-nw-pzav-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Псков)
+https://s87712.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Республика Бурятия)
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_BURAT/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Республика Саха)
+https://s34351.cdn.ngenix.net/hls/CH_R02_ROSSIAK_SAHA/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Республика Тыва)
+https://s93498.cdn.ngenix.net/hls/CH_R02_ROSSIAK_TUVA/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Рязань)
+https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Самара)
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Санкт-Петербург)
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Саратов)
+https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_OSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Сургут)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RUSSK_URAL_SUR/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Тамбов)
+https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Тверь)
+https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Тобольск)
+https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_TOB/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Томск)
+https://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_TOMSK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Томская ОБЛ)
+https://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_TOMSK_OBL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Тула)
+https://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Тюмень)
+https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ROSSIAK_RTRS_TUM/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Улан-Удэ)
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_ULAN/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Уфа)
+https://s45177.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Чебоксары)
+https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Челябинск)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_ROSSIAK_URAL_CHEL/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Черкесск)
+https://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Чита)
+https://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_CHITA/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Элиста)
+https://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Якутск)
+https://s34351.cdn.ngenix.net/hls/CH_R02_ROSSIAK_YKT/variant.m3u8
+#EXTINF:-1 group-title="RU",Россия К (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
+#EXTINF:-1 group-title="RU",РОССИЯ РТР
+https://streaming.thestream.cyou/live/211-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 group-title="RU",Россия-РТР
+https://streaming.televizor-24-tochka.ru/live/211.m3u8
+#EXTINF:-1 group-title="RU",Ростов-папа HD
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_RD_ROSTOVPAPA/variant.m3u8
+#EXTINF:-1 group-title="RU",Русский Бестселлер
+http://ott.watch/stream/6HAPZWKKG3/208.m3u8
+#EXTINF:-1 group-title="RU",Русский Детектив
+http://ott.watch/stream/6HAPZWKKG3/204.m3u8
+#EXTINF:-1 group-title="RU",Русский роман
+http://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 group-title="RU",Русский Север
+https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
+#EXTINF:-1 group-title="RU",Север
+https://live.mediacdn.ru/sr1/sever/playlist.m3u8
+#EXTINF:-1 group-title="RU",Спас (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R03_SPAS_RSTN/variant.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 1
+http://stream.telko.ru/Rogog17_Cam3/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 10
+http://stream.telko.ru/Tuhach_30_5_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 11
+http://stream.telko.ru/Tuhach_26_2_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 12
+http://stream.telko.ru/Tuhach_30_5_cam4/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 13
+http://stream.telko.ru/Tuhach_26_3_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 14
+http://stream.telko.ru/Tuhach_26_3_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 15
+http://stream.telko.ru/Tuhach_26_4_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 16
+http://stream.telko.ru/Tuhach_30_5_cam3/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 17
+http://stream.telko.ru/Tuhach_30_2_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 18
+http://stream.telko.ru/Tuhach_30_1_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 19
+http://stream.telko.ru/Tuhach_26_2_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 2
+http://stream.telko.ru/Rogog17_Cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 20
+http://stream.telko.ru/Tuhach_30_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 21
+http://stream.telko.ru/Tuhach_26_4_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 22
+http://stream.telko.ru/Tuhach_28_9_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 23
+http://stream.telko.ru/Tuhach_28_9_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 3
+http://stream.telko.ru/Rogog17_Cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 5
+http://stream.telko.ru/rollerpark_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 6
+http://stream.telko.ru/rollerpark_cam3/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 7
+http://stream.telko.ru/Tuhach_30_12_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 8
+http://stream.telko.ru/Tuh30_6cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",Ставрополь 9
+http://stream.telko.ru/Tuh30_6cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="RU",СТС (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_STS/variant.m3u8
+#EXTINF:-1 group-title="RU",СТС (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_STS_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",СТС (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_STS/variant.m3u8
+#EXTINF:-1 group-title="RU",ТВ Центр (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R04_TVC/variant.m3u8
+#EXTINF:-1 group-title="RU",ТВ Центр (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R04_TVC_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",ТВ Центр (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R04_TVC/variant.m3u8
+#EXTINF:-1 group-title="RU",ТВ-3 (Ростов-на-Дону)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R01_TV3/variant.m3u8
+#EXTINF:-1 group-title="RU",ТВ-3 (Рыбинск)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_TV3_RYB/variant.m3u8
+#EXTINF:-1 group-title="RU",ТВ-3 (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_TV3/variant.m3u8
+#EXTINF:-1 group-title="RU",Тверской проспект - Регион (Тверь)
+https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_TVERPROSP/variant.m3u8
+#EXTINF:-1 group-title="RU",Ульяновск 1
+https://restreamer.simdev.ru/ab4b9ca61a3e8709/stream.m3u8
+#EXTINF:-1 group-title="RU",Ульяновск 11
+https://restreamer.simdev.ru/11e2cb5477c865dd/stream.m3u8
+#EXTINF:-1 group-title="RU",Ульяновск 2
+https://restreamer.simdev.ru/f9548feafb6c86a8/stream.m3u8
+#EXTINF:-1 group-title="RU",Ульяновск 3
+https://restreamer.simdev.ru/6bd3e3c450f87571/stream.m3u8
+#EXTINF:-1 group-title="RU",Ульяновск 4
+https://restreamer.simdev.ru/284b7c0c38454d0a/stream.m3u8
+#EXTINF:-1 group-title="RU",Че! (Ярославль)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_PERETZ/variant.m3u8
+#EXTINF:-1 group-title="RU",ЭХО ТВ FD
+http://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="RU",Adult IPTV Russian
+http://cdn.adultiptv.net/russian.m3u8
+#EXTINF:-1 group-title="RU",Afontovo
+https://stream.afontovo.ru/hd.m3u8
+#EXTINF:-1 group-title="RU",AIST TV (1080p)
+http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="RU",Angel TV Russian (720p)
+https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8
+#EXTINF:-1 group-title="RU",Arkhyz 24 (1080p)
+https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
+#EXTINF:-1 group-title="RU",ART (Russia) (576p)
+http://89.104.114.24:8080/art/index.m3u8
+#EXTINF:-1 group-title="RU",Astrahan 24 (720p)
+https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
+#EXTINF:-1 group-title="RU",Astrahan.Ru Sport (720p)
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1 group-title="RU",Astrahan.Ru TV
+http://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
+#EXTINF:-1 group-title="RU",Astrahan.Ru TV (480p)
+https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
+#EXTINF:-1 group-title="RU",Baby Time (576p)
+http://178.134.1.158:8081/babytime/index.m3u8
+#EXTINF:-1 group-title="RU",Balabol (1080p)
+https://cdn-dvr.ntv.ru/Balabol/index.m3u8
+#EXTINF:-1 group-title="RU",Big Asia (720p)
+http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
+#EXTINF:-1 group-title="RU",Bollywood HD (576p)
+http://176.118.197.101/Bollywood_HD/index.m3u8
+#EXTINF:-1 group-title="RU",Bollywood HD Russia (576p)
+https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
+#EXTINF:-1 group-title="RU",BRIDGE Rock (576p)
+http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+#EXTINF:-1 group-title="RU",BST (576p)
+https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
+#EXTINF:-1 group-title="RU",Carousel +4 (720p)
+http://185.37.150.46/Karusel/index.m3u8
+#EXTINF:-1 group-title="RU",CGTN Русский
+http://news.cgtn.com/resource/live/russian/cgtn-r.m3u8
+#EXTINF:-1 group-title="RU",CGTN Русский (576p)
+https://news.cgtn.com/resource/live/russian/cgtn-r.m3u8
+#EXTINF:-1 group-title="RU",CGTN Русский SD
+http://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
+#EXTINF:-1 group-title="RU",Channel 10 (Russia) (576i)
+https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
+#EXTINF:-1 group-title="RU",Channel 12 (1080p)
+https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
+#EXTINF:-1 group-title="RU",Channel 5 (Russia) (576p)
+http://31.148.5.241/kanal_5/index.m3u8
+#EXTINF:-1 group-title="RU",Channel 8 (Russia) (576p)
+http://45.11.139.43:8555/8kanal/index.m3u8
+#EXTINF:-1 group-title="RU",Channel-16
+http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
+#EXTINF:-1 group-title="RU",Che! (576p)
+http://flussonic.linkintel.ru/che/index.m3u8
+#EXTINF:-1 group-title="RU",Cinema (Russia) (576p)
+http://flussonic.linkintel.ru/cinema/index.m3u8
+#EXTINF:-1 group-title="RU",Crimea 24
+https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
+#EXTINF:-1 group-title="RU",Current Time TV (1080p)
+https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
+#EXTINF:-1 group-title="RU",Dagestan (1080p)
+https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
+#EXTINF:-1 group-title="RU",DanceHits80
+http://dancehits80.denvs.ru:8080/index.m3u8
+#EXTINF:-1 group-title="RU",Deutsche Welleᴴᴰ Russia
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
+#EXTINF:-1 group-title="RU",Dikij (576p)
+https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="RU",Dorama (576p)
+https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="RU",Duma TV (720p)
+http://185.23.80.23:8080/DumaTV/index.m3u8
+#EXTINF:-1 group-title="RU",DW Russian HD
+http://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
+#EXTINF:-1 group-title="RU",DWᴴᴰ Russian
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/stream05/streamPlaylist.m3u8
+#EXTINF:-1 group-title="RU",Enisey (576p)
+http://tshift-1.telecoma.tv/enisei/index.m3u8
+#EXTINF:-1 group-title="RU",Eurasia (720p)
+https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
+#EXTINF:-1 group-title="RU",Euronews Russian (720p)
+https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
+#EXTINF:-1 group-title="RU",Europa Plus TV Belarus (576p)
+http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
+#EXTINF:-1 group-title="RU",FashionTV (Russia) (1080p)
+http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
+#EXTINF:-1 group-title="RU",Govorit Moskva (720p)
+https://video.govoritmoskva.ru/rufm/index.m3u8
+#EXTINF:-1 group-title="RU",Groznyj
+https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8
+#EXTINF:-1 group-title="RU",Gubernia Samara (576p)
+http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="RU",Home 4K
+http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
+#EXTINF:-1 group-title="RU",Hope Channel Russia (720p)
+https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 group-title="RU",Horoshee Kino (720p)
+https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
+#EXTINF:-1 group-title="RU",Illusion+ (576p)
+http://176.118.197.101/Illuzion+/index.m3u8
+#EXTINF:-1 group-title="RU",Indiyskoye Kino (576p)
+http://188.113.190.12/329/index.m3u8
+#EXTINF:-1 group-title="RU",Ingushetia (1080p)
+https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
+#EXTINF:-1 group-title="RU",Istoki (1080p)
+https://istoki.tv/live/stream1/playlist.m3u8
+#EXTINF:-1 group-title="RU",Izvestia (1080p)
+http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:-1 group-title="RU",Kino TV HD (1080p)
+http://176.118.197.101/KinoTvHD/playlist.m3u8
+#EXTINF:-1 group-title="RU",Kinomix (576p)
+http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:-1 group-title="RU",Kinopremyera (1080p)
+http://5.188.159.128:8070/KINOPREMIERA/index.m3u8
+#EXTINF:-1 group-title="RU",Kinoseriya (576p)
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="RU",Kinosvidanie (576p)
+http://5.188.159.128:8070/kinosvidanie/index.m3u8
+#EXTINF:-1 group-title="RU",KN Music TV
+https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="RU",Kongress TV (1080p)
+https://live-3.otcnet.ru/congresstv/index.m3u8
+#EXTINF:-1 group-title="RU",Krik-TV (1080p)
+http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
+#EXTINF:-1 group-title="RU",Kulinar TV (576p)
+https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
+#EXTINF:-1 group-title="RU",Kuraj-TV (576p)
+https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
+#EXTINF:-1 group-title="RU",KVN TV (576p)
+http://178.124.179.122:8080/KVN-TV/index.m3u8
+#EXTINF:-1 group-title="RU",LDPR TV (1080p)
+http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",LenTV24
+https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
+#EXTINF:-1 group-title="RU",Leomax 24 (1080p)
+https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
+#EXTINF:-1 group-title="RU",Live Music Channel HD (1080p)
+http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
+#EXTINF:-1 group-title="RU",Lugansk 24
+https://streaming.televizor-24-tochka.ru/live/29.m3u8
+#EXTINF:-1 group-title="RU",Magnat
+http://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
+#EXTINF:-1 group-title="RU",Magnat (1080p)
+https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
+#EXTINF:-1 group-title="RU",Maidan (720p)
+https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
+#EXTINF:-1 group-title="RU",Match! Premier (576p)
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+#EXTINF:-1 group-title="RU",Match! Ultra (1080p)
+http://31.148.5.241/kanal_3/index.m3u8
+#EXTINF:-1 group-title="RU",Millet (720p)
+https://live1.1tvcrimea.ru/milletlive.m3u8
+#EXTINF:-1 group-title="RU",Mir 24 (1080p)
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 group-title="RU",Mir Seriala (576p)
+http://176.118.197.101/MirSeriala/index.m3u8
+#EXTINF:-1 group-title="RU",MMA-TV.com (1080p)
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+#EXTINF:-1 group-title="RU",Moskva 24 (1080p)
+https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
+#EXTINF:-1 group-title="RU",Moskva. Doveriye (576p)
+https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
+#EXTINF:-1 group-title="RU",Moy mir (720p)
+https://moymir.ru/hls/onair.m3u8
+#EXTINF:-1 group-title="RU",Music Box Russia
+http://hls.peers.tv/streaming/musboxru/126/vh1w/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3Njg1OTMzMjAsImlhdCI6MTc2ODUwNjkyMCwiY2lkIjo2LCJ1aWQiOjk4OTc0NTg5OCwicmVnIjpmYWxzZSwiaXAiOjM1ODU1NTM4NTcsImFkdWx0IjpmYWxzZX0.3RsypXinlGbYQcyvJumh4v5HdTO9IE3YYDnT3XxDGZ8&offset=10
+#EXTINF:-1 group-title="RU",Muz Soyuz (576p)
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+#EXTINF:-1 group-title="RU",Muzyka Kino International
+http://kino-1.catcast.tv/content/37739/index.m3u8
+#EXTINF:-1 group-title="RU",Nano HD (1080p)
+http://185.23.80.23:8080/NANO_HD/index.m3u8
+#EXTINF:-1 group-title="RU",Nash Kinopokaz HD (576p)
+http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
+#EXTINF:-1 group-title="RU",Nauka
+http://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 group-title="RU",Nevskiy (1080p)
+https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
+#EXTINF:-1 group-title="RU",Nostalgia (Russia) (576p)
+http://176.118.197.101/Nostalgiya/index.m3u8
+#EXTINF:-1 group-title="RU",NTV (Russia) +1 (576p)
+https://cdn.ntv.ru/ntv1/playlist.m3u8
+#EXTINF:-1 group-title="RU",NTV (Russia) +2 (576p)
+https://cdn.ntv.ru/ntv2/playlist.m3u8
+#EXTINF:-1 group-title="RU",NTV (Russia) +4 (576p)
+https://cdn.ntv.ru/ntv4/playlist.m3u8
+#EXTINF:-1 group-title="RU",NTV (Russia) +7 (576p)
+https://cdn.ntv.ru/ntv7/playlist.m3u8
+#EXTINF:-1 group-title="RU",NTV (Russia) HD (1080p)
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
+#EXTINF:-1 group-title="RU",NTV Law (576p)
+https://cdn.ntv.ru/th_pravo/playlist.m3u8
+#EXTINF:-1 group-title="RU",NTV Style (576p)
+https://cdn.ntv.ru/th_style/playlist.m3u8
+#EXTINF:-1 group-title="RU",NTV Svoya igra (1080p)
+https://cdn-dvr.ntv.ru/th_svoya_igra/index.m3u8
+#EXTINF:-1 group-title="RU",NTV Vitrina (720p)
+https://cdn.ntv.ru/vitrina/index.m3u8
+#EXTINF:-1 group-title="RU",O! International (720p)
+http://88.212.15.50/live/test_telekanal_o/playlist.m3u8
+#EXTINF:-1 group-title="RU",Okko Futbol (576p)
+http://178.124.179.122:8080/Setanta1/index.m3u8
+#EXTINF:-1 group-title="RU",Osetiya-Iryston (1080p)
+https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8
+#EXTINF:-1 group-title="RU",OSN
+http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
+#EXTINF:-1 group-title="RU",Otkritiy mir. Zdorove (576p)
+https://v4.proofix.ru/0mir/index.m3u8
+#EXTINF:-1 group-title="RU",OTR (576p)
+http://flussonic.linkintel.ru/otr/index.m3u8
+#EXTINF:-1 group-title="RU",OTV-Prim
+https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
+#EXTINF:-1 group-title="RU",Peretz International
+http://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8
+#EXTINF:-1 group-title="RU",Perviy Krymskiy (720p)
+https://live1.1tvcrimea.ru/1tvcrimea.m3u8
+#EXTINF:-1 group-title="RU",Perviy otdel (1080p)
+https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
+#EXTINF:-1 group-title="RU",Pervyy Respublikanskiy
+https://streaming.televizor-24-tochka.ru/live/27.m3u8
+#EXTINF:-1 group-title="RU",Pes (1080p)
+https://cdn-dvr.ntv.ru/Pes/index.m3u8
+#EXTINF:-1 group-title="RU",Prima (Russia) (1080p)
+https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
+#EXTINF:-1 group-title="RU",Pro Business (720p)
+https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",Prodvizhenie (1080p)
+https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
+#EXTINF:-1 group-title="RU",Radio Mir (720p)
+https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",Radio Rossii (720p)
+https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
+#EXTINF:-1 group-title="RU",Red Line (480p)
+http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+#EXTINF:-1 group-title="RU",RT Balkan (1080p)
+https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
+#EXTINF:-1 group-title="RU",RT Documentary Russian
+https://streaming.thestream.cyou/live/554.m3u8
+#EXTINF:-1 group-title="RU",RT Documentary Russian (1080p)
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 group-title="RU",RU.TV (1080p)
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+#EXTINF:-1 group-title="RU",Rus (576p)
+http://31.148.5.241/kanal_21/index.m3u8
+#EXTINF:-1 group-title="RU",Russia-1 HD (1080p)
+https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
+#EXTINF:-1 group-title="RU",Russia-K HD (1080p)
+https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
+#EXTINF:-1 group-title="RU",Russian Extreme UHD
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIANEXTREMEULTRA/variant.m3u8
+#EXTINF:-1 group-title="RU",Russian Extreme Ultra (1440p)
+http://46.53.200.153:7777/play/test_krask1/index.m3u8
+#EXTINF:-1 group-title="RU",Salyam
+http://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
+#EXTINF:-1 group-title="RU",Salyam (576p)
+https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
+#EXTINF:-1 group-title="RU",Sankt-Peterburg HD (720p)
+https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
+#EXTINF:-1 group-title="RU",Sever
+http://live2.mediacdn.ru/sr1/sever/playlist.m3u8
+#EXTINF:-1 group-title="RU",Shanson TV
+http://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8
+#EXTINF:-1 group-title="RU",Shanson TV SD (576p)
+http://catchup.videoline.ru/shanson/index.m3u8
+#EXTINF:-1 group-title="RU",Shef (1080p)
+https://cdn-dvr.ntv.ru/Shef/index.m3u8
+#EXTINF:-1 group-title="RU",Shopping Live
+http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",Shopping Live (720p)
+https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
+#EXTINF:-1 group-title="RU",Simferopol 24
+https://simf.1tvcrimea.ru/simferopol24.m3u8
+#EXTINF:-1 group-title="RU",Skoraya pomoshch (1080p)
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
+#EXTINF:-1 group-title="RU",Smotrim 100% Detskoe (720p)
+https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
+#EXTINF:-1 group-title="RU",Smotrim 100% Fakty (720p)
+https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
+#EXTINF:-1 group-title="RU",Smotrim 100% Klassika (720p)
+https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1 group-title="RU",Smotrim 100% Lyubov (720p)
+https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
+#EXTINF:-1 group-title="RU",Smotrim 100% Muzhskoe (720p)
+https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
+#EXTINF:-1 group-title="RU",Smotrim 100% Prazdnik (720p)
+https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+#EXTINF:-1 group-title="RU",Smotrim Chestnyy Detektiv (1080p)
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+#EXTINF:-1 group-title="RU",Sochi24 (720p)
+http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
+#EXTINF:-1 group-title="RU",Song TV Russia
+http://hls.peers.tv/streaming/songtv_russia/126/copy/playlist.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3Njg1OTMzMjAsImlhdCI6MTc2ODUwNjkyMCwiY2lkIjo2LCJ1aWQiOjk4OTc0NTg5OCwicmVnIjpmYWxzZSwiaXAiOjM1ODU1NTM4NTcsImFkdWx0IjpmYWxzZX0.3RsypXinlGbYQcyvJumh4v5HdTO9IE3YYDnT3XxDGZ8&offset=10
+#EXTINF:-1 group-title="RU",SONGTV Russia
+https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
+#EXTINF:-1 group-title="RU",Soyuz (576p)
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 group-title="RU",Soyuzny (576p)
+https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
+#EXTINF:-1 group-title="RU",Spas (576p)
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1 group-title="RU",Sportivnyy (1080p)
+https://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 group-title="RU",Star Cinema
+https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
+#EXTINF:-1 group-title="RU",Star Family (1080p)
+https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
+#EXTINF:-1 group-title="RU",START Air (1080p)
+http://176.118.197.101/START_AIR/index.m3u8
+#EXTINF:-1 group-title="RU",Strana FM
+https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
+#EXTINF:-1 group-title="RU",STS (576p)
+http://tshift-1.telecoma.tv/sts/index.m3u8
+#EXTINF:-1 group-title="RU",Subbota! (1080p)
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
+#EXTINF:-1 group-title="RU",Surgut 24
+https://sitv.ru/vgtrk/stv.m3u8
+#EXTINF:-1 group-title="RU",Svoyo TV (1080p)
+https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
+#EXTINF:-1 group-title="RU",T24 (576p)
+http://178.134.1.158:8081/t24/index.m3u8
+#EXTINF:-1 group-title="RU",Tamyr (576p)
+https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
+#EXTINF:-1 group-title="RU",Tavriya
+https://streaming.televizor-24-tochka.ru/live/24.m3u8
+#EXTINF:-1 group-title="RU",TeleDom
+https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
+#EXTINF:-1 group-title="RU",Telekanal Krasnodar (1080p)
+https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
+#EXTINF:-1 group-title="RU",Telplus
+http://streaming.astrakhan.ru/telplushd/playlist.m3u8
+#EXTINF:-1 group-title="RU",TNT4 (576p)
+http://flussonic.linkintel.ru/tnt4/index.m3u8
+#EXTINF:-1 group-title="RU",TNV-Tatarstan (720p)
+https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
+#EXTINF:-1 group-title="RU",Tolk (720p)
+http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
+#EXTINF:-1 group-title="RU",Tonus (576p)
+http://194.143.148.28:8080/Mir24/index.m3u8
+#EXTINF:-1 group-title="RU",Tooku (1080p)
+http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+#EXTINF:-1 group-title="RU",TV 21 (576p)
+http://178.134.1.158:8081/TVXXI/index.m3u8
+#EXTINF:-1 group-title="RU",TV BRICS Russian (1080p)
+http://185.23.80.23:8080/TVBRICS/index.m3u8
+#EXTINF:-1 group-title="RU",TV BRICSᴴᴰ
+http://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="RU",TV PRO
+http://rtmp.tvpro-online.ru/hls/ch1.m3u8
+#EXTINF:-1 group-title="RU",TV-3 (576p)
+http://flussonic.linkintel.ru/tv-3/index.m3u8
+#EXTINF:-1 group-title="RU",TV-3 Belarus (576p)
+http://178.124.179.122:8080/TB-3/index.m3u8
+#EXTINF:-1 group-title="RU",TVK (Russia) (576p)
+https://air.tvk6.ru/tvk24/playlist.m3u8
+#EXTINF:-1 group-title="RU",TVM Channel
+http://cdn-01.bonus-tv.ru/tvm_edge/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="RU",Tvoe TV (1080p)
+http://tvoetv.space:8080/tvoetv/index.m3u8
+#EXTINF:-1 group-title="RU",Tvoye TV Yumor (1080p)
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+#EXTINF:-1 group-title="RU",Ugra-TV (1080p)
+https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
+#EXTINF:-1 group-title="RU",Univer TV (1080p)
+https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
+#EXTINF:-1 group-title="RU",Unknown Russia (1080p)
+https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+#EXTINF:-1 group-title="RU",Unknown Russia HD (1080p)
+http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
+#EXTINF:-1 group-title="RU",Vesti FM (720p)
+https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
+#EXTINF:-1 group-title="RU",viju History (576p)
+http://178.124.179.122:8080/HistoryHD/index.m3u8
+#EXTINF:-1 group-title="RU",Viju TV1000 Русское
+http://188.113.190.15/35/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="RU",viju TV1000 novella HD (1080p)
+http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
+#EXTINF:-1 group-title="RU",viju TV1000 romantica HD (1080p)
+http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
+#EXTINF:-1 group-title="RU",viju+ Sport HD (1080p)
+http://46.53.200.153:7777/play/a01l/index.m3u8
+#EXTINF:-1 group-title="RU",Vital Drive
+https://autopilot.catcast.tv/content/37909/index.m3u8
+#EXTINF:-1 group-title="RU",Vitrina TV (720p)
+https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
+#EXTINF:-1 group-title="RU",VIVA RUSSIAᴴᴰ
+https://live20.bozztv.com/akamaissh101/ssh101/vivarussia/chunks.m3u8
+#EXTINF:-1 group-title="RU",Vkus (576p)
+http://178.134.1.158:8081/vkus/index.m3u8
+#EXTINF:-1 group-title="RU",Volga
+http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
+#EXTINF:-1 group-title="RU",Yuvelirochka (576p)
+https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
+#EXTINF:-1 group-title="RU",Za! TV
+https://streaming.televizor-24-tochka.ru/live/25.m3u8
+#EXTINF:-1 group-title="RU",Zagorodnaya Zhizn (576p)
+http://185.57.68.33/40/index.m3u8
+#EXTINF:-1 group-title="RU",Zvezda HD (1080p)
+https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 group-title="RU",Zvezda Plus HD (1080p)
+http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
+#EXTINF:-1 group-title="UA",1+1 Україна HD
+http://ott.watch/stream/6HAPZWKKG3/219.m3u8
+#EXTINF:-1 group-title="UA",1+1 Marafon (1080p)
+https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
+#EXTINF:-1 group-title="UA",100% NEWS (576p)
+http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
+#EXTINF:-1 group-title="UA",24 Kanal (720p)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8
+#EXTINF:-1 group-title="UA",36.6 TV
+https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
+#EXTINF:-1 group-title="UA",Army TV (1080p)
+https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8
+#EXTINF:-1 group-title="UA",Avers (480p)
+https://avers.pp.ua/hls/efir.m3u8
+#EXTINF:-1 group-title="UA",Cartoon Network CEE Ukraine (576p)
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+#EXTINF:-1 group-title="UA",Channel 24 (Ukraine) (1080p)
+https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
+#EXTINF:-1 group-title="UA",Cherniveckiy promin (720p)
+https://langate.tv/promin/live_720/index.m3u8
+#EXTINF:-1 group-title="UA",Dacha (1080p)
+https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
+#EXTINF:-1 group-title="UA",Dnipro TV (1080p)
+http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
+#EXTINF:-1 group-title="UA",Espreso TV (1080p)
+https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
+#EXTINF:-1 group-title="UA",EWTN Ukraine (1080p)
+https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
+#EXTINF:-1 group-title="UA",FilmUA Live
+https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
+#EXTINF:-1 group-title="UA",FREEDOM (1080p)
+https://dash4.antik.sk/live/test_uatv/playlist.m3u8
+#EXTINF:-1 group-title="UA",Glas (576p)
+http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
+#EXTINF:-1 group-title="UA",Happy Radio TV (1080p)
+https://tv.mediacp.eu:8081/happyradio/index.m3u8
+#EXTINF:-1 group-title="UA",Inter+ (720p)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
+#EXTINF:-1 group-title="UA",IRT (720p)
+https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
+#EXTINF:-1 group-title="UA",Islandia (720p)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/islandiya-abr/playlist.m3u8
+#EXTINF:-1 group-title="UA",ITV (480p)
+https://cdn10.live-tv.cloud/itvrv/abr-lq/playlist.m3u8
+#EXTINF:-1 group-title="UA",Izmail TV (384p)
+https://cdn10.live-tv.cloud/izod/izod-abr-lq/playlist.m3u8
+#EXTINF:-1 group-title="UA",Kus-Kus
+https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8
+#EXTINF:-1 group-title="UA",Kyiv (1080p)
+https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8
+#EXTINF:-1 group-title="UA",Muzvar (1080p)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8
+#EXTINF:-1 group-title="UA",NASHE Music (720p)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8
+#EXTINF:-1 group-title="UA",Nickelodeon (Poland) (576i)
+http://92.114.85.87:8013/play/a005/index.m3u8
+#EXTINF:-1 group-title="UA",NTN (Ukraine) (1080i)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
+#EXTINF:-1 group-title="UA",Obshchestvennoe Nezavisimoe Televidenie (576p)
+http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
+#EXTINF:-1 group-title="UA",OTV (Ukraine)
+https://stream.otv.ua/memfs/028e5947-073f-4b4e-a47f-70e59ca3ee36.m3u8
+#EXTINF:-1 group-title="UA",Pershyi (1080p)
+https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
+#EXTINF:-1 group-title="UA",Pervyy gorodskoy. Odessa (576p)
+http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
+#EXTINF:-1 group-title="UA",PTV (Ukraine) (720p)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8
+#EXTINF:-1 group-title="UA",Rada TV (720p)
+https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
+#EXTINF:-1 group-title="UA",Renome TV (576p)
+http://85.238.112.40:8810/hls_sec/online/list-renome.m3u8
+#EXTINF:-1 group-title="UA",Reporter (720p)
+http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8
+#EXTINF:-1 group-title="UA",Rivne 1 (720p)
+https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
+#EXTINF:-1 group-title="UA",Rybalka (1080p)
+https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
+#EXTINF:-1 group-title="UA",SK 1 (720p)
+http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
+#EXTINF:-1 group-title="UA",Svarozhychy
+http://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
+#EXTINF:-1 group-title="UA",Telekanal RAI (480p)
+https://stream.rai.ua/rai/stream.m3u8
+#EXTINF:-1 group-title="UA",TIS TV (720p)
+https://cdn10.live-tv.cloud/riood/tisod-abr/riood/tisod720/playlist.m3u8
+#EXTINF:-1 group-title="UA",TVA (Ukraine) (576p)
+http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8
+#EXTINF:-1 group-title="UA",Viasat Epic Drama Ukraine (576p)
+http://195.189.60.253/118/index.m3u8
+#EXTINF:-1 group-title="BY",БЕЛАРУСЬ 1ᴴᴰ
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8
+#EXTINF:-1 group-title="BY",Беларусь 2 HD
+https://edge50.dc.beltelecom.by/ngtrk/smil:belarus2.smil/chunklist_b5160000_sleng.m3u8
+#EXTINF:-1 group-title="BY",Беларусь 24
+https://edge50.dc.beltelecom.by/ngtrk/smil:belarus24.smil/chunklist_b1010000_sleng.m3u8
+#EXTINF:-1 group-title="BY",БЕЛАРУСЬ 24ᴴᴰ
+https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_w1873224608_b5160000_sleng.m3u8
+#EXTINF:-1 group-title="BY",БЕЛАРУСЬ 2ᴴᴰ
+https://edge51.dc.beltelecom.by/ngtrk/_definst_/smil:belarus2/chunklist_w486063721_b5160000_sleng.m3u8
+#EXTINF:-1 group-title="BY",Беларусь 3 HD
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3.smil/chunklist_w1684528521_b5160000_sleng.m3u8
+#EXTINF:-1 group-title="BY",БЕЛАРУСЬ 3ᴴᴰ
+https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8
+#EXTINF:-1 group-title="BY",Беларусь 4 Гомель
+http://46.56.85.151:8080/0.m3u8
+#EXTINF:-1 group-title="BY",БЕЛАРУСЬ 5 SD
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/chunklist_w1496692200_b1460000_sleng.m3u8
+#EXTINF:-1 group-title="BY",БЕЛАРУСЬ 5ᴴᴰ
+https://edge50.dc.beltelecom.by/ngtrk/smil:belarus5.smil/chunklist_b2660000_sleng.m3u8
+#EXTINF:-1 group-title="BY",Белгород 24
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_BELG_BELGOROD24/variant.m3u8
+#EXTINF:-1 group-title="BY",Белград 1
+https://streamer.devnet.rs/hls/trgrepublike.m3u8
+#EXTINF:-1 group-title="BY",Белград 11
+https://streamer.devnet.rs/hls/takovska.m3u8
+#EXTINF:-1 group-title="BY",Белград 12
+https://streamer.devnet.rs/hls/bogoslovija.m3u8
+#EXTINF:-1 group-title="BY",Белград 13
+https://streamer.devnet.rs/hls/opstinanbg.m3u8
+#EXTINF:-1 group-title="BY",Белград 14
+https://streamer.devnet.rs/hls/genex.m3u8
+#EXTINF:-1 group-title="BY",Белград 15
+https://streamer.devnet.rs/hls/zeleznicka.m3u8
+#EXTINF:-1 group-title="BY",Белград 17
+https://streamer.devnet.rs/hls/vuk.m3u8
+#EXTINF:-1 group-title="BY",Белград 2
+https://streamer.devnet.rs/hls/gazela.m3u8
+#EXTINF:-1 group-title="BY",Белград 3
+https://streamer.devnet.rs/hls/pancevac.m3u8
+#EXTINF:-1 group-title="BY",Белград 4
+https://streamer.devnet.rs/hls/ada.m3u8
+#EXTINF:-1 group-title="BY",Белград 5
+https://streamer.devnet.rs/hls/pupina.m3u8
+#EXTINF:-1 group-title="BY",Белград 6
+https://streamer.devnet.rs/hls/autokomanda.m3u8
+#EXTINF:-1 group-title="BY",Белград 7
+https://streamer.devnet.rs/hls/gagarina.m3u8
+#EXTINF:-1 group-title="BY",Белград 8
+https://streamer.devnet.rs/hls/slavija.m3u8
+#EXTINF:-1 group-title="BY",Белград 9
+https://streamer.devnet.rs/hls/trgnikole.m3u8
+#EXTINF:-1 group-title="BY",Домашний (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R04_DOMASHNY_BELG/variant.m3u8
+#EXTINF:-1 group-title="BY",Звезда (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA_BELG/variant.m3u8
+#EXTINF:-1 group-title="BY",Звезда (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA_OSK/variant.m3u8
+#EXTINF:-1 group-title="BY",Известия Приосколья (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_IZVESTIYA_OSKOL/variant.m3u8
+#EXTINF:-1 group-title="BY",Карусель (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL_BELG/variant.m3u8
+#EXTINF:-1 group-title="BY",Карусель (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL_OSK/variant.m3u8
+#EXTINF:-1 group-title="BY",Матч ТВ (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA2_BELG/variant.m3u8
+#EXTINF:-1 group-title="BY",Матч ТВ (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA2_OSK/variant.m3u8
+#EXTINF:-1 group-title="BY",Мир Белогорья
+https://tvbelgorod.ru:90/mirbelogorya/index.m3u8
+#EXTINF:-1 group-title="BY",МИР БЕЛОГОРЬЯ HD
+http://mirbelogorya.ru:8080/mirbelogorya/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="BY",НТВ (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R03_NTV_BELG/variant.m3u8
+#EXTINF:-1 group-title="BY",НТВ (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R03_NTV_OSK/variant.m3u8
+#EXTINF:-1 group-title="BY",ОТР (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_OTR_BELG/variant.m3u8
+#EXTINF:-1 group-title="BY",ОТР (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_OTR_OSK/variant.m3u8
+#EXTINF:-1 group-title="BY",Первый (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R03_1TV/variant.m3u8
+#EXTINF:-1 group-title="BY",Первый (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R03_1TV_OSK/variant.m3u8
+#EXTINF:-1 group-title="BY",ПЕРВЫЙ ИНФОРМАЦИОННЫЙᴴᴰ
+https://edge52.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/chunklist_w499524774_b5160000_sleng.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OS8xNy8yMDI0IDEwOjA0OjA4IEFNJmhhc2hfdmFsdWU9SDJKZTBvbkthK0M0RG14b3JWdkNzZz09JnZhbGlkbWludXRlcz0xMjA%3D
+#EXTINF:-1 group-title="BY",Пятница! (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY/variant.m3u8
+#EXTINF:-1 group-title="BY",РЕН ТВ (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_RENTV_BELG/variant.m3u8
+#EXTINF:-1 group-title="BY",РЕН ТВ (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_RENTV_OSK/variant.m3u8
+#EXTINF:-1 group-title="BY",СТВ SD
+https://edge53.dc.beltelecom.by/ctv/_definst_/ctv.stream/chunklist_w1093126388.m3u8
+#EXTINF:-1 group-title="BY",СТС (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_STS/variant.m3u8
+#EXTINF:-1 group-title="BY",СТС (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_STS_OSK/variant.m3u8
+#EXTINF:-1 group-title="BY",ТВ Центр (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R04_TVC/variant.m3u8
+#EXTINF:-1 group-title="BY",ТВ Центр (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R04_TVC_OSK/variant.m3u8
+#EXTINF:-1 group-title="BY",ТВ-3 (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_TV3_BELG/variant.m3u8
+#EXTINF:-1 group-title="BY",ТНТ (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_TNT/variant.m3u8
+#EXTINF:-1 group-title="BY",ТНТ (Старый Оскол)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_TNT_OSK/variant.m3u8
+#EXTINF:-1 group-title="BY",Че! (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_PERETZ/variant.m3u8
+#EXTINF:-1 group-title="BY",Ю (Белгород)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R03_U/variant.m3u8
+#EXTINF:-1 group-title="BY",Belarus-24 (576p)
+http://ott-7.sevstar.net/belarus24/index.m3u8
+#EXTINF:-1 group-title="BY",Belarus-4 Gomel
+https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
+#EXTINF:-1 group-title="BY",Belarus-5 HD (1080p)
+http://178.124.179.122:8080/BT5/index.m3u8
+#EXTINF:-1 group-title="BY",Bug-TV (1080p)
+http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8
+#EXTINF:-1 group-title="BY",Ketnet Junior Бельгия
+https://virtch.vrtcdn.be/v1/channel/KETNET_JUNIOR_PROD_HLS/ketnet_junior_prod_hls-hls.m3u8
+#EXTINF:-1 group-title="BY",Svetloe TV (576p)
+http://46.53.200.153:7777/play/svetloetv/index.m3u8
+#EXTINF:-1 group-title="BY",Vitebsk (576p)
+http://46.53.200.153:7777/play/a00h/index.m3u8
+#EXTINF:-1 group-title="BY",VoyenTV (1080p)
+http://media1.skifnet.by/voentv/index.m3u8
+#EXTINF:-1 group-title="PT",1TV SD
+http://185.168.226.92:80/gpb-2tv/index.m3u8
+#EXTINF:-1 group-title="PT",1TV Sport SD
+https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
+#EXTINF:-1 group-title="PT",2TV SD
+http://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="PT",Матч ТВ
+http://tv.tuva.ru/machtv/index.m3u8
+#EXTINF:-1 group-title="PT",ADB TV (1080p)
+https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
+#EXTINF:-1 group-title="PT",Angel TV Portuguese (720p)
+https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8
+#EXTINF:-1 group-title="PT",ASTRAKHAN.RU SPORT
+http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v4a1/mono.m3u8
+#EXTINF:-1 group-title="PT",ASTRAKHAN.RU SPORTᴴᴰ
+http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="PT",AYM HD
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4610
+#EXTINF:-1 group-title="PT",BEK TV Sports SD
+https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",CNN Portugal
+https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
+#EXTINF:-1 group-title="PT",DAZN 3 Portugal (720p)
+http://23.237.104.106:8080/DAZN_3/index.m3u8
+#EXTINF:-1 group-title="PT",DAZN 4 (540p)
+http://23.237.104.106:8080/DAZN_4/index.m3u8
+#EXTINF:-1 group-title="PT",DAZN 5 (720p)
+http://23.237.104.106:8080/DAZN_5/index.m3u8
+#EXTINF:-1 group-title="PT",DRN SD
+http://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",Euronews Portuguese (720p)
+https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
+#EXTINF:-1 group-title="PT",Eurosport 1 ᴴᴰ
+http://178.134.1.158:8081/eurosport/index.m3u8
+#EXTINF:-1 group-title="PT",Extreme Sports
+http://188.113.190.15/39/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="PT",FIFA+ Portuguese (720p)
+https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="PT",INFOSPORT
+http://212.102.60.80/Infosport/index.m3u8
+#EXTINF:-1 group-title="PT",Jetsons TV (Portugal)
+http://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
+#EXTINF:-1 group-title="PT",Kuriakos Cine (1080p)
+https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",Kuriakos Kids (1080p)
+https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",Kuriakos Music (1080p)
+http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",Kuriakos TV (1080p)
+https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",Midpen Media Center Youth Education and Sports Channel 28 (720p)
+https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8
+#EXTINF:-1 group-title="PT",MNB Sport (720p)
+https://cdn4.skygo.mn/live/disk1/MNBSport/HLSv3-FTA/MNBSport.m3u8
+#EXTINF:-1 group-title="PT",NESN SD
+http://23.237.104.106:8080/USA_NESN/index.m3u8
+#EXTINF:-1 group-title="PT",Nile Sport
+http://149.100.11.235:8080/NileSport/index.m3u8
+#EXTINF:-1 group-title="PT",Oman Sport
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist_b4500000.m3u8
+#EXTINF:-1 group-title="PT",ON FM (720p)
+https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
+#EXTINF:-1 group-title="PT",Porto Canal (720p)
+https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",Primocanale Sport
+https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
+#EXTINF:-1 group-title="PT",Qazaqstan Sport SD
+https://stream.qaztv.kz/live/stream9/index.m3u8
+#EXTINF:-1 group-title="PT",Regbi TV SD
+http://92.54.205.149:80/rtv/index.m3u8?token=test
+#EXTINF:-1 group-title="PT",RFPtv (360p)
+https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
+#EXTINF:-1 group-title="PT",RS News Sports 1
+http://video07.logicahost.com.br/rssports01/rssports01/playlist.m3u8
+#EXTINF:-1 group-title="PT",RS News Sports 2
+http://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
+#EXTINF:-1 group-title="PT",RS News Sports 3
+http://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
+#EXTINF:-1 group-title="PT",RS News Sports 4
+http://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
+#EXTINF:-1 group-title="PT",RS News Sports 5
+http://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
+#EXTINF:-1 group-title="PT",RS News Sports 6
+http://video03.logicahost.com.br/rstv/rstv/playlist.m3u8
+#EXTINF:-1 group-title="PT",RS News Sports 7
+http://video07.logicahost.com.br/rsnews01/rsnews01/playlist.m3u8
+#EXTINF:-1 group-title="PT",Sport UZ
+https://s04.watcher.uz/59/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjcwMTc3LCJsb2dpbiI6InR2LTI3MDE3NyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNjUwMjgzMDI3fQ.LadLj4b6plIxTGCWntQQqsQGZ3R9EsvwhaXQd1sur2g%3A15
+#EXTINF:-1 group-title="PT",TOP Barca
+https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
+#EXTINF:-1 group-title="PT",Trailers UK (1080p)
+https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8
+#EXTINF:-1 group-title="PT",TV BRICS Portuguese (1080p)
+https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
+#EXTINF:-1 group-title="PT",TV Mana 1 (1080p)
+https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",TV Mana 2 (1080p)
+https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",TV Mana Brasil (1080p)
+https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",TV Mana English (1080p)
+https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",TV Mana Russkiy (1080p)
+https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
+#EXTINF:-1 group-title="PT",TVA HD
+https://tvaktuellr.iptv-playoutcenter.de/tvaktuellr/tvaktuellr.stream_1/playlist.m3u8
+#EXTINF:-1 group-title="PT",TVI (720p)
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
+#EXTINF:-1 group-title="PT",TVI Ficcao (720p)
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
+#EXTINF:-1 group-title="PT",TVRI Sport
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD-avc1_2500000=10004-mp4a_96000_eng=20002.m3u8
+#EXTINF:-1 group-title="PT",TVS Women Sports (720p)
+https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
+#EXTINF:-1 group-title="PT",UFC Network
+https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="PT",UzReport TV UZ
+https://s03.watcher.uz/75/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjcwMTc3LCJsb2dpbiI6InR2LTI3MDE3NyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNjUwMjgzMDI3fQ.LadLj4b6plIxTGCWntQQqsQGZ3R9EsvwhaXQd1sur2g%3A15
+#EXTINF:-1 group-title="PT",V+ TVI (720p)
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
+#EXTINF:-1 group-title="PT",Viju+ sport
+http://178.134.1.158:8081/viasatsport/index.m3u8
+#EXTINF:-1 group-title="ES",28 kanala
+https://streaming.28kanala.eus/hls/z.m3u8
+#EXTINF:-1 group-title="ES",3/24
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+#EXTINF:-1 group-title="ES",324 NOTICIES
+https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/index.m3u8
+#EXTINF:-1 group-title="ES",3Cat Cameres del temps (1080p)
+https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
+#EXTINF:-1 group-title="ES",3Cat Plats bruts (1080p)
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
+#EXTINF:-1 group-title="ES",4U TV
+https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 group-title="ES",7TV
+https://especial7tv.gestec-video.com/hls/regional.m3u8
+#EXTINF:-1 group-title="ES",7TV Cordoba
+https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8
+#EXTINF:-1 group-title="ES",7TV Jaen
+https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8
+#EXTINF:-1 group-title="ES",7TV Jerez
+https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8
+#EXTINF:-1 group-title="ES",7TV Malaga
+https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8
+#EXTINF:-1 group-title="ES",7TV Sevilla
+https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8
+#EXTINF:-1 group-title="ES",8 La Marina TV (576p)
+https://streaming005.gestec-video.com/hls/canal24.m3u8
+#EXTINF:-1 group-title="ES",A Punt (720p)
+https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8
+#EXTINF:-1 group-title="ES",Activa TV
+https://streamtv1.serviciospararadios.es/hls/activatv/index.m3u8
+#EXTINF:-1 group-title="ES",Activa TV (720p)
+https://streamtv.mediasector.es/hls/activatv/index.m3u8
+#EXTINF:-1 group-title="ES",Actualidad 360
+https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8
+#EXTINF:-1 group-title="ES",Ana y los 7
+https://jmp2.uk/plu-5f1acce7f17797000718f9be.m3u8
+#EXTINF:-1 group-title="ES",Andromeda
+https://jmp2.uk/plu-6850335b5965a2fd49f7e36d.m3u8
+#EXTINF:-1 group-title="ES",Angel TV Spanish (720p)
+https://janya-digimix.akamaized.net/vglive-sk-351398/spanish/ngrp:angelspanish_all/playlist.m3u8
+#EXTINF:-1 group-title="ES",Antofagasta TV
+http://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
+#EXTINF:-1 group-title="ES",Arabi TV (1080p)
+https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
+#EXTINF:-1 group-title="ES",Archivos Forenses
+https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
+#EXTINF:-1 group-title="ES",Az Corazon (720p)
+http://200.115.120.1:8000/play/ca020/index.m3u8
+#EXTINF:-1 group-title="ES",BBC Drama (1080p)
+https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="ES",BCN Gospel TV HD (720p)
+https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8
+#EXTINF:-1 group-title="ES",Bob Esponja (720p)
+https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8
+#EXTINF:-1 group-title="ES",Bon Dia
+https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
+#EXTINF:-1 group-title="ES",Bon Dia TV
+https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/bitrate_3.m3u8
+#EXTINF:-1 group-title="ES",Burriana TV
+https://www.burrianateve.com/hls/btv_src/index.m3u8
+#EXTINF:-1 group-title="ES",C33
+https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/index.m3u8
+#EXTINF:-1 group-title="ES",Canal 1 Mar Menor Torre Pacheco (1080p)
+https://directo.tuwebtv.es/canal1.m3u8
+#EXTINF:-1 group-title="ES",Canal 2000
+http://canal2000.berkano-systems.net/streaming/streams/canal2000-720p.m3u8
+#EXTINF:-1 group-title="ES",Canal 33 Madrid
+https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
+#EXTINF:-1 group-title="ES",Canal 45 (576p)
+https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
+#EXTINF:-1 group-title="ES",Canal Diocesano (576p)
+https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
+#EXTINF:-1 group-title="ES",Canal Sur Andalucia (1080p)
+https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
+#EXTINF:-1 group-title="ES",Canal Sur Andalucia 2
+https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
+#EXTINF:-1 group-title="ES",Canal Sur Noticias
+https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
+#EXTINF:-1 group-title="ES",Cetelmon TV (404p)
+http://player.cetelmon.tv/protecteddfd43c2f3a8b41f3f28582bf8993aca6/992_high.m3u8
+#EXTINF:-1 group-title="ES",CGTN Español
+https://news.cgtn.com/resource/live/espanol/cgtn-e.m3u8
+#EXTINF:-1 group-title="ES",Cine Friki (1080p)
+https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
+#EXTINF:-1 group-title="ES",Cine Western (Spain) (1080p)
+https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
+#EXTINF:-1 group-title="ES",Ciudades del Ocio TV (720p)
+https://cloudvideo.servers10.com:8081/8024/index.m3u8
+#EXTINF:-1 group-title="ES",Clan (1080p)
+https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
+#EXTINF:-1 group-title="ES",CMM TV HD (1080p)
+https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8
+#EXTINF:-1 group-title="ES",Comedia a lo bestia de Pluto TV
+https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8
+#EXTINF:-1 group-title="ES",Crimen & Historia (720p)
+https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8
+#EXTINF:-1 group-title="ES",Curro Jimenez
+https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8
+#EXTINF:-1 group-title="ES",Detective Conan
+https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
+#EXTINF:-1 group-title="ES",Diez TV Las Villas (1080p)
+https://streaming.cloud.innovasur.es/mmj2/index.m3u8
+#EXTINF:-1 group-title="ES",Diez TV Ubeda (1080p)
+https://streaming.cloud.innovasur.es/mmj/index.m3u8
+#EXTINF:-1 group-title="ES",Dios Teve
+http://s.emisoras.tv:8080/diostevetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ES",Dios Teve Kids
+http://s.emisoras.tv:8080/diostevekids/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="ES",Distrito TV
+https://nlb1-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/fragments/live-2000/index.m3u8
+#EXTINF:-1 group-title="ES",Distrito TV (1080p)
+https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
+#EXTINF:-1 group-title="ES",Durangaldeko Telebista (576p)
+https://nlb2-live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8
+#EXTINF:-1 group-title="ES",DW Espanol HD
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8
+#EXTINF:-1 group-title="ES",DW Español Ⓢ
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
+#EXTINF:-1 group-title="ES",El Comisario
+https://jmp2.uk/plu-60c343007bcabe0007242aa6.m3u8
+#EXTINF:-1 group-title="ES",El encantador de perros
+https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8
+#EXTINF:-1 group-title="ES",El Mueble (720p)
+https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8
+#EXTINF:-1 group-title="ES",El Toro TV (720p)
+https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+#EXTINF:-1 group-title="ES",Elche 7 TV (576p)
+https://elche7tv.gestec-video.com/hls/canal2.m3u8
+#EXTINF:-1 group-title="ES",Empenos a lo bestia
+https://jmp2.uk/plu-60218baa464ef900073168c1.m3u8
+#EXTINF:-1 group-title="ES",Emporda TV (1080p)
+https://video3.lhdserver.es/empordatv2/live.m3u8
+#EXTINF:-1 group-title="ES",En el punto de mira
+https://jmp2.uk/plu-61922be835f3910007fc58f6.m3u8
+#EXTINF:-1 group-title="ES",Estepona Television (720p)
+https://cloudvideo.servers10.com:8081/8022/index.m3u8
+#EXTINF:-1 group-title="ES",ETB 1
+http://multimedia.eitb.eus/live-content/etb1hd-hls/bitrate_4.m3u8
+#EXTINF:-1 group-title="ES",ETB 2
+http://multimedia.eitb.eus/live-content/etb2hd-hls/bitrate_4.m3u8
+#EXTINF:-1 group-title="ES",ETB Basque
+http://multimedia.eitb.eus/live-content/eitbbasque-hls/bitrate_4.m3u8
+#EXTINF:-1 group-title="ES",ETB Events 1 (1080p)
+https://cdn1.etbon.eus/oc1/index.m3u8
+#EXTINF:-1 group-title="ES",ETB1 On (1080p)
+https://cdn1.etbon.eus/etb1on/index.m3u8
+#EXTINF:-1 group-title="ES",ETB2 On (1080p)
+https://cdn1.etbon.eus/etb2on/index.m3u8
+#EXTINF:-1 group-title="ES",Eurosport 1 Spain (576p)
+http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8
+#EXTINF:-1 group-title="ES",Eurosport 2 Spain (1080p)
+http://45.134.141.161:2200/ARG/Eurosport_2_HD/index.m3u8
+#EXTINF:-1 group-title="ES",EWTN (United States) Spain & Latin America (720p)
+https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8
+#EXTINF:-1 group-title="ES",EWTN Espana
+https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/q6xkg9py/480/chunklist.m3u8
+#EXTINF:-1 group-title="ES",FIFA+ Spain (720p)
+https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 group-title="ES",France 24 Spanish (1080p)
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="ES",Fuerteventura TV (1080p)
+https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
+#EXTINF:-1 group-title="ES",Galicia TV Europa
+https://crtvg-europa.flumotion.cloud/crtvg/europa_high/chunks.m3u8
+#EXTINF:-1 group-title="ES",Galicia TV Europa (720p)
+https://crtvg-europa.flumotion.cloud/playlist.m3u8
+#EXTINF:-1 group-title="ES",Galicia TV Xabarin
+https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/chunklist_b2200000.m3u8
+#EXTINF:-1 group-title="ES",Garage TV
+http://stream1.sersat.com/hls/garagetv.m3u8
+#EXTINF:-1 group-title="ES",Goiena Eus (720p)
+https://zuzenean.goienamedia.eus/goiena-telebista.m3u8
+#EXTINF:-1 group-title="ES",Hamaika Telebista (1080p)
+https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8
+#EXTINF:-1 group-title="ES",Historia (1080p)
+https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
+#EXTINF:-1 group-title="ES",Historia HD (1080p)
+https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8
+#EXTINF:-1 group-title="ES",Historia Y Vida (720p)
+https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
+#EXTINF:-1 group-title="ES",HOLA! Play (1080p)
+https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6433/master.m3u8
+#EXTINF:-1 group-title="ES",Interalmeria TV (1080p)
+https://interalmeria.tv/directo/live.m3u8
+#EXTINF:-1 group-title="ES",La 2
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
+#EXTINF:-1 group-title="ES",La 8 Mediterraneo (1080p)
+https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
+#EXTINF:-1 group-title="ES",Lancelot TV (404p)
+https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8
+#EXTINF:-1 group-title="ES",Lena Radio TV
+http://5790d294af2dc.streamlock.net:1935/lenaratv/lenaratv/chunklist.m3u8
+#EXTINF:-1 group-title="ES",LiraTV (720p)
+https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
+#EXTINF:-1 group-title="ES",LOGOS TV (Espanol)
+http://streamer1.streamhost.org/salive/logosH/playlist.m3u8
+#EXTINF:-1 group-title="ES",LOGOS TV KIDS
+http://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
+#EXTINF:-1 group-title="ES",Los archivos del FBI
+https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8
+#EXTINF:-1 group-title="ES",Los Asesinatos de Midsomer
+https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8
+#EXTINF:-1 group-title="ES",Luna TV
+https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8
+#EXTINF:-1 group-title="ES",M95 TV
+http://limited2.todostreaming.es/live/m95-livestream.m3u8
+#EXTINF:-1 group-title="ES",Maestrat TV (1080p)
+https://stream.maestrat.tv/hls/stream.m3u8
+#EXTINF:-1 group-title="ES",Medium (Germany)
+https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
+#EXTINF:-1 group-title="ES",Mijas 3.40TV (720p)
+https://streaming004.gestec-video.com/hls/MIJAS.m3u8
+#EXTINF:-1 group-title="ES",Mr Bean Animated ES (1080p)
+https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:-1 group-title="ES",MTV Embarazada a los 16
+https://jmp2.uk/plu-5f98537a5a4341000733aefe.m3u8
+#EXTINF:-1 group-title="ES",MTV Jerseys
+https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8
+#EXTINF:-1 group-title="ES",MTV Originals
+https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8
+#EXTINF:-1 group-title="ES",MTV Verguenza ajena (720p)
+https://jmp2.uk/plu-63eb9495a8b227000841bf64.m3u8
+#EXTINF:-1 group-title="ES",NatureTime (1080p)
+https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="ES",NatureTime ES (1080p)
+https://shls-live-ak.akamaized.net/out/v1/b06a89a463764d3688cda337d40dc5bf/index.m3u8
+#EXTINF:-1 group-title="ES",Negocios TV (1080p)
+https://streaming013.gestec-video.com/hls/negociostv.m3u8
+#EXTINF:-1 group-title="ES",NET TV
+http://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream1/playlist.m3u8
+#EXTINF:-1 group-title="ES",Nortevision (1080p)
+http://amaru.dyndns.org:8870/0.m3u8
+#EXTINF:-1 group-title="ES",Onda 15 TV (224p)
+https://cloudvideo.servers10.com:8081/8034/index.m3u8
+#EXTINF:-1 group-title="ES",Onda Algeciras (576p)
+https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8
+#EXTINF:-1 group-title="ES",Onda Cadiz (720p)
+https://ondacadiztv.es:30443/octv/24h/playlist.m3u8
+#EXTINF:-1 group-title="ES",Onda Novara TV
+https://585b674743bbb.streamlock.net/9006/9006/chunklist.m3u8
+#EXTINF:-1 group-title="ES",Onda TV
+https://5926fc9c7c5b2.streamlock.net/9040/9040/playlist.m3u8
+#EXTINF:-1 group-title="ES",Onda Valencia TV (720p)
+https://cloudvideo.servers10.com:8081/8116/index.m3u8
+#EXTINF:-1 group-title="ES",One Piece Spain
+https://jmp2.uk/plu-680ba8992472a7200a183eb5.m3u8
+#EXTINF:-1 group-title="ES",Platzi TV (1080p)
+https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Animales
+https://jmp2.uk/plu-600ae6a78d801e0007117d21.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Catastrofes
+https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Cine Comedia (Germany)
+https://jmp2.uk/plu-5f1ac8099c49f600076579b2.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Cine de autor
+https://jmp2.uk/plu-60cc807324d60a0007708dc8.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Cine Romantico
+https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Cocina
+https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Comedia made in Spain
+https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Comedias Romanticas
+https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Diseno
+https://jmp2.uk/plu-64db2e0835425100080f2f5a.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Gasolina
+https://jmp2.uk/plu-65bd0f53dc10a40008e68b96.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Gore & Slasher
+https://jmp2.uk/plu-66b0dfa1d512590008bfa7fd.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Historia (Germany) (720p)
+https://jmp2.uk/plu-61cd7b49543066000713b620.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Impacto
+https://jmp2.uk/plu-68adc697116b783a33f99e6c.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Invasion Alien
+https://jmp2.uk/plu-654a35ce346f420008d5c36e.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV K-Drama
+https://jmp2.uk/plu-6475bfec536e0c0008858e9f.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Kids Classics (720p)
+https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Melrose Place
+https://jmp2.uk/plu-64be745340962900080b55e7.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Motor (Germany)
+https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Psycho
+https://jmp2.uk/plu-65ce480a78df2200131c597b.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Series criminales
+https://jmp2.uk/plu-65cf6ab58145cb0008129ca8.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Teen (720p)
+https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Telenovelas Clasicas
+https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Western ES
+https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
+#EXTINF:-1 group-title="ES",Pluto TV Zombies
+https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
+#EXTINF:-1 group-title="ES",POP World TV (720p)
+https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
+#EXTINF:-1 group-title="ES",Punt 3 (1080p)
+https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8
+#EXTINF:-1 group-title="ES",Radio 3 (720p)
+https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8
+#EXTINF:-1 group-title="ES",Radio Television Marbella (720p)
+https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8
+#EXTINF:-1 group-title="ES",Rakuten TV Action Movies (1080p)
+https://a9c57ec7ec5e4b7daeacc6316a0bb404.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6069/master.m3u8
+#EXTINF:-1 group-title="ES",Rakuten TV Comedy Movies (1080p)
+https://71db867f03ce4d71a29e92155f07ab87.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6180/master.m3u8
+#EXTINF:-1 group-title="ES",Rakuten TV Drama Movies (1080p)
+https://a7089c89d85f453d850c4a1518b43076.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6092/master.m3u8
+#EXTINF:-1 group-title="ES",Rakuten TV Family Movies (1080p)
+https://b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6205/master.m3u8
+#EXTINF:-1 group-title="ES",Rakuten TV Top Movies (1080p)
+https://ff335120300e4742a2b135ee9a9e7df8.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5983/master.m3u8
+#EXTINF:-1 group-title="ES",Real Madrid TV (726p)
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#EXTINF:-1 group-title="ES",Real Madrid TV English
+http://88.212.15.50/live/real_madrid_tv/index.m3u8
+#EXTINF:-1 group-title="ES",Red Bull TV ES (1080p)
+https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="ES",Ribera TV (576p)
+https://common01.todostreaming.es/live/ribera-livestream.m3u8
+#EXTINF:-1 group-title="ES",RNE para todos (720p)
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
+#EXTINF:-1 group-title="ES",ROTV Valencia (720p)
+https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
+#EXTINF:-1 group-title="ES",RTV Vida (1080p)
+https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
+#EXTINF:-1 group-title="ES",Rugrats (Germany)
+https://jmp2.uk/plu-610c09219fc0430007a3fce6.m3u8
+#EXTINF:-1 group-title="ES",Runtime Comedia
+https://run-rc-es.otteravision.com/run/rc_es/rc_es_720.m3u8
+#EXTINF:-1 group-title="ES",SensaCine TV x Pluto
+https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8
+#EXTINF:-1 group-title="ES",Sin tetas no hay paraiso
+https://jmp2.uk/plu-604bdf4e6d0abc0007ba77ad.m3u8
+#EXTINF:-1 group-title="ES",Sol Musica (720p)
+https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
+#EXTINF:-1 group-title="ES",Sophia TV Español (720p)
+https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8
+#EXTINF:-1 group-title="ES",South Park (Germany)
+https://jmp2.uk/plu-628751bb7154a40007168843.m3u8
+#EXTINF:-1 group-title="ES",South Park Version Original
+https://jmp2.uk/plu-63d7a8e5a9957100086bfc23.m3u8
+#EXTINF:-1 group-title="ES",SpektraTV (720p)
+https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="ES",Taroteame (576p)
+https://5d2733224ac48.streamlock.net/taroteame/tarot_web/playlist.m3u8
+#EXTINF:-1 group-title="ES",Tele Elx (1080p)
+https://tvdirecto.teleelx.es/stream/teleelx.m3u8
+#EXTINF:-1 group-title="ES",Teleganes (720p)
+https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
+#EXTINF:-1 group-title="ES",Telemadrid HD (1080p)
+https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
+#EXTINF:-1 group-title="ES",Television Aranda (720p)
+https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
+#EXTINF:-1 group-title="ES",Television Canaria (1080p)
+https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
+#EXTINF:-1 group-title="ES",Television Consciente (1080p)
+https://cdn318.fractalmedia.es/318/live/hls/tvc/master.m3u8
+#EXTINF:-1 group-title="ES",The Pet Collective Spain
+https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="ES",Tito TV (720p)
+https://cloud.tvomix.com/TITOTV/index.m3u8
+#EXTINF:-1 group-title="ES",Todo Novelas (1080p)
+https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
+#EXTINF:-1 group-title="ES",Trece (Spain) (576p)
+https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8
+#EXTINF:-1 group-title="ES",TV BRICS Spanish (1080p)
+https://espbrics.mediacdn.ru/cdn/brics/spanish/playlist.m3u8
+#EXTINF:-1 group-title="ES",TV Maná Español (1080p)
+https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
+#EXTINF:-1 group-title="ES",TV Nuevo Leon 28
+http://s5.mexside.net:1935/canal28/canal28/playlist.m3u8
+#EXTINF:-1 group-title="ES",TV3 Cat
+https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/index.m3u8
+#EXTINF:-1 group-title="ES",TVA (Spain) (576p)
+https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8
+#EXTINF:-1 group-title="ES",TVE Star (576p)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
+#EXTINF:-1 group-title="ES",TVE Star HD (1080p)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
+#EXTINF:-1 group-title="ES",TVO Jesus (720p)
+https://cloud.tvomix.com/TVOJESUS/index.m3u8
+#EXTINF:-1 group-title="ES",TVOMIX (1080p)
+https://cloud.tvomix.com/TVOMIX/index.m3u8
+#EXTINF:-1 group-title="ES",Unidad de investigacion
+https://jmp2.uk/plu-61bb2814ac085a00074309a6.m3u8
+#EXTINF:-1 group-title="ES",Univers TV (720p)
+https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
+#EXTINF:-1 group-title="ES",Urola Telebista (416p)
+https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8
+#EXTINF:-1 group-title="ES",Vaya semanita
+https://jmp2.uk/plu-5f28009b150b2500077766b8.m3u8
+#EXTINF:-1 group-title="ES",Vida RTV Plus
+http://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
+#EXTINF:-1 group-title="ES",Vision Seis TV
+https://streaming.proceso.info:8888/vision6-web/stream.m3u8
+#EXTINF:-1 group-title="ES",VTV
+http://unlimited1-us.dps.live/vtv/vtv.smil/vtv/livestream0/chunks.m3u8
+#EXTINF:-1 group-title="ES",WaterBear (1080p)
+https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
+#EXTINF:-1 group-title="ES",XPTV US (720p)
+https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
+#EXTINF:-1 group-title="ES",XPTV1 (720p)
+https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
+#EXTINF:-1 group-title="ES",XPTV2 (720p)
+https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8

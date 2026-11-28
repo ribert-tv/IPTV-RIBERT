@@ -1,0 +1,59 @@
+name: Build IPTV playlists
+
+on:
+  schedule:
+    - cron: "30 3 * * *"     # every day 03:30 UTC (04:30 Madrid winter time)
+  workflow_dispatch: {}        # manual run: Actions -> Build IPTV playlists -> Run workflow
+  push:
+    branches: [main]
+    paths: ["iptv/**", "data/**", ".github/workflows/**"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # yesterday's copies of sources/guides: used when a source is down for a day
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: iptv-cache-${{ github.run_id }}
+          restore-keys: iptv-cache-
+
+      - name: Build playlists (checks every stream)
+        run: python iptv/build.py
+
+      - name: Build TV guide
+        run: python iptv/epg.py
+
+      - name: Index page
+        run: python iptv/index.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
