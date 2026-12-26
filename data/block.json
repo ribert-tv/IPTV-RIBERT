@@ -38,5 +38,9 @@
  {
   "url": "(rtva-channel22\\.flumotion|cdnlive\\.codev8\\.net/rtvalive/smil:channel22)",
   "why": "Canal Sur 2: заглушка «только через TDT»"
+ },
+ {
+  "url": "LITUATUI/M3UPT/(raw/)?main/M3U/CNN_Portugal",
+  "why": "CNN Portugal: подпись ссылки не принимается (403), рабочая есть у thomraider12"
  }
 ]
