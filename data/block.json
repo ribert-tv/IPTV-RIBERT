@@ -1,0 +1,42 @@
+[
+ {
+  "url": "^http://45\\.153\\.24\\.78/1TV/",
+  "why": "грузинский Первый (1TV Georgia) под именем Channel One"
+ },
+ {
+  "url": "^http://cdnua05\\.hls\\.tv/",
+  "why": "заглушка «Невідомий токен»"
+ },
+ {
+  "url": "^http://ott\\.watch/",
+  "why": "заглушка «Неверный ключ»"
+ },
+ {
+  "url": "^http://starcius-cinema\\.com/",
+  "why": "заглушка «Отсутствует подписка»"
+ },
+ {
+  "url": "^http://141\\.95\\.55\\.143/CH(3839|7609)/",
+  "why": "заглушка «Устройство не авторизовано»"
+ },
+ {
+  "url": "^https://sb\\.err\\.ee/live/etvpluss",
+  "why": "заглушка «только для Эстонии»"
+ },
+ {
+  "url": "/stream/NAT_Volga/",
+  "why": "заглушка «Упс…»"
+ },
+ {
+  "url": "/test_star_family_atktv/",
+  "why": "чёрный экран"
+ },
+ {
+  "url": "^http://hls\\.peers\\.tv/",
+  "why": "заглушка Peers.TV «установите приложение»"
+ },
+ {
+  "url": "(rtva-channel22\\.flumotion|cdnlive\\.codev8\\.net/rtvalive/smil:channel22)",
+  "why": "Canal Sur 2: заглушка «только через TDT»"
+ }
+]

@@ -2,8 +2,14 @@ name: Build IPTV playlists
 
 on:
   schedule:
-    - cron: "30 3 * * *"     # every day 03:30 UTC (04:30 Madrid winter time)
-  workflow_dispatch: {}        # manual run: Actions -> Build IPTV playlists -> Run workflow
+    - cron: "17 3 * * *"     # twice a day; GitHub may start it a few hours late
+    - cron: "17 14 * * *"
+  workflow_dispatch:         # manual run: Actions -> Build IPTV playlists -> Run workflow
+    inputs:
+      accept_smaller:
+        description: "Publish even if the lists became much smaller"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["iptv/**", "data/**", ".github/workflows/**"]
@@ -28,12 +34,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      # yesterday's copies of sources/guides: used when a source is down for a day
+      # copies of sources and guides (used when a source is down) and the memory of streams
       - uses: actions/cache@v4
         with:
           path: .cache
           key: iptv-cache-${{ github.run_id }}
           restore-keys: iptv-cache-
+
+      - name: Tests
+        run: python -m unittest discover -s tests
+
+      - name: Index of TV guides
+        run: python iptv/guide.py
 
       - name: Build playlists (checks every stream)
         run: python iptv/build.py
@@ -43,6 +55,11 @@ jobs:
 
       - name: Index page
         run: python iptv/index.py
+
+      - name: Did the lists shrink?
+        run: python iptv/health.py gate
+        env:
+          ACCEPT_SMALLER: ${{ inputs.accept_smaller }}
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -57,3 +74,12 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # red cross and an e-mail from GitHub if a key channel is gone; the lists are already published
+  alert:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p site && curl -fsS --retry 3 "https://ribert-tv.github.io/IPTV-RIBERT/status.json?run=${{ github.run_id }}" -o site/status.json
+      - run: python3 iptv/health.py alert

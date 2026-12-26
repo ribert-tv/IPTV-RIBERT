@@ -1,53 +1,22 @@
-"""Build a small XMLTV guide for our channels only.
+"""Write the XMLTV guides for our channels (which guide entry to use is decided in build.py via guide.py).
 
-Inputs : site/channels.json (from build.py), data/epg_map.json (channel -> guide id, checked by hand)
-Sources: epg.one (RU/UA/BY), M3UPT (PT), TDTChannels (ES)
-Output : site/epg.xml.gz      all channels, 3 days
-         site/epg-tcl.xml.gz  TCL lineup, 2 days
-Channels without a saved mapping are matched by exact normalized name (same rules as build.py).
+Input : site/channels.json, .cache/epg/*.xml.gz
+Output: site/epg.xml.gz      all channels, 3 days
+        site/epg-tcl.xml.gz  TCL lineup, 2 days
 """
-import datetime as dt, gzip, io, json, os, sys, urllib.request, xml.etree.ElementTree as ET
+import datetime as dt, gzip, json, os, xml.etree.ElementTree as ET
 from collections import defaultdict
 from xml.sax.saxutils import escape, quoteattr
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build import norm, UA, CTX  # noqa: E402
+from common import ROOT
+from guide import SOURCES, parse_time, path
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE, DATA = os.path.join(ROOT, "site"), os.path.join(ROOT, "data")
-CACHE = os.path.join(ROOT, ".cache", "epg")
-SOURCES = {  # tag: (url, countries it serves)
-    "epgone": ("http://epg.one/epg2.xml.gz", {"RU", "UA", "BY"}),
-    "m3upt": ("https://raw.githubusercontent.com/LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.gz", {"PT"}),
-    "tdt": ("https://www.tdtchannels.com/epg/TV.xml.gz", {"ES"}),
-}
+SITE = os.path.join(ROOT, "site")
 OUTPUTS = [("epg.xml.gz", lambda c: True, 3), ("epg-tcl.xml.gz", lambda c: c["tcl"], 2)]
-
-
-def download(tag, url):
-    os.makedirs(CACHE, exist_ok=True)
-    path = os.path.join(CACHE, tag + ".xml.gz")
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        data = urllib.request.urlopen(req, timeout=300, context=CTX).read()
-        if data[:2] != b"\x1f\x8b":
-            data = gzip.compress(data)
-        open(path, "wb").write(data)
-    except Exception as e:
-        print(f"  ! {tag}: {type(e).__name__} - using cached copy" if os.path.exists(path) else f"  ! {tag}: unavailable")
-    return path if os.path.exists(path) else None
-
-
-def parse_time(s):
-    try:
-        return dt.datetime.strptime(s[:20], "%Y%m%d%H%M%S %z")
-    except ValueError:
-        return dt.datetime.strptime(s[:14], "%Y%m%d%H%M%S").replace(tzinfo=dt.timezone.utc)
 
 
 def main():
     chans = json.load(open(os.path.join(SITE, "channels.json"), encoding="utf-8"))
-    saved = json.load(open(os.path.join(DATA, "epg_map.json"), encoding="utf-8"))
     now = dt.datetime.now(dt.timezone.utc)
     outs = []
     for fname, pick, days in OUTPUTS:
@@ -57,51 +26,38 @@ def main():
         for c in sel:
             icon = f'<icon src={quoteattr(c["logo"])}/>' if c["logo"] else ""
             f.write(f'<channel id={quoteattr(c["tvg"])}><display-name>{escape(c["name"])}</display-name>{icon}</channel>\n')
-        outs.append({"f": f, "tvgs": {c["tvg"] for c in sel}, "until": now + dt.timedelta(days=days), "n": 0})
+        outs.append({"f": f, "name": fname, "tvgs": {c["tvg"] for c in sel}, "until": now + dt.timedelta(days=days),
+                     "n": 0, "hit": set()})
 
-    matched = 0
-    for tag, (url, countries) in SOURCES.items():
-        path = download(tag, url)
-        if not path:
+    for tag in SOURCES:
+        want = defaultdict(set)                  # guide id -> our tvg ids
+        for c in chans:
+            if c.get("guide") and c["guide"][0] == tag:
+                want[c["guide"][1]].add(c["tvg"])
+        if not want or not os.path.exists(path(tag)):
             continue
-        mine = [c for c in chans if c["cc"] in countries]
-        want = defaultdict(set)          # source channel id -> our tvg ids
-        for c in mine:
-            m = saved.get(f'{c["cc"]}|{c["key"]}')
-            if m and m["src"] == tag:
-                want[m["id"]].add(c["tvg"])
-        by_name, mapped_done = {}, False
-        for _, el in ET.iterparse(gzip.open(path), events=("end",)):
-            if el.tag == "channel":
-                for dn in el.findall("display-name"):
-                    by_name.setdefault(norm(dn.text or "", None), el.get("id"))
-                el.clear()
-            elif el.tag == "programme":
-                if not mapped_done:      # all <channel> elements come first: match the rest by name
-                    have = {t for s in want.values() for t in s}
-                    for c in mine:
-                        if c["tvg"] not in have and not saved.get(f'{c["cc"]}|{c["key"]}'):
-                            sid = by_name.get(c["key"]) or by_name.get(norm(c["name"], None))
-                            if sid:
-                                want[sid].add(c["tvg"])
-                    matched += len({t for s in want.values() for t in s})
-                    mapped_done = True
-                tvgs = want.get(el.get("channel"))
-                if tvgs:
-                    start, stop = parse_time(el.get("start")), parse_time(el.get("stop"))
-                    if stop > now - dt.timedelta(hours=3):
-                        for o in outs:
-                            hit = tvgs & o["tvgs"]
-                            if hit and start < o["until"]:
-                                for t in hit:
-                                    el.set("channel", t)
-                                    o["f"].write(ET.tostring(el, encoding="unicode").strip() + "\n"); o["n"] += 1
-                el.clear()
+        with gzip.open(path(tag)) as src:
+            for _, el in ET.iterparse(src, events=("end",)):
+                if el.tag == "programme":
+                    tvgs = want.get(el.get("channel"))
+                    if tvgs:
+                        start = parse_time(el.get("start"))
+                        stop = parse_time(el.get("stop") or el.get("start"))
+                        if stop > now - dt.timedelta(hours=3):
+                            for o in outs:
+                                if start < o["until"]:
+                                    for t in tvgs & o["tvgs"]:
+                                        el.set("channel", t)
+                                        o["f"].write(ET.tostring(el, encoding="unicode").strip() + "\n")
+                                        o["n"] += 1; o["hit"].add(t)
+                    el.clear()
+                elif el.tag == "channel":
+                    el.clear()
         print(f"  {tag}: guide for {sum(len(s) for s in want.values())} channels")
-    for (fname, _, _), o in zip(OUTPUTS, outs):
+    for o in outs:
         o["f"].write("</tv>\n"); o["f"].close()
-        print(f"{fname}: {o['n']} programmes, {os.path.getsize(os.path.join(SITE, fname)) // 1024} KB")
-    print("channels with guide:", matched, "of", len(chans))
+        print(f"{o['name']}: {o['n']} programmes, {len(o['hit'])} of {len(o['tvgs'])} channels have a guide, "
+              f"{os.path.getsize(os.path.join(SITE, o['name'])) // 1024} KB")
 
 
 if __name__ == "__main__":

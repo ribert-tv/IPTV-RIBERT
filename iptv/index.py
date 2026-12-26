@@ -15,7 +15,7 @@ html = f"""<!doctype html><meta charset="utf-8"><meta name="viewport" content="w
 <title>IPTV-RIBERT</title>
 <style>body{{font:16px system-ui;max-width:860px;margin:2em auto;padding:0 1em}}td,th{{padding:.3em .8em;border-bottom:1px solid #ddd;text-align:left}}code{{font-size:13px}}</style>
 <h1>IPTV-RIBERT</h1>
-<p>Плейлисты собираются автоматически каждый день из открытых списков на GitHub; каждая ссылка проверяется.
+<p>Плейлисты собираются автоматически два раза в день из открытых списков на GitHub; каждая ссылка проверяется.
 Обновлено: {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC.</p>
 <table><tr><th></th><th>Плейлист</th><th>Телепрограмма</th></tr>{lrows}</table>
 <h2>Каналов</h2><table>{rows}<tr><th>Всего</th><th>{len(chans)}</th></tr></table>
