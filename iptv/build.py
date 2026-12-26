@@ -16,6 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from common import CTX, DATA, ROOT, UA, clean_name, norm
 from guide import Guide, translit
+from tvside import filtered_hosts, host, pick_logos
 
 OUT = os.path.join(ROOT, "site")
 CACHE = os.path.join(ROOT, ".cache", "src")
@@ -247,6 +248,7 @@ class Judge:
         self.home_bad = set(home["bad"]) if self.home_age <= HOME_MAX_AGE else set()
         self.state = load_json(STATE, {})       # url -> last day it answered to GitHub
         self.block = [(re.compile(b["url"]), b["why"]) for b in load_json(os.path.join(DATA, "block.json"), [])]
+        self.filtered = set()                   # hosts the TVs' ad-blocking DNS does not open
         self.why = defaultdict(int)
 
     def remember(self, results):
@@ -263,6 +265,8 @@ class Judge:
             self.why[why] += 1
         if any(p.search(url) for p, _ in self.block):
             return no("blocked by hand")
+        if host(url) in self.filtered:
+            return no("closed by the TVs' ad filter")
         if url in self.home_bad:
             return no("dead at home")
         if r and r["ok"]:
@@ -334,11 +338,16 @@ def main():
         json.dump(results, open(LAST, "w", encoding="utf-8"))
     judge = Judge(dt.datetime.now(dt.timezone.utc).date())
     judge.remember(results)
+    judge.filtered = filtered_hosts(urls)
+    print("closed by the TVs' ad filter:", sorted(judge.filtered))
     if judge.home_age > 45:
         print(f"::warning::home check is {judge.home_age} days old - run iptv/home_check.py from home")
 
-    groups = defaultdict(list)
+    groups, logos = defaultdict(list), defaultdict(list)
     for e in entries:
+        # the logo may come from any list, also from one whose own stream is dead
+        if e["logo"] and host(e["logo"]):
+            logos[e["cc"], translit(norm(e["name"], e["cc"]))].append(e["logo"])
         r = results.get(e["url"])
         g = judge.grade(e["url"], e["src"], r)
         nm = clean_name(e["name"])
@@ -368,9 +377,10 @@ def main():
         cyr = (lambda n: bool(re.search(r"[а-яіїєґА-ЯІЇЄҐ]", n))) if cc in ("RU", "BY", "UA") else (lambda n: True)
         names = sorted({re.sub(r"\s+FD$", "", clean_name(e["name"]).replace("ᴴᴰ", " HD").strip()) for e in L},
                        key=lambda n: (not cyr(n), n.isupper(), -sum(clean_name(x["name"]) == n for x in L), len(n), n))
-        logos = [e["logo"] for e in streams if (e.get("logo") or "").startswith("http")]
+        own = [e["logo"] for e in streams if e["logo"]]
+        same = [u for n in sorted({norm(e["name"], cc) for e in L}) for u in logos[cc, translit(n)]]
         channels.append({"cc": cc, "key": nn, "tvg": f"{cc}.{nn}", "name": NAME_FIX.get(f"{cc}|{nn}", names[0]),
-                         "key_rank": key_rank(cc, nn), "logo": logos[0] if logos else "",
+                         "key_rank": key_rank(cc, nn), "logo": [*own, *guide.icon(guides[cc, nn]), *same],
                          "res": streams[0].get("res"), "grade": streams[0]["grade"],
                          "guide": guides[cc, nn],
                          "streams": [e["url"] for e in streams[:4]]})      # main + up to 3 backups
@@ -385,6 +395,10 @@ def main():
         if k not in best or (c["key_rank"] is not None, bool(c["guide"])) > (best[k]["key_rank"] is not None, bool(best[k]["guide"])):
             best[k] = c
     channels = [c for c in channels if best[c["cc"], c["streams"][0]] is c]
+    opened = pick_logos({c["tvg"]: c["logo"] for c in channels})
+    for c in channels:
+        c["logo"] = opened.get(c["tvg"], "")
+    print(f"logos: {len(opened)} of {len(channels)} channels")
 
     tcl_seen = set()       # Russian collections carry channels of the neighbours: those stay in their own country
     for c in sorted(channels, key=lambda c: (c["key_rank"] is None, c["cc"] == "RU")):

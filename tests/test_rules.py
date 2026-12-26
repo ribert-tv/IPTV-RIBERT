@@ -2,7 +2,7 @@
 import datetime as dt, os, re, sys, unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "iptv"))
-import build, common, guide, health  # noqa: E402
+import build, common, guide, health, tvside  # noqa: E402
 
 TODAY = dt.date(2026, 12, 26)
 OK, FAIL = {"ok": True}, {"ok": False, "err": "HTTPError"}
@@ -35,6 +35,20 @@ class Streams(unittest.TestCase):
     def test_home_has_the_last_word(self):
         self.assertIsNone(judge(bad=["u"]).grade("u", "x", OK))
         self.assertEqual(judge(ok=["u"]).grade("u", "x", FAIL), 2)
+
+    def test_ad_filter_of_the_tvs(self):
+        j = judge(ok=["https://stitch.teletarget.ru/a.m3u8"])
+        j.filtered = {"stitch.teletarget.ru"}
+        self.assertIsNone(j.grade("https://stitch.teletarget.ru/a.m3u8", "x", OK))
+        self.assertEqual(j.grade("https://other.ru/a.m3u8", "x", OK), 3)
+
+    def test_logo_first_that_opens(self):
+        old, tvside._picture = tvside._picture, lambda u: u.endswith("good")
+        try:
+            self.assertEqual(tvside.pick_logos({"a": ["http://x/bad", "http://x/good"], "b": ["http://x/bad"], "c": []}),
+                             {"a": "http://x/good"})
+        finally:
+            tvside._picture = old
 
     def test_grace_then_removed(self):
         self.assertEqual(judge(state={"u": "2026-12-24"}).grade("u", "x", FAIL), 1)

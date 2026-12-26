@@ -11,6 +11,7 @@ from common import ROOT, DATA, UA, CTX, norm
 
 CACHE = os.path.join(ROOT, ".cache", "epg")
 INDEX = os.path.join(CACHE, "index.json")
+ICONS = os.path.join(CACHE, "icons.json")
 SOURCES = {
     "epgone": "http://epg.one/epg2.xml.gz",
     "iptvx": "https://iptvx.one/epg/epg.xml.gz",
@@ -65,11 +66,13 @@ def download(tag, url):
 
 
 def scan(tag, now):
-    names, last = {}, {}
+    names, last, icons = {}, {}, {}
     with gzip.open(path(tag)) as f:
         for _, el in ET.iterparse(f, events=("end",)):
             if el.tag == "channel":
                 names[el.get("id")] = [d.text or "" for d in el.findall("display-name")]
+                if el.find("icon") is not None:
+                    icons[el.get("id")] = el.find("icon").get("src") or ""
                 el.clear()
             elif el.tag == "programme":
                 c, s = el.get("channel"), el.get("stop") or el.get("start")
@@ -77,22 +80,24 @@ def scan(tag, now):
                     last[c] = s
                 el.clear()
     live = {c for c, s in last.items() if parse_time(s) > now + dt.timedelta(hours=8)}
-    return {i: n for i, n in names.items() if i in live}
+    return {i: n for i, n in names.items() if i in live}, {i: u for i, u in icons.items() if i in live}
 
 
 def main():
     now = dt.datetime.now(dt.timezone.utc)
-    index = {}
+    index, icons = {}, {}
     for tag, url in SOURCES.items():
         if download(tag, url):
-            index[tag] = scan(tag, now)
+            index[tag], icons[tag] = scan(tag, now)
             print(f"  {tag:7s} {len(index[tag])} channels with a fresh guide")
     json.dump(index, open(INDEX, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump(icons, open(ICONS, "w", encoding="utf-8"), ensure_ascii=False)
 
 
 class Guide:
     def __init__(self):
         self.idx = json.load(open(INDEX, encoding="utf-8")) if os.path.exists(INDEX) else {}
+        self.icons = json.load(open(ICONS, encoding="utf-8")) if os.path.exists(ICONS) else {}
         self.fix = json.load(open(os.path.join(DATA, "epg_fix.json"), encoding="utf-8"))
         self.by = {}
         for tag, chans in self.idx.items():
@@ -111,6 +116,11 @@ class Guide:
             return True
         marks = set(re.findall(r"(?:\[| )([A-Z]{2})(?:\]|$)", "\n".join(self.idx[tag][i]), re.M)) - {"HD", "TV", "SD"}
         return not marks or bool(marks & {"RU", "UA", "BY"})
+
+    def icon(self, found):
+        """-> [logo url] of a guide entry, or []"""
+        url = self.icons.get(found[0], {}).get(found[1]) if found else None
+        return [url] if url else []
 
     def find(self, cc, key, names, ids=()):
         """-> [source, guide id] or None. ids: [(source, id)] given by the owners of the official lists"""
