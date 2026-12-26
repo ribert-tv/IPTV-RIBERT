@@ -423,13 +423,16 @@ def main():
     by = defaultdict(int)
     for c in channels:
         by[c["cc"]] += 1
-    have = {f'{c["cc"]}|{c["key"]}' for c in channels if c["grade"] > 1}
+    have = {f'{c["cc"]}|{c["key"]}' for c in channels}      # one failed check is not a loss: GRACE_DAYS
     must = load_json(os.path.join(DATA, "must.json"), [])
     status = {"channels": len(channels), "tcl": sum(c["tcl"] for c in channels), "by": dict(by),
               "tcl_with_guide": sum(c["tcl"] and c["has_epg"] for c in channels),
               "missing": [k for k in must if k not in have], "home_age": judge.home_age}
     json.dump(status, open(os.path.join(OUT, "status.json"), "w", encoding="utf-8"), ensure_ascii=False)
     print("left out:", dict(judge.why))
+    shaky = [c["name"] for c in channels if c["grade"] == 1 and f'{c["cc"]}|{c["key"]}' in must]
+    if shaky:
+        print(f"::warning::key channels did not answer today, kept for up to {GRACE_DAYS} days:", ", ".join(shaky))
     print("status:", json.dumps(status, ensure_ascii=False), f"in {int(time.time() - t0)}s")
 
 
